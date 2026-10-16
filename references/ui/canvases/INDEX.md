@@ -1,0 +1,26 @@
+# Canvases references
+
+- [Debugging Ui Canvases](debugging-ui-canvases/INDEX.md) — Open when working with Debugging Ui Canvases.
+- [Changing The Canvas Size](changing-the-canvas-size.md) — Open when checking Changing The Canvas Size.
+- [Configuring Canvas Properties](configuring-canvas-properties.md) — Open when checking Configuring Canvas Properties.
+- [Creating A Cascaded UI Slice](creating-a-cascaded-ui-slice.md) — Open when checking Creating A Cascaded UI Slice.
+- [Creating A Detached UI Slice](creating-a-detached-ui-slice.md) — Open when checking Creating A Detached UI Slice.
+- [Creating A UI Slice](creating-a-ui-slice.md) — Open when checking Creating A UI Slice.
+- [Editing Slices In A New Tab](editing-slices-in-a-new-tab.md) — Open when checking Editing Slices In A New Tab.
+- [First Focus Element](first-focus-element.md) — Open when checking First Focus Element.
+- [Flagging Dynamic Slices](flagging-dynamic-slices.md) — Open when checking Flagging Dynamic Slices.
+- [Instantiating A UI Slice](instantiating-a-ui-slice.md) — Open when checking Instantiating A UI Slice.
+- [Loading Canvases In Lua](loading-canvases-in-lua.md) — Open when checking Loading Canvases In Lua.
+- [Modifying A UI Slice And Pushing Changes](modifying-a-ui-slice-and-pushing-changes.md) — Open when checking Modifying A UI Slice And Pushing Changes.
+- [Multi Touch Input Enabled](multi-touch-input-enabled.md) — Open when checking Multi Touch Input Enabled.
+- [Placing UI Canvases In The 3d World](placing-ui-canvases-in-the-3d-world.md) — Open when checking Placing UI Canvases In The 3d World.
+- [Previewing Canvas Behavior](previewing-canvas-behavior.md) — Open when checking Previewing Canvas Behavior.
+- [Previewing Canvases](previewing-canvases.md) — Open when checking Previewing Canvases.
+- [Setting Canvas Size In Preview](setting-canvas-size-in-preview.md) — Open when checking Setting Canvas Size In Preview.
+- [UI Canvas Asset Ref](ui-canvas-asset-ref.md) — Open when checking UI Canvas Asset Ref.
+- [UI Canvas On Mesh](ui-canvas-on-mesh.md) — Open when checking UI Canvas On Mesh.
+- [UI Canvas Proxy Ref](ui-canvas-proxy-ref.md) — Open when checking UI Canvas Proxy Ref.
+- [UI Elements](ui-elements.md) — Open when checking UI Elements.
+- [Working With UI Canvases](working-with-ui-canvases.md) — Open when checking Working With UI Canvases.
+- [Working With UI Slices](working-with-ui-slices.md) — Open when checking Working With UI Slices.
+- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.

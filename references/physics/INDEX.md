@@ -1,0 +1,44 @@
+# Physics and simulation references
+
+[Structured topic catalog](topics.json).
+
+- [Cloth](cloth/INDEX.md) — Open when working with Cloth.
+- [Creating And Simulating A Phys X Ragdoll](creating-and-simulating-a-phys-x-ragdoll/INDEX.md) — Open when working with Creating And Simulating A Phys X Ragdoll.
+- [Debugging Phys X](debugging-phys-x/INDEX.md) — Open when working with Debugging Phys X.
+- [Destruction](destruction/INDEX.md) — Open when working with Destruction.
+- [Dynamic Joints With Phys X](dynamic-joints-with-phys-x/INDEX.md) — Open when working with Dynamic Joints With Phys X.
+- [Phys X Character Controller](phys-x-character-controller/INDEX.md) — Open when working with Phys X Character Controller.
+- [Phys X Collider](phys-x-collider/INDEX.md) — Open when working with Phys X Collider.
+- [Phys X Force Region](phys-x-force-region/INDEX.md) — Open when working with Phys X Force Region.
+- [Phys X Rigid Body](phys-x-rigid-body/INDEX.md) — Open when working with Phys X Rigid Body.
+- [Phys X Scene Queries](phys-x-scene-queries/INDEX.md) — Open when working with Phys X Scene Queries.
+- [Phys X Shape Collider](phys-x-shape-collider/INDEX.md) — Open when working with Phys X Shape Collider.
+- [Physics Component Request Bus](physics-component-request-bus/INDEX.md) — Open when working with Physics Component Request Bus.
+- [Physics Materials](physics-materials/INDEX.md) — Open when working with Physics Materials.
+- [Collision Groups](collision-groups.md) — Open when checking Collision Groups.
+- [Collision Layers](collision-layers.md) — Open when checking Collision Layers.
+- [Configuring The Phys X System](configuring-the-phys-x-system.md) — Open when checking Configuring The Phys X System.
+- [Constraint Component Notification Bus](constraint-component-notification-bus.md) — Open when checking Constraint Component Notification Bus.
+- [Constraint Component Request Bus](constraint-component-request-bus.md) — Open when checking Constraint Component Request Bus.
+- [Create Global Or Localized Wind Forces With Phys X](create-global-or-localized-wind-forces-with-phys-x.md) — Open when checking Create Global Or Localized Wind Forces With Phys X.
+- [Creating Collision Layers And Groups Programmatically](creating-collision-layers-and-groups-programmatically.md) — Open when checking Creating Collision Layers And Groups Programmatically.
+- [Cry Character Physics Request Bus](cry-character-physics-request-bus.md) — Open when checking Cry Character Physics Request Bus.
+- [Debugger Configuration](debugger-configuration.md) — Open when checking Debugger Configuration.
+- [Global Configuration](global-configuration.md) — Open when checking Global Configuration.
+- [Phys X Ball Joint Component](phys-x-ball-joint-component.md) — Open when checking Phys X Ball Joint Component.
+- [Phys X Best Practices](phys-x-best-practices.md) — Open when checking Phys X Best Practices.
+- [Phys X Characters](phys-x-characters.md) — Open when checking Phys X Characters.
+- [Phys X Debug](phys-x-debug.md) — Open when checking Phys X Debug.
+- [Phys X Fixed Joint Component](phys-x-fixed-joint-component.md) — Open when checking Phys X Fixed Joint Component.
+- [Phys X Hinge Joint Component](phys-x-hinge-joint-component.md) — Open when checking Phys X Hinge Joint Component.
+- [Phys X Ragdoll](phys-x-ragdoll.md) — Open when checking Phys X Ragdoll.
+- [Phys X Terrain](phys-x-terrain.md) — Open when checking Phys X Terrain.
+- [Phys X World Programming Notes](phys-x-world-programming-notes.md) — Open when checking Phys X World Programming Notes.
+- [Phys X](phys-x.md) — Open when checking Phys X.
+- [Physics Component Notification Bus](physics-component-notification-bus.md) — Open when checking Physics Component Notification Bus.
+- [Physics Entities Gem](physics-entities-gem.md) — Open when checking Physics Entities Gem.
+- [Physics System Request Bus](physics-system-request-bus.md) — Open when checking Physics System Request Bus.
+- [Ragdoll Physics Request Bus](ragdoll-physics-request-bus.md) — Open when checking Ragdoll Physics Request Bus.
+- [Simulating Physics Behavior With The Phys X System](simulating-physics-behavior-with-the-phys-x-system.md) — Open when checking Simulating Physics Behavior With The Phys X System.
+- [White Box Collider Component](white-box-collider-component.md) — Open when checking White Box Collider Component.
+- [Reference Language Selection](../languages.md) — Open when you need a language version of this skill's references other than English.

@@ -1,0 +1,17 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Creating And Switching Game Projects", "file": "references/projects/creating-and-switching-game-projects/INDEX.md", "summary": "Open when working with Creating And Switching Game Projects.", "keywords": []},
+  {"topic": "Adding Custom Game Icons", "file": "references/projects/adding-custom-game-icons.md", "summary": "Open when checking Adding Custom Game Icons.", "keywords": []},
+  {"topic": "Building Lumberyard Projects", "file": "references/projects/building-lumberyard-projects.md", "summary": "Open when checking Building Lumberyard Projects.", "keywords": []},
+  {"topic": "Capabilities Commands", "file": "references/projects/capabilities-commands.md", "summary": "Open when checking Capabilities Commands.", "keywords": []},
+  {"topic": "Configuring Advanced Settings", "file": "references/projects/configuring-advanced-settings.md", "summary": "Open when checking Configuring Advanced Settings.", "keywords": []},
+  {"topic": "Creating Lumberyard Projects", "file": "references/projects/creating-lumberyard-projects.md", "summary": "Open when checking Creating Lumberyard Projects.", "keywords": []},
+  {"topic": "Game Build Types In Amazon Lumberyard", "file": "references/projects/game-build-types-in-amazon-lumberyard.md", "summary": "Open when checking Game Build Types In Amazon Lumberyard.", "keywords": []},
+  {"topic": "Gems Commands", "file": "references/projects/gems-commands.md", "summary": "Open when checking Gems Commands.", "keywords": []},
+  {"topic": "Managing Game Projects With Lmbr Exe", "file": "references/projects/managing-game-projects-with-lmbr-exe.md", "summary": "Open when checking Managing Game Projects With Lmbr Exe.", "keywords": []},
+  {"topic": "Packages Commands", "file": "references/projects/packages-commands.md", "summary": "Open when checking Packages Commands.", "keywords": []},
+  {"topic": "Projects Commands", "file": "references/projects/projects-commands.md", "summary": "Open when checking Projects Commands.", "keywords": []},
+  {"topic": "Third Party Sdks Commands", "file": "references/projects/third-party-sdks-commands.md", "summary": "Open when checking Third Party Sdks Commands.", "keywords": []},
+  {"topic": "Understanding The Project Configurator", "file": "references/projects/understanding-the-project-configurator.md", "summary": "Open when checking Understanding The Project Configurator.", "keywords": []},
+  {"topic": "Working With Lumberyard Projects", "file": "references/projects/working-with-lumberyard-projects.md", "summary": "Open when checking Working With Lumberyard Projects.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

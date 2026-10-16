@@ -1,0 +1,19 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Hmddevice Request Bus", "file": "references/virtual-reality/hmddevice-request-bus/INDEX.md", "summary": "Open when working with Hmddevice Request Bus.", "keywords": []},
+  {"topic": "Samples", "file": "references/virtual-reality/samples/INDEX.md", "summary": "Open when working with Samples.", "keywords": []},
+  {"topic": "Vr Lua Functions", "file": "references/virtual-reality/vr-lua-functions/INDEX.md", "summary": "Open when working with Vr Lua Functions.", "keywords": []},
+  {"topic": "Configuring Your Project For Virtual Reality", "file": "references/virtual-reality/configuring-your-project-for-virtual-reality.md", "summary": "Open when checking Configuring Your Project For Virtual Reality.", "keywords": []},
+  {"topic": "Controller Request Bus", "file": "references/virtual-reality/controller-request-bus.md", "summary": "Open when checking Controller Request Bus.", "keywords": []},
+  {"topic": "Create Virtual Reality Projects In Lumberyard", "file": "references/virtual-reality/create-virtual-reality-projects-in-lumberyard.md", "summary": "Open when checking Create Virtual Reality Projects In Lumberyard.", "keywords": []},
+  {"topic": "Debugging Your Virtual Reality Project", "file": "references/virtual-reality/debugging-your-virtual-reality-project.md", "summary": "Open when checking Debugging Your Virtual Reality Project.", "keywords": []},
+  {"topic": "HMD Framework Gem", "file": "references/virtual-reality/hmd-framework-gem.md", "summary": "Open when checking HMD Framework Gem.", "keywords": []},
+  {"topic": "Instant VR Lua Script Properties", "file": "references/virtual-reality/instant-vr-lua-script-properties.md", "summary": "Open when checking Instant VR Lua Script Properties.", "keywords": []},
+  {"topic": "Null VR Gem", "file": "references/virtual-reality/null-vr-gem.md", "summary": "Open when checking Null VR Gem.", "keywords": []},
+  {"topic": "Previewing Your Virtual Reality Project", "file": "references/virtual-reality/previewing-your-virtual-reality-project.md", "summary": "Open when checking Previewing Your Virtual Reality Project.", "keywords": []},
+  {"topic": "Using EBus Request Bus Interface For Virtual Reality", "file": "references/virtual-reality/using-ebus-request-bus-interface-for-virtual-reality.md", "summary": "Open when checking Using EBus Request Bus Interface For Virtual Reality.", "keywords": []},
+  {"topic": "Using The Instant VR Slice", "file": "references/virtual-reality/using-the-instant-vr-slice.md", "summary": "Open when checking Using The Instant VR Slice.", "keywords": []},
+  {"topic": "Virtual Reality Gems", "file": "references/virtual-reality/virtual-reality-gems.md", "summary": "Open when checking Virtual Reality Gems.", "keywords": []},
+  {"topic": "Virtual Reality Samples Project", "file": "references/virtual-reality/virtual-reality-samples-project.md", "summary": "Open when checking Virtual Reality Samples Project.", "keywords": []},
+  {"topic": "VR Preview", "file": "references/virtual-reality/vr-preview.md", "summary": "Open when checking VR Preview.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

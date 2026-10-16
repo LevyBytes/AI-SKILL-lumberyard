@@ -1,0 +1,11 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Input Component Ebus Interface", "file": "references/input/input-component-ebus-interface/INDEX.md", "summary": "Open when working with Input Component Ebus Interface.", "keywords": []},
+  {"topic": "Input In Amazon Lumberyard", "file": "references/input/input-in-amazon-lumberyard/INDEX.md", "summary": "Open when working with Input In Amazon Lumberyard.", "keywords": []},
+  {"topic": "Virtual Gamepad Gem", "file": "references/input/virtual-gamepad-gem/INDEX.md", "summary": "Open when working with Virtual Gamepad Gem.", "keywords": []},
+  {"topic": "Working With The Input Component", "file": "references/input/working-with-the-input-component/INDEX.md", "summary": "Open when working with Working With The Input Component.", "keywords": []},
+  {"topic": "Gestures Gem", "file": "references/input/gestures-gem.md", "summary": "Open when checking Gestures Gem.", "keywords": []},
+  {"topic": "Input Management Framework Gem", "file": "references/input/input-management-framework-gem.md", "summary": "Open when checking Input Management Framework Gem.", "keywords": []},
+  {"topic": "Input", "file": "references/input/input.md", "summary": "Open when checking Input.", "keywords": []},
+  {"topic": "Starting Point Input Gem", "file": "references/input/starting-point-input-gem.md", "summary": "Open when checking Starting Point Input Gem.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

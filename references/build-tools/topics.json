@@ -1,0 +1,16 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Adding A Spec", "file": "references/build-tools/adding-a-spec/INDEX.md", "summary": "Open when working with Adding A Spec.", "keywords": []},
+  {"topic": "Adding Third Party Libraries", "file": "references/build-tools/adding-third-party-libraries/INDEX.md", "summary": "Open when working with Adding Third Party Libraries.", "keywords": []},
+  {"topic": "Code Generation", "file": "references/build-tools/code-generation/INDEX.md", "summary": "Open when working with Code Generation.", "keywords": []},
+  {"topic": "Configuring System Entities", "file": "references/build-tools/configuring-system-entities/INDEX.md", "summary": "Open when working with Configuring System Entities.", "keywords": []},
+  {"topic": "Creating An Az Module That Is Not A Gem", "file": "references/build-tools/creating-an-az-module-that-is-not-a-gem/INDEX.md", "summary": "Open when working with Creating An Az Module That Is Not A Gem.", "keywords": []},
+  {"topic": "Parts Of An Az Module Explained", "file": "references/build-tools/parts-of-an-az-module-explained/INDEX.md", "summary": "Open when working with Parts Of An Az Module Explained.", "keywords": []},
+  {"topic": "System Components", "file": "references/build-tools/system-components/INDEX.md", "summary": "Open when working with System Components.", "keywords": []},
+  {"topic": "Waf", "file": "references/build-tools/waf/INDEX.md", "summary": "Open when working with Waf.", "keywords": []},
+  {"topic": "Calling The Module From External Code", "file": "references/build-tools/calling-the-module-from-external-code.md", "summary": "Open when checking Calling The Module From External Code.", "keywords": []},
+  {"topic": "Gems And AZ Modules", "file": "references/build-tools/gems-and-az-modules.md", "summary": "Open when checking Gems And AZ Modules.", "keywords": []},
+  {"topic": "The AZ Bootstrapping Process", "file": "references/build-tools/the-az-bootstrapping-process.md", "summary": "Open when checking The AZ Bootstrapping Process.", "keywords": []},
+  {"topic": "Using AZ Modules To Initialize Gems", "file": "references/build-tools/using-az-modules-to-initialize-gems.md", "summary": "Open when checking Using AZ Modules To Initialize Gems.", "keywords": []},
+  {"topic": "Using Uber Files", "file": "references/build-tools/using-uber-files.md", "summary": "Open when checking Using Uber Files.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

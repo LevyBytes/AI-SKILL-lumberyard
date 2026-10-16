@@ -1,0 +1,23 @@
+# Applying Silhouette Parallax Occlusion Mapping \(SPOM\)
+
+<a id="source-applying-silhouette-parallax-occlusion-mapping-spom"></a> <a id="source-applying-silhouette-parallax-occlusion-mapping-spom-1"></a>
+
+Work through the procedure below to apply SPOM.
+
+**To apply Silhouette Parallax Occlusion Mapping**
+
+1. From Lumberyard Editor, click **Tools**, **Material Editor**.
+
+1. Within the left tree, pick the asset you want.
+
+1. In the right pane, under **Shader Generation Params**, enable **Parallax occlusion mapping with silhouette**.
+
+1. Under **Shader Params**, tune the values of the parameters below.
+
+1. **Height bias** – Shifts the plane on which the displacement gets applied. Doing so closes gaps in meshes and stops objects from displacing other objects positioned above them.
+
+1. **Self shadow strength** – Adjusts how strong the self-shadowing is. A higher value lays down more shadowing.
+
+1. **Silhouette POM Displacement** – Controls the SPOM depth. Raising the value deepens the effect.
+
+1. Under **Texture Maps**, fill in the paths to the various textures.

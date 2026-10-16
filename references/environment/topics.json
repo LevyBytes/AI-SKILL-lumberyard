@@ -1,0 +1,6 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Sky And Weather", "file": "references/environment/sky-and-weather/INDEX.md", "summary": "Open when working with Sky And Weather.", "keywords": []},
+  {"topic": "Terrain And Vegetation", "file": "references/environment/terrain-and-vegetation/INDEX.md", "summary": "Open when working with Terrain And Vegetation.", "keywords": []},
+  {"topic": "Water And Roads", "file": "references/environment/water-and-roads/INDEX.md", "summary": "Open when working with Water And Roads.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

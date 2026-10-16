@@ -1,0 +1,14 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Asset Memory Analyzer Gem", "file": "references/debugging/asset-memory-analyzer-gem/INDEX.md", "summary": "Open when working with Asset Memory Analyzer Gem.", "keywords": []},
+  {"topic": "Creating And Using Annotations", "file": "references/debugging/creating-and-using-annotations/INDEX.md", "summary": "Open when working with Creating And Using Annotations.", "keywords": []},
+  {"topic": "Debugging Issues", "file": "references/debugging/debugging-issues/INDEX.md", "summary": "Open when working with Debugging Issues.", "keywords": []},
+  {"topic": "Profiler Tutorial", "file": "references/debugging/profiler-tutorial/INDEX.md", "summary": "Open when working with Profiler Tutorial.", "keywords": []},
+  {"topic": "Troubleshooting Lumberyard Issues On Android", "file": "references/debugging/troubleshooting-lumberyard-issues-on-android/INDEX.md", "summary": "Open when working with Troubleshooting Lumberyard Issues On Android.", "keywords": []},
+  {"topic": "Using The Profiler For Cpu Usage", "file": "references/debugging/using-the-profiler-for-cpu-usage/INDEX.md", "summary": "Open when working with Using The Profiler For Cpu Usage.", "keywords": []},
+  {"topic": "Profiler", "file": "references/debugging/profiler.md", "summary": "Open when checking Profiler.", "keywords": []},
+  {"topic": "Rad Telemetry Gem", "file": "references/debugging/rad-telemetry-gem.md", "summary": "Open when checking Rad Telemetry Gem.", "keywords": []},
+  {"topic": "Tracing", "file": "references/debugging/tracing.md", "summary": "Open when checking Tracing.", "keywords": []},
+  {"topic": "Using Profiler For Vram", "file": "references/debugging/using-profiler-for-vram.md", "summary": "Open when checking Using Profiler For Vram.", "keywords": []},
+  {"topic": "Using The Sys Asserts Console Variable Cvar", "file": "references/debugging/using-the-sys-asserts-console-variable-cvar.md", "summary": "Open when checking Using The Sys Asserts Console Variable Cvar.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

@@ -1,0 +1,33 @@
+# Resource Manager references
+
+- [Add CLI Commands](add-cli-commands.md) — Open when checking Add CLI Commands.
+- [Add CLI View Commands](add-cli-view-commands.md) — Open when checking Add CLI View Commands.
+- [Add Gui Commands](add-gui-commands.md) — Open when checking Add Gui Commands.
+- [Add Gui View Commands](add-gui-view-commands.md) — Open when checking Add Gui View Commands.
+- [After Project Updated](after-project-updated.md) — Open when checking After Project Updated.
+- [After Resource Group Updated](after-resource-group-updated.md) — Open when checking After Resource Group Updated.
+- [Awscontext Object](awscontext-object.md) — Open when checking Awscontext Object.
+- [Awscredentials Object](awscredentials-object.md) — Open when checking Awscredentials Object.
+- [Before Project Updated](before-project-updated.md) — Open when checking Before Project Updated.
+- [Before Resource Group Updated](before-resource-group-updated.md) — Open when checking Before Resource Group Updated.
+- [Cloud Canvas Resource Manager Objects](cloud-canvas-resource-manager-objects.md) — Open when checking Cloud Canvas Resource Manager Objects.
+- [Cloud Gem Framework Resource Manager Hooks](cloud-gem-framework-resource-manager-hooks.md) — Open when checking Cloud Gem Framework Resource Manager Hooks.
+- [Command Hook Functions](command-hook-functions.md) — Open when checking Command Hook Functions.
+- [Config Context Object](config-context-object.md) — Open when checking Config Context Object.
+- [Context Object](context-object.md) — Open when checking Context Object.
+- [Futureproofing Your Functions](futureproofing-your-functions.md) — Open when checking Futureproofing Your Functions.
+- [Gather Writable Check List](gather-writable-check-list.md) — Open when checking Gather Writable Check List.
+- [Gem Context Object](gem-context-object.md) — Open when checking Gem Context Object.
+- [Gem Object](gem-object.md) — Open when checking Gem Object.
+- [Handled Error Object](handled-error-object.md) — Open when checking Handled Error Object.
+- [Hook Context Object](hook-context-object.md) — Open when checking Hook Context Object.
+- [Hook Function Parameters](hook-function-parameters.md) — Open when checking Hook Function Parameters.
+- [Hook Module Object](hook-module-object.md) — Open when checking Hook Module Object.
+- [Project Settings Object](project-settings-object.md) — Open when checking Project Settings Object.
+- [Resource Group Context Object](resource-group-context-object.md) — Open when checking Resource Group Context Object.
+- [Resource Group Object](resource-group-object.md) — Open when checking Resource Group Object.
+- [Stack Context Object](stack-context-object.md) — Open when checking Stack Context Object.
+- [Update Hook Functions](update-hook-functions.md) — Open when checking Update Hook Functions.
+- [Uploader Object](uploader-object.md) — Open when checking Uploader Object.
+- [View Context Object](view-context-object.md) — Open when checking View Context Object.
+- [Reference Language Selection](../../../languages.md) — Open when you need a language version of this skill's references other than English.

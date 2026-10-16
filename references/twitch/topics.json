@@ -1,0 +1,13 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Twitch Api Notify Bus", "file": "references/twitch/twitch-api-notify-bus/INDEX.md", "summary": "Open when working with Twitch Api Notify Bus.", "keywords": []},
+  {"topic": "Twitch Api Request Bus", "file": "references/twitch/twitch-api-request-bus/INDEX.md", "summary": "Open when working with Twitch Api Request Bus.", "keywords": []},
+  {"topic": "Chat Play Gem", "file": "references/twitch/chat-play-gem.md", "summary": "Open when checking Chat Play Gem.", "keywords": []},
+  {"topic": "Engaging Broadcasters And Viewers On Twitch", "file": "references/twitch/engaging-broadcasters-and-viewers-on-twitch.md", "summary": "Open when checking Engaging Broadcasters And Viewers On Twitch.", "keywords": []},
+  {"topic": "Twitch API Gem", "file": "references/twitch/twitch-api-gem.md", "summary": "Open when checking Twitch API Gem.", "keywords": []},
+  {"topic": "Twitch C API Reference", "file": "references/twitch/twitch-c-api-reference.md", "summary": "Open when checking Twitch C API Reference.", "keywords": []},
+  {"topic": "Twitch Chat Gem", "file": "references/twitch/twitch-chat-gem.md", "summary": "Open when checking Twitch Chat Gem.", "keywords": []},
+  {"topic": "Twitch Chat Play System", "file": "references/twitch/twitch-chat-play-system.md", "summary": "Open when checking Twitch Chat Play System.", "keywords": []},
+  {"topic": "Twitch V5 Gem", "file": "references/twitch/twitch-v5-gem.md", "summary": "Open when checking Twitch V5 Gem.", "keywords": []},
+  {"topic": "Using The Twitch Chat Gem", "file": "references/twitch/using-the-twitch-chat-gem.md", "summary": "Open when checking Using The Twitch Chat Gem.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

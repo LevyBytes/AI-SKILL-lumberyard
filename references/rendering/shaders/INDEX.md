@@ -1,0 +1,46 @@
+# Shaders references
+
+- [Geometry Beam Shader](geometry-beam-shader/INDEX.md) — Open when working with Geometry Beam Shader.
+- [Glass Shader](glass-shader/INDEX.md) — Open when working with Glass Shader.
+- [Hair Shader](hair-shader/INDEX.md) — Open when working with Hair Shader.
+- [Illum Shader](illum-shader/INDEX.md) — Open when working with Illum Shader.
+- [Particles Shader](particles-shader/INDEX.md) — Open when working with Particles Shader.
+- [Remote Shader Compiler](remote-shader-compiler/INDEX.md) — Open when working with Remote Shader Compiler.
+- [Shader Cache And Generation](shader-cache-and-generation/INDEX.md) — Open when working with Shader Cache And Generation.
+- [Vegetation Shader](vegetation-shader/INDEX.md) — Open when working with Vegetation Shader.
+- [Water Shader](water-shader/INDEX.md) — Open when working with Water Shader.
+- [Water Volume Shader](water-volume-shader/INDEX.md) — Open when working with Water Volume Shader.
+- [3dsmax Fur Previsualization](3dsmax-fur-previsualization.md) — Open when checking 3dsmax Fur Previsualization.
+- [Bending](bending.md) — Open when checking Bending.
+- [Common Cloud Shader](common-cloud-shader.md) — Open when checking Common Cloud Shader.
+- [Developing A Custom Shader](developing-a-custom-shader.md) — Open when checking Developing A Custom Shader.
+- [Distance Clouds Shader](distance-clouds-shader.md) — Open when checking Distance Clouds Shader.
+- [Eye Shader](eye-shader.md) — Open when checking Eye Shader.
+- [Fur Combing](fur-combing.md) — Open when checking Fur Combing.
+- [Fur Console Variables](fur-console-variables.md) — Open when checking Fur Console Variables.
+- [Fur Features](fur-features.md) — Open when checking Fur Features.
+- [Fur Shader](fur-shader.md) — Open when checking Fur Shader.
+- [Generating Shader Combinations](generating-shader-combinations.md) — Open when checking Generating Shader Combinations.
+- [Hot Reloading Of Shaders](hot-reloading-of-shaders.md) — Open when checking Hot Reloading Of Shaders.
+- [Human Skin Shader](human-skin-shader.md) — Open when checking Human Skin Shader.
+- [Level Of Detail](level-of-detail.md) — Open when checking Level Of Detail.
+- [Light Beam Shader](light-beam-shader.md) — Open when checking Light Beam Shader.
+- [Material Settings](material-settings.md) — Open when checking Material Settings.
+- [Maya Fur Previsualization](maya-fur-previsualization.md) — Open when checking Maya Fur Previsualization.
+- [Motion Bending](motion-bending.md) — Open when checking Motion Bending.
+- [Particle Imposter Shader](particle-imposter-shader.md) — Open when checking Particle Imposter Shader.
+- [Physically Based Shaders Pbs Gem](physically-based-shaders-pbs-gem.md) — Open when checking Physically Based Shaders Pbs Gem.
+- [Scopes Shader](scopes-shader.md) — Open when checking Scopes Shader.
+- [Shader Compiler Proxy](shader-compiler-proxy.md) — Open when checking Shader Compiler Proxy.
+- [Shader Development Best Practices](shader-development-best-practices.md) — Open when checking Shader Development Best Practices.
+- [Shader Reference](shader-reference.md) — Open when checking Shader Reference.
+- [Shader Rendering Pipeline](shader-rendering-pipeline.md) — Open when checking Shader Rendering Pipeline.
+- [Shader Rendering System](shader-rendering-system.md) — Open when checking Shader Rendering System.
+- [Sky Hdr Shader](sky-hdr-shader.md) — Open when checking Sky Hdr Shader.
+- [Sky Shader](sky-shader.md) — Open when checking Sky Shader.
+- [Templ Beam Proc Shader](templ-beam-proc-shader.md) — Open when checking Templ Beam Proc Shader.
+- [Terrain Layer Shader](terrain-layer-shader.md) — Open when checking Terrain Layer Shader.
+- [Volume Object Shader](volume-object-shader.md) — Open when checking Volume Object Shader.
+- [Waterfall Shader](waterfall-shader.md) — Open when checking Waterfall Shader.
+- [Wind Bending](wind-bending.md) — Open when checking Wind Bending.
+- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.

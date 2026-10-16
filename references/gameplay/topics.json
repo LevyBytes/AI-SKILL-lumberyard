@@ -1,0 +1,9 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Game State Gem", "file": "references/gameplay/game-state-gem/INDEX.md", "summary": "Open when working with Game State Gem.", "keywords": []},
+  {"topic": "In App Purchases Gem", "file": "references/gameplay/in-app-purchases-gem/INDEX.md", "summary": "Open when working with In App Purchases Gem.", "keywords": []},
+  {"topic": "Navigation And Ai", "file": "references/gameplay/navigation-and-ai/INDEX.md", "summary": "Open when working with Navigation And Ai.", "keywords": []},
+  {"topic": "Game State Samples Gem", "file": "references/gameplay/game-state-samples-gem.md", "summary": "Open when checking Game State Samples Gem.", "keywords": []},
+  {"topic": "Process Life Management Gem", "file": "references/gameplay/process-life-management-gem.md", "summary": "Open when checking Process Life Management Gem.", "keywords": []},
+  {"topic": "User Login Default Gem", "file": "references/gameplay/user-login-default-gem.md", "summary": "Open when checking User Login Default Gem.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

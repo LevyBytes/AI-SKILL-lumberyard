@@ -1,0 +1,20 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Component Mode", "file": "references/editor/component-mode/INDEX.md", "summary": "Open when working with Component Mode.", "keywords": []},
+  {"topic": "Customizing Lumberyard Editor", "file": "references/editor/customizing-lumberyard-editor/INDEX.md", "summary": "Open when working with Customizing Lumberyard Editor.", "keywords": []},
+  {"topic": "Lumberyard Editors And Tools", "file": "references/editor/lumberyard-editors-and-tools/INDEX.md", "summary": "Open when working with Lumberyard Editors And Tools.", "keywords": []},
+  {"topic": "Python Editor Bindings Gem Examples", "file": "references/editor/python-editor-bindings-gem-examples/INDEX.md", "summary": "Open when working with Python Editor Bindings Gem Examples.", "keywords": []},
+  {"topic": "Using The Menu Bar", "file": "references/editor/using-the-menu-bar/INDEX.md", "summary": "Open when working with Using The Menu Bar.", "keywords": []},
+  {"topic": "Automating The Lumberyard Editor With The Python Editor Bindings Gem", "file": "python-editor-bindings-automation.md", "summary": "Open when checking Automating The Lumberyard Editor With The Python Editor Bindings Gem.", "keywords": []},
+  {"topic": "Interactive Element Controls", "file": "references/editor/interactive-element-controls.md", "summary": "Open when checking Interactive Element Controls.", "keywords": []},
+  {"topic": "Lumberyard Editor Interface", "file": "references/editor/lumberyard-editor-interface.md", "summary": "Open when checking Lumberyard Editor Interface.", "keywords": []},
+  {"topic": "Lumberyard UI 2 0 Developer Documentation", "file": "references/editor/lumberyard-ui-2-0-developer-documentation.md", "summary": "Open when checking Lumberyard UI 2 0 Developer Documentation.", "keywords": []},
+  {"topic": "Restoring The Default Layout For Lumberyard Editor", "file": "references/editor/restoring-the-default-layout-for-lumberyard-editor.md", "summary": "Open when checking Restoring The Default Layout For Lumberyard Editor.", "keywords": []},
+  {"topic": "Universal Remote Console", "file": "references/editor/universal-remote-console.md", "summary": "Open when checking Universal Remote Console.", "keywords": []},
+  {"topic": "Using Keyboard Shortcuts", "file": "references/editor/using-keyboard-shortcuts.md", "summary": "Open when checking Using Keyboard Shortcuts.", "keywords": []},
+  {"topic": "Using Lumberyard Editor", "file": "references/editor/using-lumberyard-editor.md", "summary": "Open when checking Using Lumberyard Editor.", "keywords": []},
+  {"topic": "Using The Bottom Toolbar", "file": "references/editor/using-the-bottom-toolbar.md", "summary": "Open when checking Using The Bottom Toolbar.", "keywords": []},
+  {"topic": "Using The Console Window", "file": "references/editor/using-the-console-window.md", "summary": "Open when checking Using The Console Window.", "keywords": []},
+  {"topic": "Using The Top Toolbar", "file": "references/editor/using-the-top-toolbar.md", "summary": "Open when checking Using The Top Toolbar.", "keywords": []},
+  {"topic": "Using The Viewport", "file": "references/editor/using-the-viewport.md", "summary": "Open when checking Using The Viewport.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

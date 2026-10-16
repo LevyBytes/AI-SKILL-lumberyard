@@ -1,0 +1,68 @@
+# Sky And Weather references
+
+- [Fog Volume](fog-volume/INDEX.md) — Open when working with Fog Volume.
+- [Rain](rain/INDEX.md) — Open when working with Rain.
+- [Sky Cloud](sky-cloud/INDEX.md) — Open when working with Sky Cloud.
+- [Sky Highlight](sky-highlight/INDEX.md) — Open when working with Sky Highlight.
+- [Snow](snow/INDEX.md) — Open when working with Snow.
+- [Time Of Day Parameters](time-of-day-parameters/INDEX.md) — Open when working with Time Of Day Parameters.
+- [Adding 3d Cloud Shadows](adding-3d-cloud-shadows.md) — Open when checking Adding 3d Cloud Shadows.
+- [Adding Cascaded Sun Shadows](adding-cascaded-sun-shadows.md) — Open when checking Adding Cascaded Sun Shadows.
+- [Adding Clouds](adding-clouds.md) — Open when checking Adding Clouds.
+- [Adding Fog Beneath Water](adding-fog-beneath-water.md) — Open when checking Adding Fog Beneath Water.
+- [Adding Global Wind](adding-global-wind.md) — Open when checking Adding Global Wind.
+- [Adding Localized Wind](adding-localized-wind.md) — Open when checking Adding Localized Wind.
+- [Adding Ocean Wind](adding-ocean-wind.md) — Open when checking Adding Ocean Wind.
+- [Adding Sky Effects](adding-sky-effects.md) — Open when checking Adding Sky Effects.
+- [Adding Sun Rays](adding-sun-rays.md) — Open when checking Adding Sun Rays.
+- [Adding Weather Effects](adding-weather-effects.md) — Open when checking Adding Weather Effects.
+- [Adding Wind Effects](adding-wind-effects.md) — Open when checking Adding Wind Effects.
+- [Applying Skybox Materials To A Skybox](applying-skybox-materials-to-a-skybox.md) — Open when checking Applying Skybox Materials To A Skybox.
+- [Best Practices For Volumetric Fog](best-practices-for-volumetric-fog.md) — Open when checking Best Practices For Volumetric Fog.
+- [Changing Skybox Parameters](changing-skybox-parameters.md) — Open when checking Changing Skybox Parameters.
+- [Console Variables For Fog](console-variables-for-fog.md) — Open when checking Console Variables For Fog.
+- [Console Variables For Volumetric Fog](console-variables-for-volumetric-fog.md) — Open when checking Console Variables For Volumetric Fog.
+- [Creating A Dynamic Daytime Sky](creating-a-dynamic-daytime-sky.md) — Open when checking Creating A Dynamic Daytime Sky.
+- [Creating A Dynamic Night Sky](creating-a-dynamic-night-sky.md) — Open when checking Creating A Dynamic Night Sky.
+- [Creating Skybox Materials](creating-skybox-materials.md) — Open when checking Creating Skybox Materials.
+- [Creating Static Skyboxes](creating-static-skyboxes.md) — Open when checking Creating Static Skyboxes.
+- [Creating Time Of Day Sky Effects](creating-time-of-day-sky-effects.md) — Open when checking Creating Time Of Day Sky Effects.
+- [Creating Wind Areas](creating-wind-areas.md) — Open when checking Creating Wind Areas.
+- [Fog Systems](fog-systems.md) — Open when checking Fog Systems.
+- [Generating Stars Dat File](generating-stars-dat-file.md) — Open when checking Generating Stars Dat File.
+- [Get Moon Latitude](get-moon-latitude.md) — Open when checking Get Moon Latitude.
+- [Get Moon Longitude](get-moon-longitude.md) — Open when checking Get Moon Longitude.
+- [Get Sun Latitude](get-sun-latitude.md) — Open when checking Get Sun Latitude.
+- [Get Sun Longitude](get-sun-longitude.md) — Open when checking Get Sun Longitude.
+- [Get Time Of Day Speed](get-time-of-day-speed.md) — Open when checking Get Time Of Day Speed.
+- [Get Time Of Day](get-time-of-day.md) — Open when checking Get Time Of Day.
+- [Get Wind Direction](get-wind-direction.md) — Open when checking Get Wind Direction.
+- [Load Definition File](load-definition-file.md) — Open when checking Load Definition File.
+- [Placing Distance Clouds](placing-distance-clouds.md) — Open when checking Placing Distance Clouds.
+- [Rain Gem](rain-gem.md) — Open when checking Rain Gem.
+- [Set Moon Latitude](set-moon-latitude.md) — Open when checking Set Moon Latitude.
+- [Set Moon Longitude](set-moon-longitude.md) — Open when checking Set Moon Longitude.
+- [Set Skybox Angle](set-skybox-angle.md) — Open when checking Set Skybox Angle.
+- [Set Skybox Stretch](set-skybox-stretch.md) — Open when checking Set Skybox Stretch.
+- [Set Sun Latitude](set-sun-latitude.md) — Open when checking Set Sun Latitude.
+- [Set Sun Longitude](set-sun-longitude.md) — Open when checking Set Sun Longitude.
+- [Set Time Of Day Speed](set-time-of-day-speed.md) — Open when checking Set Time Of Day Speed.
+- [Set Time Of Day](set-time-of-day.md) — Open when checking Set Time Of Day.
+- [Set Wind Direction](set-wind-direction.md) — Open when checking Set Wind Direction.
+- [Setting A Day Night Cycle](setting-a-day-night-cycle.md) — Open when checking Setting A Day Night Cycle.
+- [Setting Cloud Shading Parameters](setting-cloud-shading-parameters.md) — Open when checking Setting Cloud Shading Parameters.
+- [Setting Dawn And Dusk Effects](setting-dawn-and-dusk-effects.md) — Open when checking Setting Dawn And Dusk Effects.
+- [Setting Daytime Atmospheric Effects](setting-daytime-atmospheric-effects.md) — Open when checking Setting Daytime Atmospheric Effects.
+- [Setting Global Time Of Day Fog](setting-global-time-of-day-fog.md) — Open when checking Setting Global Time Of Day Fog.
+- [Setting Global Time Of Day Volumetric Fog](setting-global-time-of-day-volumetric-fog.md) — Open when checking Setting Global Time Of Day Volumetric Fog.
+- [Setting Moon Parameters](setting-moon-parameters.md) — Open when checking Setting Moon Parameters.
+- [Setting Nighttime Atmospheric Effects](setting-nighttime-atmospheric-effects.md) — Open when checking Setting Nighttime Atmospheric Effects.
+- [Setting Sun Parameters And Console Variables](setting-sun-parameters-and-console-variables.md) — Open when checking Setting Sun Parameters And Console Variables.
+- [Setting Sun Shadow Settings](setting-sun-shadow-settings.md) — Open when checking Setting Sun Shadow Settings.
+- [Sky Clouds Gem](sky-clouds-gem.md) — Open when checking Sky Clouds Gem.
+- [Snow Gem](snow-gem.md) — Open when checking Snow Gem.
+- [Standard Fog](standard-fog.md) — Open when checking Standard Fog.
+- [Switching Skyboxes With The Script Canvas Editor](switching-skyboxes-with-the-script-canvas-editor.md) — Open when checking Switching Skyboxes With The Script Canvas Editor.
+- [Using Fog Volumes](using-fog-volumes.md) — Open when checking Using Fog Volumes.
+- [Volumetric Fog](volumetric-fog.md) — Open when checking Volumetric Fog.
+- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.

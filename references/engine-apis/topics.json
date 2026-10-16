@@ -1,0 +1,17 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Az Console", "file": "references/engine-apis/az-console/INDEX.md", "summary": "Open when working with Az Console.", "keywords": []},
+  {"topic": "Az Event", "file": "references/engine-apis/az-event/INDEX.md", "summary": "Open when working with Az Event.", "keywords": []},
+  {"topic": "Az Interface", "file": "references/engine-apis/az-interface/INDEX.md", "summary": "Open when working with Az Interface.", "keywords": []},
+  {"topic": "Console In Depth", "file": "references/engine-apis/console-in-depth/INDEX.md", "summary": "Open when working with Console In Depth.", "keywords": []},
+  {"topic": "Console Variable Tutorial", "file": "references/engine-apis/console-variable-tutorial/INDEX.md", "summary": "Open when working with Console Variable Tutorial.", "keywords": []},
+  {"topic": "Lumberyard Programming Concepts And Resources", "file": "references/engine-apis/lumberyard-programming-concepts-and-resources/INDEX.md", "summary": "Open when working with Lumberyard Programming Concepts And Resources.", "keywords": []},
+  {"topic": "Memory", "file": "references/engine-apis/memory/INDEX.md", "summary": "Open when working with Memory.", "keywords": []},
+  {"topic": "Reflection And Serialization", "file": "references/engine-apis/reflection-and-serialization/INDEX.md", "summary": "Open when working with Reflection And Serialization.", "keywords": []},
+  {"topic": "Storage", "file": "references/engine-apis/storage/INDEX.md", "summary": "Open when working with Storage.", "keywords": []},
+  {"topic": "C Best Practices For Amazon Lumberyard", "file": "references/engine-apis/c-best-practices-for-amazon-lumberyard.md", "summary": "Open when checking C Best Practices For Amazon Lumberyard.", "keywords": []},
+  {"topic": "Game Startup Sequence", "file": "references/engine-apis/game-startup-sequence.md", "summary": "Open when checking Game Startup Sequence.", "keywords": []},
+  {"topic": "Programming In Lumberyard", "file": "references/engine-apis/programming-in-lumberyard.md", "summary": "Open when checking Programming In Lumberyard.", "keywords": []},
+  {"topic": "Use AZ Core Standard Containers", "file": "references/engine-apis/use-az-core-standard-containers.md", "summary": "Open when checking Use AZ Core Standard Containers.", "keywords": []},
+  {"topic": "Working With Amazon Lumberyard Systems APIs", "file": "references/engine-apis/working-with-amazon-lumberyard-systems-apis.md", "summary": "Open when checking Working With Amazon Lumberyard Systems APIs.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

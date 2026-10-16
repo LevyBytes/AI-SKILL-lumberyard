@@ -1,0 +1,25 @@
+# Waf references
+
+- [Adding A Build Module](adding-a-build-module/INDEX.md) — Open when working with Adding A Build Module.
+- [Adding A Game Project](adding-a-game-project/INDEX.md) — Open when working with Adding A Game Project.
+- [Adding Qt 5 Content To Waf](adding-qt-5-content-to-waf/INDEX.md) — Open when working with Adding Qt 5 Content To Waf.
+- [Adding User Settings To Waf](adding-user-settings-to-waf/INDEX.md) — Open when working with Adding User Settings To Waf.
+- [Creating Third Party Library Configuration Files For Waf](creating-third-party-library-configuration-files-for-waf/INDEX.md) — Open when working with Creating Third Party Library Configuration Files For Waf.
+- [Using The Waf Artifacts Cache](using-the-waf-artifacts-cache/INDEX.md) — Open when working with Using The Waf Artifacts Cache.
+- [Waf Commands And Options](waf-commands-and-options/INDEX.md) — Open when working with Waf Commands And Options.
+- [Waf Extensions](waf-extensions/INDEX.md) — Open when working with Waf Extensions.
+- [Waf File Lists Waf Files](waf-file-lists-waf-files/INDEX.md) — Open when working with Waf File Lists Waf Files.
+- [Waf User Options And Settings](waf-user-options-and-settings/INDEX.md) — Open when working with Waf User Options And Settings.
+- [Debugging Waf](debugging-waf.md) — Open when checking Debugging Waf.
+- [Launching The Game Project](launching-the-game-project.md) — Open when checking Launching The Game Project.
+- [Setting Up Py Charm For Debugging Waf](setting-up-py-charm-for-debugging-waf.md) — Open when checking Setting Up Py Charm For Debugging Waf.
+- [Using The Waf Build System](using-the-waf-build-system.md) — Open when checking Using The Waf Build System.
+- [Using Waf](using-waf.md) — Open when checking Using Waf.
+- [Waf Branch Spec Waf Branch Spec Py](waf-branch-spec-waf-branch-spec-py.md) — Open when checking Waf Branch Spec Waf Branch Spec Py.
+- [Waf File System](waf-file-system.md) — Open when checking Waf File System.
+- [Waf Module Files Wscript](waf-module-files-wscript.md) — Open when checking Waf Module Files Wscript.
+- [Waf Project Settings](waf-project-settings.md) — Open when checking Waf Project Settings.
+- [Waf Projects File Project JSON](waf-projects-file-project-json.md) — Open when checking Waf Projects File Project JSON.
+- [Waf Spec Files JSON](waf-spec-files-json.md) — Open when checking Waf Spec Files JSON.
+- [Waf Supported Operating Systems And Compilers](waf-supported-operating-systems-and-compilers.md) — Open when checking Waf Supported Operating Systems And Compilers.
+- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.

@@ -1,0 +1,15 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Creating A Gem With The Project Configurator", "file": "references/gems/creating-a-gem-with-the-project-configurator/INDEX.md", "summary": "Open when working with Creating A Gem With The Project Configurator.", "keywords": []},
+  {"topic": "Gem Configuration Examples", "file": "references/gems/gem-configuration-examples/INDEX.md", "summary": "Open when working with Gem Configuration Examples.", "keywords": []},
+  {"topic": "Gem Structure", "file": "references/gems/gem-structure/INDEX.md", "summary": "Open when working with Gem Structure.", "keywords": []},
+  {"topic": "Add Modular Features And Assets With Gems", "file": "references/gems/add-modular-features-and-assets-with-gems.md", "summary": "Open when checking Add Modular Features And Assets With Gems.", "keywords": []},
+  {"topic": "Compressing Your Gem", "file": "references/gems/compressing-your-gem.md", "summary": "Open when checking Compressing Your Gem.", "keywords": []},
+  {"topic": "Creating A Gem From The Command Line", "file": "references/gems/creating-a-gem-from-the-command-line.md", "summary": "Open when checking Creating A Gem From The Command Line.", "keywords": []},
+  {"topic": "Creating A Gem", "file": "references/gems/creating-a-gem.md", "summary": "Open when checking Creating A Gem.", "keywords": []},
+  {"topic": "Creating A New Empty Gem", "file": "references/gems/creating-a-new-empty-gem.md", "summary": "Open when checking Creating A New Empty Gem.", "keywords": []},
+  {"topic": "Enabling Gems", "file": "references/gems/enabling-gems.md", "summary": "Open when checking Enabling Gems.", "keywords": []},
+  {"topic": "Gems Available In Lumberyard", "file": "references/gems/gems-available-in-lumberyard.md", "summary": "Open when checking Gems Available In Lumberyard.", "keywords": []},
+  {"topic": "Programming With Gems", "file": "references/gems/programming-with-gems.md", "summary": "Open when checking Programming With Gems.", "keywords": []},
+  {"topic": "Testing Your Gem", "file": "references/gems/testing-your-gem.md", "summary": "Open when checking Testing Your Gem.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

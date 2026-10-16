@@ -1,0 +1,8 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Font Features", "file": "references/localization/font-features.md", "summary": "Open when checking Font Features.", "keywords": []},
+  {"topic": "Localization Checklist", "file": "references/localization/localization-checklist.md", "summary": "Open when checking Localization Checklist.", "keywords": []},
+  {"topic": "Localization Initialization", "file": "references/localization/localization-initialization.md", "summary": "Open when checking Localization Initialization.", "keywords": []},
+  {"topic": "Localizing Game Projects", "file": "references/localization/localizing-game-projects.md", "summary": "Open when checking Localizing Game Projects.", "keywords": []},
+  {"topic": "UI System Localization Features", "file": "references/localization/ui-system-localization-features.md", "summary": "Open when checking UI System Localization Features.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}

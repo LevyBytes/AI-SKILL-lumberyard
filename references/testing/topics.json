@@ -1,0 +1,7 @@
+{"schema_version": 1, "topics": [
+  {"topic": "Using Az Test Scanner", "file": "references/testing/using-az-test-scanner/INDEX.md", "summary": "Open when working with Using Az Test Scanner.", "keywords": []},
+  {"topic": "Writing Tests For Az Test", "file": "references/testing/writing-tests-for-az-test/INDEX.md", "summary": "Open when working with Writing Tests For Az Test.", "keywords": []},
+  {"topic": "AZ Interface Unit Testing", "file": "references/testing/az-interface-unit-testing.md", "summary": "Open when checking AZ Interface Unit Testing.", "keywords": []},
+  {"topic": "Profiling Testing And Debugging Game Projects", "file": "references/testing/profiling-testing-and-debugging-game-projects.md", "summary": "Open when checking Profiling Testing And Debugging Game Projects.", "keywords": []},
+  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+]}
