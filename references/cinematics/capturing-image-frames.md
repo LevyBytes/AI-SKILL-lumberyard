@@ -45,8 +45,16 @@ Image frames can be captured as a sequence runs in game mode.
 1. Within the Track View, right-click the **Director** node and choose **Add Track**, **Capture**.
 
 1. Double-click the new track to drop in a capture keyframe. The following key properties are available to set:
-****
-[[See the AWS documentation website for more details]]
+
+   | Key property | Description |
+   | --- | --- |
+   | **Duration** | Length of the capture, in seconds. |
+   | **Time Step** | A fixed time step, in seconds, that locks the frame rate: time step = 1/number of frames, so `.0333` gives a game frame rate of 30 fps. |
+   | **Output Format** | File format of the captured images. |
+   | **Output Prefix** | Text placed before each image file name; reusing the sequence name keeps the files easy to identify. |
+   | **Output Folder** | Folder for the image files, under `lumberyard_version\dev\Cache\project_name\pc\project_name\`. |
+   | **Buffer(s) to capture** | What each image holds: **Color** (RGB pixels) or **Color+Alpha** (RGB pixels plus the alpha channel). Capturing alpha requires **Output Format** set to **tga**. |
+   | **Just 1 Frame** | Captures a single frame instead of a series. |
 
 1. Build a Script Canvas graph that plays the sequence the moment the game starts.
 

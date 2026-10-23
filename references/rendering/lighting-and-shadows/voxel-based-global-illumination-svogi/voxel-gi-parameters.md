@@ -11,8 +11,22 @@ For global illumination, the sun, the seven biggest static lights in the scene, 
 1. From Lumberyard Editor, choose **Tools**, **Terrain Tool**, **Environment**.
 
 1. Within the **Environment** panel, under **Total_Illumination_v2**, tune the following settings however you need.
-****
-[[See the AWS documentation website for more details]]
+
+   | Parameter | Description |
+   | --- | --- |
+   | Active | Turns voxel GI on for the level. |
+   | Integration mode | `0`, `1` or `2`: 0 is AO plus sun bounce, 1 is diffuse GI (experimental), 2 is full GI (experimental). See Integration Modes. |
+   | Number of bounces | Most indirect bounces allowed. The first indirect bounce is fully dynamic; later bounces are cached in the SVO and stay mostly static. |
+   | Diffuse cone width | Width of the diffuse cone. Wider cones run faster but can over-occlude and leak more light. |
+   | Cone max length | Longest tracing ray, in meters; shorter rays run faster. |
+   | Use light probes | In integration mode 0, enabling it multiplies environment probe lighting by GI, and disabling it replaces the probes' diffuse contribution with GI. In modes 1 and 2, enabling it takes sky light from the global environment probe instead of the **Time Of Day** fog color. |
+   | Injection multiplier | Scales light injection, which sets how intense bounce light is. |
+   | Ambient offset red | Amount of red in the environment; higher values add red to the level. |
+   | Ambient offset green | Amount of green in the environment; higher values add green. |
+   | Ambient offset blue | Amount of blue in the environment; higher values add blue. |
+   | Ambient offset bias | Strength of the environment light; higher values brighten the environment. |
+   | Saturation | Color saturation of propagated light. |
+   | SSAO amount | While GI is active, scales down the amount and radius of screen space ambient occlusion (SSAO) or screen space directional occlusion (SSDO). |
 
 1. (Optional) Apply the **Voxel Coverage** advanced parameter on a per-material basis:
 

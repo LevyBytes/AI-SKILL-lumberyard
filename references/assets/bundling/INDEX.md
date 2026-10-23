@@ -1,25 +1,25 @@
 # Bundling references
 
-- [Amazon Lumberyard Asset List Comparison Operations](amazon-lumberyard-asset-list-comparison-operations/INDEX.md) — Open when working with Amazon Lumberyard Asset List Comparison Operations.
-- [Asset Bundler Asset Lists](asset-bundler-asset-lists/INDEX.md) — Open when working with Asset Bundler Asset Lists.
-- [Asset Bundler Compare](asset-bundler-compare/INDEX.md) — Open when working with Asset Bundler Compare.
-- [Build And Bundle Assets For Release In Lumberyard](build-and-bundle-assets-for-release-in-lumberyard/INDEX.md) — Open when working with Build And Bundle Assets For Release In Lumberyard.
-- [Create Content Patches With Lumberyard](create-content-patches-with-lumberyard/INDEX.md) — Open when working with Create Content Patches With Lumberyard.
-- [Creating Multiple Asset Bundles](creating-multiple-asset-bundles/INDEX.md) — Open when working with Creating Multiple Asset Bundles.
-- [Migrating A Game Project To The Asset Bundler](migrating-a-game-project-to-the-asset-bundler/INDEX.md) — Open when working with Migrating A Game Project To The Asset Bundler.
-- [Using Bundle Mode To Test Bundles](using-bundle-mode-to-test-bundles/INDEX.md) — Open when working with Using Bundle Mode To Test Bundles.
-- [What Is The Amazon Lumberyard Asset Bundler](what-is-the-amazon-lumberyard-asset-bundler/INDEX.md) — Open when working with What Is The Amazon Lumberyard Asset Bundler.
-- [Asset Bundler Bundle Seed](asset-bundler-bundle-seed.md) — Open when checking Asset Bundler Bundle Seed.
-- [Asset Bundler Bundle Settings](asset-bundler-bundle-settings.md) — Open when checking Asset Bundler Bundle Settings.
-- [Asset Bundler Bundles](asset-bundler-bundles.md) — Open when checking Asset Bundler Bundles.
-- [Asset Bundler Command Line](asset-bundler-command-line.md) — Open when checking Asset Bundler Command Line.
-- [Asset Bundler Comparison Rules](asset-bundler-comparison-rules.md) — Open when checking Asset Bundler Comparison Rules.
-- [Asset Bundler Concepts And Terms](asset-bundler-concepts-and-terms.md) — Open when checking Asset Bundler Concepts And Terms.
-- [Asset Bundler Seeds](asset-bundler-seeds.md) — Open when checking Asset Bundler Seeds.
-- [Bundle Game Assets In Amazon Lumberyard](bundle-game-assets-in-amazon-lumberyard.md) — Open when checking Bundle Game Assets In Amazon Lumberyard.
-- [Bundle Settings Output Options](bundle-settings-output-options.md) — Open when checking Bundle Settings Output Options.
-- [Compiling Shaders For Release Builds](compiling-shaders-for-release-builds.md) — Open when checking Compiling Shaders For Release Builds.
-- [Default Dependencies For Lumberyard Projects](default-dependencies-for-lumberyard-projects.md) — Open when checking Default Dependencies For Lumberyard Projects.
-- [Using The Asset Validation Gem To Verify Seeds](using-the-asset-validation-gem-to-verify-seeds.md) — Open when checking Using The Asset Validation Gem To Verify Seeds.
-- [Verifying That Bundles Contain Required Assets](verifying-that-bundles-contain-required-assets.md) — Open when checking Verifying That Bundles Contain Required Assets.
-- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Amazon Lumberyard Asset List Comparison Operations](amazon-lumberyard-asset-list-comparison-operations/INDEX.md) - Open when working with Amazon Lumberyard Asset List Comparison Operations.
+- [Asset Bundler Asset Lists](asset-bundler-asset-lists/INDEX.md) - Open when working with Asset Bundler Asset Lists.
+- [Asset Bundler Compare](asset-bundler-compare/INDEX.md) - Open when working with Asset Bundler Compare.
+- [Build And Bundle Assets For Release In Lumberyard](build-and-bundle-assets-for-release-in-lumberyard/INDEX.md) - Open when working with Build And Bundle Assets For Release In Lumberyard.
+- [Create Content Patches With Lumberyard](create-content-patches-with-lumberyard/INDEX.md) - Open when working with Create Content Patches With Lumberyard.
+- [Creating Multiple Asset Bundles](creating-multiple-asset-bundles/INDEX.md) - Open when working with Creating Multiple Asset Bundles.
+- [Migrating A Game Project To The Asset Bundler](migrating-a-game-project-to-the-asset-bundler/INDEX.md) - Open when working with Migrating A Game Project To The Asset Bundler.
+- [Using Bundle Mode To Test Bundles](using-bundle-mode-to-test-bundles/INDEX.md) - Open when working with Using Bundle Mode To Test Bundles.
+- [What Is The Amazon Lumberyard Asset Bundler](what-is-the-amazon-lumberyard-asset-bundler/INDEX.md) - Open when working with What Is The Amazon Lumberyard Asset Bundler.
+- [Asset Bundler Bundle Seed](asset-bundler-bundle-seed.md) - Open when checking Asset Bundler Bundle Seed.
+- [Asset Bundler Bundle Settings](asset-bundler-bundle-settings.md) - Open when checking Asset Bundler Bundle Settings.
+- [Asset Bundler Bundles](asset-bundler-bundles.md) - Open when checking Asset Bundler Bundles.
+- [Asset Bundler Command Line](asset-bundler-command-line.md) - Open when checking Asset Bundler Command Line.
+- [Asset Bundler Comparison Rules](asset-bundler-comparison-rules.md) - Open when checking Asset Bundler Comparison Rules.
+- [Asset Bundler Concepts And Terms](asset-bundler-concepts-and-terms.md) - Open when checking Asset Bundler Concepts And Terms.
+- [Asset Bundler Seeds](asset-bundler-seeds.md) - Open when checking Asset Bundler Seeds.
+- [Bundle Game Assets In Amazon Lumberyard](bundle-game-assets-in-amazon-lumberyard.md) - Open when checking Bundle Game Assets In Amazon Lumberyard.
+- [Bundle Settings Output Options](bundle-settings-output-options.md) - Open when checking Bundle Settings Output Options.
+- [Compiling Shaders For Release Builds](compiling-shaders-for-release-builds.md) - Open when checking Compiling Shaders For Release Builds.
+- [Default Dependencies For Lumberyard Projects](default-dependencies-for-lumberyard-projects.md) - Open when checking Default Dependencies For Lumberyard Projects.
+- [Using The Asset Validation Gem To Verify Seeds](using-the-asset-validation-gem-to-verify-seeds.md) - Open when checking Using The Asset Validation Gem To Verify Seeds.
+- [Verifying That Bundles Contain Required Assets](verifying-that-bundles-contain-required-assets.md) - Open when checking Verifying That Bundles Contain Required Assets.
+- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

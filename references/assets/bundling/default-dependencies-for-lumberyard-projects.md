@@ -19,7 +19,7 @@ Default dependency files come at four levels. Each path below is relative to `lu
 | Project | project_name\project_name_Dependencies.xml | Dependencies spanning the whole project. This is the default dependency file you'll edit most often, and it should hold things like game-wide audio, configuration for pre-loading resources at launch, and any other assets that always have to ship with your project. When you create a new project, this dependency file is seeded from the ProjectTemplates\DefaultTemplate${ProjectName}${ProjectName}_Dependencies.xml template. |
 
 **Important**
-Don't confuse these with seed lists — they aren't, and commands that modify seed lists won't touch them. The Asset Processor consumes default dependencies to build seed lists in the cache. The Asset Bundler then collects those seed lists once you pass the `--addDefaultSeedListFiles` flag.
+Don't confuse these with seed lists: they aren't, and commands that modify seed lists won't touch them. The Asset Processor consumes default dependencies to build seed lists in the cache. The Asset Bundler then collects those seed lists once you pass the `--addDefaultSeedListFiles` flag.
 A further upshot is that any change to a default dependencies file has to be built by the Asset Processor before the Asset Bundler will see a refreshed seed list.
 
 ### Default dependencies file format

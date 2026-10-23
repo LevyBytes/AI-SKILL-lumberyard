@@ -30,10 +30,10 @@ Illustration: Lumberyard Editor Modify submenu of the Edit menu ([source guide](
 | --- | --- |
 | Link | Build hierarchies among objects. |
 | Unlink | Sever the link between connected objects. |
-| Align | Open a submenu of options for positioning an object against the grid, against a second object, or against the selected surface, which shifts the object's pivot point. Align to an object whose scale or rotation was modified and the original object adopts those modified settings together with the position data. To override this, hold the keys below (singly or combined) as you select the original object:[[See the AWS documentation website for more details]] |
+| Align | Open a submenu of options for positioning an object against the grid, against a second object, or against the selected surface, which shifts the object's pivot point. Align to an object whose scale or rotation was modified and the original object adopts those modified settings together with the position data. To override this, hold the keys below (singly or combined) as you select the original object: **Ctrl** aligns to the bounding box; **Alt** keeps the object's current rotation; **Shift** keeps its current scale. |
 | Constrain | Confine an object's movement to the XYZ axes, the XY planes, or the surface of terrain and objects. |
 | Snap | Set an object onto the grid or a rotational increment. |
-| Transform Mode | Opens a submenu for applying the changes below to an object:[[See the AWS documentation website for more details]] |
+| Transform Mode | Opens a submenu for applying the changes below to an object: **Select Mode** picks an object to modify; **Move** shifts it along the axes; **Rotate** spins it about the chosen axis; **Scale** resizes it proportionally; **Select Terrain** moves the selection from the object to the terrain. |
 | Convert to | Turn the selected object into a different entity type: brush, geometry entity, designer object, static entity, game volume, or component entity. For more information, see the [Converting Entities with the Legacy Converter](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/component-entity-data-converter.md). |
 | Fast Rotate | Spin the selected object rapidly around the chosen axis or by the degree value you set in Rotate Angle. |
 | Sub Object Mode | With the Edit Mesh function on, select and edit the object's geometry components. |
@@ -52,7 +52,7 @@ Illustration: Lumberyard Editor Editor Settings of the Edit menu ([source guide]
 | Editor Settings Menu Item | Description |
 | --- | --- |
 | Global Preferences | Change the global settings governing Lumberyard Editor and its tools. For more information, see [Changing Preferences](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/lumberyard-editor-customizing.md#lumberyard-editor-customizing-preferences). |
-| Graphics Performance | Pick your preferred display setting: [[See the AWS documentation website for more details]] |
+| Graphics Performance | Pick your preferred display setting: **PC** applies resolution-specific display settings (some values apply to DX11 only): Very High, High, Medium or Low; **OSX GL** (`osx-gl.cfg`) and **OSX Metal** (`osx-metal.cfg`) emulate macOS display settings for OpenGL and Metal graphics; **Android** and **iOS** apply resolution-specific display settings: Very High, High, Medium or Low; **Apple TV** emulates Apple TV display settings. |
 | Keyboard Customization | Set up toolbars, menus, and keyboard shortcuts. Your keyboard settings are customizable, and saved custom layouts can be imported or exported. |
 
 ### Game

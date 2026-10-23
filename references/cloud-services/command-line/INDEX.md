@@ -1,22 +1,22 @@
 # Command Line references
 
-- [Cloud Gem](cloud-gem/INDEX.md) — Open when working with Cloud Gem.
-- [Deployment](deployment/INDEX.md) — Open when working with Deployment.
-- [Function](function/INDEX.md) — Open when working with Function.
-- [Login Provider](login-provider/INDEX.md) — Open when working with Login Provider.
-- [Mappings](mappings/INDEX.md) — Open when working with Mappings.
-- [Parameter](parameter/INDEX.md) — Open when working with Parameter.
-- [Profile](profile/INDEX.md) — Open when working with Profile.
-- [Project](project/INDEX.md) — Open when working with Project.
-- [Resource Group](resource-group/INDEX.md) — Open when working with Resource Group.
-- [Resource Importer](resource-importer/INDEX.md) — Open when working with Resource Importer.
-- [Cleanup Command](cleanup-command.md) — Open when checking Cleanup Command.
-- [Cleanup](cleanup.md) — Open when checking Cleanup.
-- [Cloud Canvas Command Overview](cloud-canvas-command-overview.md) — Open when checking Cloud Canvas Command Overview.
-- [Common Arguments](common-arguments.md) — Open when checking Common Arguments.
-- [Configuration Arguments](configuration-arguments.md) — Open when checking Configuration Arguments.
-- [Configuration](configuration.md) — Open when checking Configuration.
-- [Environment Variables](environment-variables.md) — Open when checking Environment Variables.
-- [Syntax](syntax.md) — Open when checking Syntax.
-- [Using The Cloud Canvas Command Line](using-the-cloud-canvas-command-line.md) — Open when checking Using The Cloud Canvas Command Line.
-- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Cloud Gem](cloud-gem/INDEX.md) - Open when working with Cloud Gem.
+- [Deployment](deployment/INDEX.md) - Open when working with Deployment.
+- [Function](function/INDEX.md) - Open when working with Function.
+- [Login Provider](login-provider/INDEX.md) - Open when working with Login Provider.
+- [Mappings](mappings/INDEX.md) - Open when working with Mappings.
+- [Parameter](parameter/INDEX.md) - Open when working with Parameter.
+- [Profile](profile/INDEX.md) - Open when working with Profile.
+- [Project](project/INDEX.md) - Open when working with Project.
+- [Resource Group](resource-group/INDEX.md) - Open when working with Resource Group.
+- [Resource Importer](resource-importer/INDEX.md) - Open when working with Resource Importer.
+- [Cleanup Command](cleanup-command.md) - Open when checking Cleanup Command.
+- [Cleanup](cleanup.md) - Open when checking Cleanup.
+- [Cloud Canvas Command Overview](cloud-canvas-command-overview.md) - Open when checking Cloud Canvas Command Overview.
+- [Common Arguments](common-arguments.md) - Open when checking Common Arguments.
+- [Configuration Arguments](configuration-arguments.md) - Open when checking Configuration Arguments.
+- [Configuration](configuration.md) - Open when checking Configuration.
+- [Environment Variables](environment-variables.md) - Open when checking Environment Variables.
+- [Syntax](syntax.md) - Open when checking Syntax.
+- [Using The Cloud Canvas Command Line](using-the-cloud-canvas-command-line.md) - Open when checking Using The Cloud Canvas Command Line.
+- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

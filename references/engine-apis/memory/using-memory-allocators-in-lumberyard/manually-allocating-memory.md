@@ -25,8 +25,15 @@ For C++ best practices on managing memory in Lumberyard, see [Memory Management]
 
 Lumberyard relies on the memory allocation functions below. The source code lives in the `lumberyard_version\dev\Code\Framework\AzCore\AzCore\Memory\` directory.
 
-****
-[[See the AWS documentation website for more details]]
+| Lumberyard function | Replaces | Forms and behavior |
+| --- | --- | --- |
+| `aznew` | `operator new` | Use in place of `new T()`. With `AZCORE_ENABLE_MEMORY_TRACKING` defined, it uses the bound allocator and records tracking information for `T`. There is no `azdelete`; the built-in operator delete is enough. |
+| `azmalloc` | `malloc` | `azmalloc(size, [alignment])` allocates from the `SystemAllocator`. `azmalloc(size, alignment, Allocator, [allocationName])` allocates from the given allocator; `allocationName` optionally names the allocation. |
+| `azcalloc` | `calloc` | `azcalloc(size, [alignment])` allocates zero-filled memory from the `SystemAllocator`. `azcalloc(size, alignment, Allocator, [allocationName])` does the same from the given allocator, with an optional allocation name. |
+| `azrealloc` | `realloc` | `azrealloc(ptr, size)` reallocates from the `SystemAllocator`. `azrealloc(ptr, size, Allocator, [allocationName])` reallocates from the given allocator, with an optional allocation name. |
+| `azfree` | `free` | `azfree(ptr)` returns memory to the `SystemAllocator`. `azfree(ptr, Allocator)` returns it to the given allocator. |
+| `azcreate` | `new` with allocator | `azcreate(T, [params])` allocates from the `SystemAllocator` and forwards the optional constructor arguments, enclosed in () or {}. `azcreate(T, params, Allocator, [allocationName])` allocates from the given allocator, with an optional allocation name. |
+| `azdestroy` | `operator delete` with allocator | Destroys an object; pair it only with `azcreate`. `azdestroy(T*)` runs the destructor and returns the memory to the `SystemAllocator`. `azdestroy(T*, Allocator)` runs the destructor and returns the memory to the given allocator. |
 
 ### AZ Memory Allocators
 

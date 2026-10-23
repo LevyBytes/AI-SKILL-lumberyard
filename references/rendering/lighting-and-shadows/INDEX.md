@@ -1,40 +1,40 @@
 # Lighting And Shadows references
 
-- [Area Light](area-light/INDEX.md) — Open when working with Area Light.
-- [Blending Environment Probes](blending-environment-probes/INDEX.md) — Open when working with Blending Environment Probes.
-- [Customizing A Lightning Arc Preset](customizing-a-lightning-arc-preset/INDEX.md) — Open when working with Customizing A Lightning Arc Preset.
-- [Environment Probe](environment-probe/INDEX.md) — Open when working with Environment Probe.
-- [Lens Flare](lens-flare/INDEX.md) — Open when working with Lens Flare.
-- [Lighting Arc](lighting-arc/INDEX.md) — Open when working with Lighting Arc.
-- [Lightning](lightning/INDEX.md) — Open when working with Lightning.
-- [Point Light](point-light/INDEX.md) — Open when working with Point Light.
-- [Projector Light](projector-light/INDEX.md) — Open when working with Projector Light.
-- [Tutorial Using Console Variables To Tune Cascade Shadows](tutorial-using-console-variables-to-tune-cascade-shadows/INDEX.md) — Open when working with Tutorial Using Console Variables To Tune Cascade Shadows.
-- [Voxel Based Global Illumination Svogi](voxel-based-global-illumination-svogi/INDEX.md) — Open when working with Voxel Based Global Illumination Svogi.
-- [Adding Lighting And Shadows](adding-lighting-and-shadows.md) — Open when checking Adding Lighting And Shadows.
-- [Cached Shadows](cached-shadows.md) — Open when checking Cached Shadows.
-- [Configuring The Lightning Arc](configuring-the-lightning-arc.md) — Open when checking Configuring The Lightning Arc.
-- [Enabling The Lightning Gem](enabling-the-lightning-gem.md) — Open when checking Enabling The Lightning Gem.
-- [Environment Lighting](environment-lighting.md) — Open when checking Environment Lighting.
-- [Environment Probes And Cubemaps](environment-probes-and-cubemaps.md) — Open when checking Environment Probes And Cubemaps.
-- [Environment Shadows](environment-shadows.md) — Open when checking Environment Shadows.
-- [Get Shadow Enabled](get-shadow-enabled.md) — Open when checking Get Shadow Enabled.
-- [Global Environment Lighting](global-environment-lighting.md) — Open when checking Global Environment Lighting.
-- [High Quality Shadow](high-quality-shadow.md) — Open when checking High Quality Shadow.
-- [Illuminance And Auto Exposure Key](illuminance-and-auto-exposure-key.md) — Open when checking Illuminance And Auto Exposure Key.
-- [Image Based Lighting](image-based-lighting.md) — Open when checking Image Based Lighting.
-- [Lens Flare Component Notification Bus](lens-flare-component-notification-bus.md) — Open when checking Lens Flare Component Notification Bus.
-- [Lens Flare Component Request Bus](lens-flare-component-request-bus.md) — Open when checking Lens Flare Component Request Bus.
-- [Light Component Notification Bus](light-component-notification-bus.md) — Open when checking Light Component Notification Bus.
-- [Light Component Request Bus](light-component-request-bus.md) — Open when checking Light Component Request Bus.
-- [Lightning Arc Gem](lightning-arc-gem.md) — Open when checking Lightning Arc Gem.
-- [Local Environment Lighting](local-environment-lighting.md) — Open when checking Local Environment Lighting.
-- [Object Shadows](object-shadows.md) — Open when checking Object Shadows.
-- [Placing Lightning Arc](placing-lightning-arc.md) — Open when checking Placing Lightning Arc.
-- [Recompute Static Shadows](recompute-static-shadows.md) — Open when checking Recompute Static Shadows.
-- [Related Lightning Arc](related-lightning-arc.md) — Open when checking Related Lightning Arc.
-- [Set Shadow Enabled](set-shadow-enabled.md) — Open when checking Set Shadow Enabled.
-- [Shadow Nodes](shadow-nodes.md) — Open when checking Shadow Nodes.
-- [Shadow Proxies](shadow-proxies.md) — Open when checking Shadow Proxies.
-- [Using The Lighting Arc Sample](using-the-lighting-arc-sample.md) — Open when checking Using The Lighting Arc Sample.
-- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Area Light](area-light/INDEX.md) - Open when working with Area Light.
+- [Blending Environment Probes](blending-environment-probes/INDEX.md) - Open when working with Blending Environment Probes.
+- [Customizing A Lightning Arc Preset](customizing-a-lightning-arc-preset/INDEX.md) - Open when working with Customizing A Lightning Arc Preset.
+- [Environment Probe](environment-probe/INDEX.md) - Open when working with Environment Probe.
+- [Lens Flare](lens-flare/INDEX.md) - Open when working with Lens Flare.
+- [Lighting Arc](lighting-arc/INDEX.md) - Open when working with Lighting Arc.
+- [Lightning](lightning/INDEX.md) - Open when working with Lightning.
+- [Point Light](point-light/INDEX.md) - Open when working with Point Light.
+- [Projector Light](projector-light/INDEX.md) - Open when working with Projector Light.
+- [Tutorial Using Console Variables To Tune Cascade Shadows](tutorial-using-console-variables-to-tune-cascade-shadows/INDEX.md) - Open when working with Tutorial Using Console Variables To Tune Cascade Shadows.
+- [Voxel Based Global Illumination Svogi](voxel-based-global-illumination-svogi/INDEX.md) - Open when working with Voxel Based Global Illumination Svogi.
+- [Adding Lighting And Shadows](adding-lighting-and-shadows.md) - Open when checking Adding Lighting And Shadows.
+- [Cached Shadows](cached-shadows.md) - Open when checking Cached Shadows.
+- [Configuring The Lightning Arc](configuring-the-lightning-arc.md) - Open when checking Configuring The Lightning Arc.
+- [Enabling The Lightning Gem](enabling-the-lightning-gem.md) - Open when checking Enabling The Lightning Gem.
+- [Environment Lighting](environment-lighting.md) - Open when checking Environment Lighting.
+- [Environment Probes And Cubemaps](environment-probes-and-cubemaps.md) - Open when checking Environment Probes And Cubemaps.
+- [Environment Shadows](environment-shadows.md) - Open when checking Environment Shadows.
+- [Get Shadow Enabled](get-shadow-enabled.md) - Open when checking Get Shadow Enabled.
+- [Global Environment Lighting](global-environment-lighting.md) - Open when checking Global Environment Lighting.
+- [High Quality Shadow](high-quality-shadow.md) - Open when checking High Quality Shadow.
+- [Illuminance And Auto Exposure Key](illuminance-and-auto-exposure-key.md) - Open when checking Illuminance And Auto Exposure Key.
+- [Image Based Lighting](image-based-lighting.md) - Open when checking Image Based Lighting.
+- [Lens Flare Component Notification Bus](lens-flare-component-notification-bus.md) - Open when checking Lens Flare Component Notification Bus.
+- [Lens Flare Component Request Bus](lens-flare-component-request-bus.md) - Open when checking Lens Flare Component Request Bus.
+- [Light Component Notification Bus](light-component-notification-bus.md) - Open when checking Light Component Notification Bus.
+- [Light Component Request Bus](light-component-request-bus.md) - Open when checking Light Component Request Bus.
+- [Lightning Arc Gem](lightning-arc-gem.md) - Open when checking Lightning Arc Gem.
+- [Local Environment Lighting](local-environment-lighting.md) - Open when checking Local Environment Lighting.
+- [Object Shadows](object-shadows.md) - Open when checking Object Shadows.
+- [Placing Lightning Arc](placing-lightning-arc.md) - Open when checking Placing Lightning Arc.
+- [Recompute Static Shadows](recompute-static-shadows.md) - Open when checking Recompute Static Shadows.
+- [Related Lightning Arc](related-lightning-arc.md) - Open when checking Related Lightning Arc.
+- [Set Shadow Enabled](set-shadow-enabled.md) - Open when checking Set Shadow Enabled.
+- [Shadow Nodes](shadow-nodes.md) - Open when checking Shadow Nodes.
+- [Shadow Proxies](shadow-proxies.md) - Open when checking Shadow Proxies.
+- [Using The Lighting Arc Sample](using-the-lighting-arc-sample.md) - Open when checking Using The Lighting Arc Sample.
+- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

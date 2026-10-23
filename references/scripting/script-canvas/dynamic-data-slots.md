@@ -21,7 +21,7 @@ These are the code gen attributes that come with the `ScriptCanvas_DynamicDataSl
 
 | Attribute | Description |
 | --- | --- |
-| DynamicDataType | Lets you name a macro category of dynamic typing information. The supported values for DynamicDataType are: [[See the AWS documentation website for more details]] |
+| DynamicDataType | Lets you name a macro category of dynamic typing information. The supported values for DynamicDataType are: `Container` (maps or arrays of any data type), `Value` (any value that is not a map or array) and `Any` (any `Container` or `Value` type). |
 | DynamicGroup | Ties a set of dynamically typed slots together, so that once any one slot takes a type, every slot in the group adopts it too. Handy when passthrough values or operands all need to land on a single common type. |
 | RestrictedTypeContractTag | Limits which data types the dynamically typed slot will take. Its argument is a list of the data types that are allowed. |
 

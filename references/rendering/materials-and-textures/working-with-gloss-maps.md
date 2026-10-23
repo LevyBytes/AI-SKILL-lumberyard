@@ -15,7 +15,7 @@ The build order for textures is gloss maps and normal maps first, then diffuse m
 Storage for the gloss map is always the alpha channel of the normal map. Pick the **NormalMapWithGlossInAlpha_highQ** preset and the Resource Compiler will tune that alpha-channel gloss map against the normal variance on its own, dialing the gloss down wherever normals get very bumpy. That tuning goes a long way toward cutting down on shimmering and sparkling highlight artifacts.
 
 ### Gloss Map Best Practices
-+ Build variation into the gloss map — not arbitrary noise, but actual placement of where the object really is rougher or smoother.
++ Build variation into the gloss map: not arbitrary noise, but actual placement of where the object really is rougher or smoother.
 + When an object carries the right physical specular color yet shows no specular highlights over the diffuse, the gloss is probably too low; brighten the gloss map to fix it.
 + Unless the Glossiness value sits at 255, the gloss map won't take effect.
 + Pick a specular color value somewhere from 53 to 61 for non-metals, whichever reads best.

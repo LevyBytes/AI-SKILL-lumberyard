@@ -14,8 +14,12 @@ Keep the following in mind whenever you build non-Python Lambda functions for Cl
 + For .NET Lambda functions, the Visual Studio tools won't produce a Lambda function deployment package on their own. The [.NET Core CLI] topic in the *AWS Lambda Developer Guide* walks through the steps.
 + Building a Java `.jar` package by way of the [Eclipse IDE] and [Apache Maven] yields a Maven-produced `.jar` named `project-SNAPSHOT.jar`. Both that naming scheme and a plain `project.jar` file are handled by the Cloud Canvas uploader.
 + The `Handler` property is formatted differently by each runtime. Consult the table that follows.
-****
-[See the AWS documentation website for more details]
+
+  | Language | `Handler` format |
+  | --- | --- |
+  | .NET | `Project::namespace.class::function` |
+  | Java | `package.class`, where `class` implements `RequestHandle`. |
+  | Go | The name of the executable that `go build` produces. |
 
 ### Examples and Sample Level
 

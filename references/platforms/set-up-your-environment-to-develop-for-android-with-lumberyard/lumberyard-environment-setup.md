@@ -24,9 +24,9 @@ With those capabilities selected, choose **Next** to carry on with configuration
 If you installed elsewhere, or Setup Assistant came up empty, supply the paths to the right tools yourself. There's also a **Browse** button you can use to point Windows Explorer at the files you need.
 
 Out of the box, you'll find the tools at these paths.
-   + Android Studio installation — `C:\Program Files\Android\Android Studio`
-   + `ndk-build.cmd` — `C:\Users\username\AppData\Local\Android\Sdk\ndk\version\ndk-build.cmd`
-   + `adb.exe` — `C:\Users\username\AppData\Local\Android\Sdk\platform-tools\adb.exe`
+   + Android Studio installation - `C:\Program Files\Android\Android Studio`
+   + `ndk-build.cmd` - `C:\Users\username\AppData\Local\Android\Sdk\ndk\version\ndk-build.cmd`
+   + `adb.exe` - `C:\Users\username\AppData\Local\Android\Sdk\platform-tools\adb.exe`
 `Illustration: The Setup Assistant window displaying the paths for the required Android tools. Each path is surrounded by a colored box and is one of the default paths listed above. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/android-setting-up-environment.md)).(images/platforms/android/setup-android-dev-2.png)`
 **Tip**
  If your Android SDK install isn't at `C:\Users\username\AppData\Local\Android\Sdk`, its location may have been changed within Android Studio. To find out where your Android SDKs live, do the following in Android Studio 4.0.x:

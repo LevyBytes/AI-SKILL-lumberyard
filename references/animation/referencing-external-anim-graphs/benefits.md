@@ -39,8 +39,13 @@ Illustration: A new reference node in the Anim Graph grid. ([source guide](https
 Illustration: Click a reference node to see its attributes. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/referencing-character-animation-editor-anim-graph.md)).
 
 Within the **Attributes** tab, the **Reference** section lists this reference node's attributes.
-****
-[[See the AWS documentation website for more details]]
+
+| Attribute | Description |
+| --- | --- |
+| **Name** | The reference node's name. |
+| **Anim graph** | The anim graph the node references. With none set, the node outputs the actor's bind pose. |
+| **Motion set asset** | The motion set the referenced anim graph plays from. Left empty, the referenced graph uses the motion set of the graph that holds the reference node. Setting an asset adds an **Active motion set** entry that picks one motion set inside that asset; the asset's root motion set is picked by default. |
+| **Parameter mask** | The anim graph parameters that appear as input ports on the reference node. When a graph is assigned, the **Animation Editor** pairs parameters by name and type: paired parameters get no input port, while unpaired ones join the mask, become node inputs and start at their default values. Edit the mask to choose the input ports; parameters outside it are paired automatically, and an automatically paired parameter can still be added to the mask and set by hand. That matters when both graphs share a parameter name with different ranges: a leader graph's `Speed` may run over `[0.0, 1.0]` while another team's locomotion graph expects `Speed` over `[0.0, 100.0]`, so remap the leader's `Speed` to the referenced graph's range, feeding the value through a visual connection. |
 
 1. Over on the **Attributes** tab, next to **Anim graph**, click the (**...**) icon.
 Illustration: Click to browse to an external anim graph for the reference node. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/referencing-character-animation-editor-anim-graph.md)).

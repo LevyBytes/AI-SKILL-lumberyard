@@ -19,7 +19,7 @@ Illustration: Lumberyard Editor Viewport submenu of the View menu. ([source guid
 | Goto Location | Jump to one of 10 predefined viewport locations. |
 | Remember Location | Store as many as 10 viewport locations. |
 | Change Move Speed | Adjust how fast every object in the level moves. |
-| Switch Camera | Swap the viewport's camera: [[See the AWS documentation website for more details]] |
+| Switch Camera | Swap the viewport's camera: **Default Camera** selects the default camera; **Sequence Camera** selects the camera a Track View sequence uses; **Selected Camera Object** selects the camera entity; **Cycle Camera** moves to the next camera. |
 | Show/Hide Helpers | Toggle all helper objects on or off. |
 
 ### AWS
@@ -51,7 +51,7 @@ Illustration: Help menu ([source guide](https://github.com/awsdocs/amazon-lumber
 | Search documentation | Enter keywords to look through the Lumberyard documentation. |
 | Getting Started | Bring up the [Amazon Lumberyard Getting Started Guide]. |
 | Tutorials | Bring up the Amazon GameDev Tutorials website for written and video tutorials. |
-| Documentation | Pick from this documentation:  [[See the AWS documentation website for more details]] |
-| GameDev Resources | Pick from these resources:  [[See the AWS documentation website for more details]] |
+| Documentation | Pick from this documentation:  Glossary, Amazon Lumberyard Documentation, Amazon GameLift Documentation and Release Notes. |
+| GameDev Resources | Pick from these resources:  GameDev Blog, GameDev Twitch Channel, Forums and AWS Support. |
 | Give Us Feedback | Mail feedback to the Lumberyard email alias. |
 | About Lumberyard | See copyright, build, and version details for Lumberyard Editor. |

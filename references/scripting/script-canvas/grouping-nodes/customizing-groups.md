@@ -21,7 +21,16 @@ Through the **Node Inspector** you can recolor a group and adjust the font used 
 1. In Node Inspector, open **Font Settings**.
 
 1. Set the title-font values you want; each edit shows up right away.
-[See the AWS documentation website for more details]
+
+   | Font setting | Description |
+   | --- | --- |
+   | **Font Color** | Type the RGB values, or click the color icon and choose a color in the **Select Color** dialog box. Defaults to black (0,0,0). |
+   | **Font Family** | A font family name, such as **Verdana** or **Arial Black**. |
+   | **Pixel Size** | Font size from 1 through 200; defaults to 16. |
+   | **Weight** | One of the preset weights: **Thin**, **Extra Light**, **Light**, **Normal**, **Medium**, **Demi-Bold**, **Bold** or **Extra Bold**. Defaults to **Normal**. |
+   | **Style** | **Normal**, **Italic** or **Oblique**; defaults to **Normal**. |
+   | **Vertical Alignment** | Where the title text sits vertically in the group header: **Top**, **Middle** or **Bottom**. Defaults to **Top**. |
+   | **Horizontal Alignment** | Where the title text sits horizontally in the group header: **Left**, **Center** or **Right**. Defaults to **Left**. |
 
 
 Prerequisites: [owning command, object or section context](creating-and-managing-node-groups.md).

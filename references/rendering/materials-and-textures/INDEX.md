@@ -1,69 +1,69 @@
 # Materials And Textures references
 
-- [Decal](decal/INDEX.md) — Open when working with Decal.
-- [Procedural](procedural/INDEX.md) — Open when working with Procedural.
-- [Texture Settings Editor](texture-settings-editor/INDEX.md) — Open when working with Texture Settings Editor.
-- [Working With Substances](working-with-substances/INDEX.md) — Open when working with Working With Substances.
-- [Applying A River Material](applying-a-river-material.md) — Open when checking Applying A River Material.
-- [Applying A Road Material](applying-a-road-material.md) — Open when checking Applying A Road Material.
-- [Applying A Texture Layer Material](applying-a-texture-layer-material.md) — Open when checking Applying A Texture Layer Material.
-- [Applying Parallax Occlusion Mapping Pom](applying-parallax-occlusion-mapping-pom.md) — Open when checking Applying Parallax Occlusion Mapping Pom.
-- [Applying Silhouette Parallax Occlusion Mapping Spom](applying-silhouette-parallax-occlusion-mapping-spom.md) — Open when checking Applying Silhouette Parallax Occlusion Mapping Spom.
-- [Clone](clone.md) — Open when checking Clone.
-- [Debugging Decal Mapping Issues](debugging-decal-mapping-issues.md) — Open when checking Debugging Decal Mapping Issues.
-- [Decal Component Request Bus](decal-component-request-bus.md) — Open when checking Decal Component Request Bus.
-- [Decal Projection Types](decal-projection-types.md) — Open when checking Decal Projection Types.
-- [Displacement Mapping Best Practices](displacement-mapping-best-practices.md) — Open when checking Displacement Mapping Best Practices.
-- [Displacement Maps And Tessellation](displacement-maps-and-tessellation.md) — Open when checking Displacement Maps And Tessellation.
-- [Find Sub Material](find-sub-material.md) — Open when checking Find Sub Material.
-- [Finding The Material Name](finding-the-material-name.md) — Open when checking Finding The Material Name.
-- [Finding The Material Parameter Name](finding-the-material-parameter-name.md) — Open when checking Finding The Material Parameter Name.
-- [Finding The Texture Name](finding-the-texture-name.md) — Open when checking Finding The Texture Name.
-- [Fixing Tessellation Seams](fixing-tessellation-seams.md) — Open when checking Fixing Tessellation Seams.
-- [Get Material](get-material.md) — Open when checking Get Material.
-- [Get Param Color](get-param-color.md) — Open when checking Get Param Color.
-- [Get Param Number](get-param-number.md) — Open when checking Get Param Number.
-- [Get Param Vector3](get-param-vector3.md) — Open when checking Get Param Vector3.
-- [Get Param Vector4](get-param-vector4.md) — Open when checking Get Param Vector4.
-- [Height Map Ambient Occlusion](height-map-ambient-occlusion.md) — Open when checking Height Map Ambient Occlusion.
-- [Is Ready](is-ready.md) — Open when checking Is Ready.
-- [Load By Name](load-by-name.md) — Open when checking Load By Name.
-- [Material Id Mapping In Autodesk 3ds Max](material-id-mapping-in-autodesk-3ds-max.md) — Open when checking Material Id Mapping In Autodesk 3ds Max.
-- [Material Nodes](material-nodes.md) — Open when checking Material Nodes.
-- [Material Owner Nodes](material-owner-nodes.md) — Open when checking Material Owner Nodes.
-- [Material Texture Shader Concepts](material-texture-shader-concepts.md) — Open when checking Material Texture Shader Concepts.
-- [Material Variables](material-variables.md) — Open when checking Material Variables.
-- [Normal Mapping Best Practices](normal-mapping-best-practices.md) — Open when checking Normal Mapping Best Practices.
-- [On Ready](on-ready.md) — Open when checking On Ready.
-- [Parallax Mapping Best Practices](parallax-mapping-best-practices.md) — Open when checking Parallax Mapping Best Practices.
-- [Parallax Mapping](parallax-mapping.md) — Open when checking Parallax Mapping.
-- [Placing A Decal](placing-a-decal.md) — Open when checking Placing A Decal.
-- [Procedural Material Nodes](procedural-material-nodes.md) — Open when checking Procedural Material Nodes.
-- [Materials And Textures Reference Scope](reference-scope.md) — Open when checking Materials And Textures Reference Scope.
-- [Selecting Material Surface Type](selecting-material-surface-type.md) — Open when checking Selecting Material Surface Type.
-- [Set Material](set-material.md) — Open when checking Set Material.
-- [Set Param Color](set-param-color.md) — Open when checking Set Param Color.
-- [Set Param Number](set-param-number.md) — Open when checking Set Param Number.
-- [Set Param Vector3](set-param-vector3.md) — Open when checking Set Param Vector3.
-- [Set Param Vector4](set-param-vector4.md) — Open when checking Set Param Vector4.
-- [Set Skybox Material](set-skybox-material.md) — Open when checking Set Skybox Material.
-- [Setting Decal Parameters](setting-decal-parameters.md) — Open when checking Setting Decal Parameters.
-- [Setting Displacement Mapping Parameters](setting-displacement-mapping-parameters.md) — Open when checking Setting Displacement Mapping Parameters.
-- [Setting Material Lighting And Color Settings](setting-material-lighting-and-color-settings.md) — Open when checking Setting Material Lighting And Color Settings.
-- [Setting Material Opacity](setting-material-opacity.md) — Open when checking Setting Material Opacity.
-- [Setting Tessellation Parameters](setting-tessellation-parameters.md) — Open when checking Setting Tessellation Parameters.
-- [Tessellation](tessellation.md) — Open when checking Tessellation.
-- [Texture Best Practices](texture-best-practices.md) — Open when checking Texture Best Practices.
-- [Texture Map Types](texture-map-types.md) — Open when checking Texture Map Types.
-- [Using Blend Layers For Parallax Mapping](using-blend-layers-for-parallax-mapping.md) — Open when checking Using Blend Layers For Parallax Mapping.
-- [Using Normals With Gloss Maps](using-normals-with-gloss-maps.md) — Open when checking Using Normals With Gloss Maps.
-- [Using Vertex Colors](using-vertex-colors.md) — Open when checking Using Vertex Colors.
-- [Working With Blend Layers](working-with-blend-layers.md) — Open when checking Working With Blend Layers.
-- [Working With Decals](working-with-decals.md) — Open when checking Working With Decals.
-- [Working With Detail Maps](working-with-detail-maps.md) — Open when checking Working With Detail Maps.
-- [Working With Diffuse Maps](working-with-diffuse-maps.md) — Open when checking Working With Diffuse Maps.
-- [Working With Gloss Maps](working-with-gloss-maps.md) — Open when checking Working With Gloss Maps.
-- [Working With Normal Maps](working-with-normal-maps.md) — Open when checking Working With Normal Maps.
-- [Working With Shaders And Materials](working-with-shaders-and-materials.md) — Open when checking Working With Shaders And Materials.
-- [Working With Textures](working-with-textures.md) — Open when checking Working With Textures.
-- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Decal](decal/INDEX.md) - Open when working with Decal.
+- [Procedural](procedural/INDEX.md) - Open when working with Procedural.
+- [Texture Settings Editor](texture-settings-editor/INDEX.md) - Open when working with Texture Settings Editor.
+- [Working With Substances](working-with-substances/INDEX.md) - Open when working with Working With Substances.
+- [Applying A River Material](applying-a-river-material.md) - Open when checking Applying A River Material.
+- [Applying A Road Material](applying-a-road-material.md) - Open when checking Applying A Road Material.
+- [Applying A Texture Layer Material](applying-a-texture-layer-material.md) - Open when checking Applying A Texture Layer Material.
+- [Applying Parallax Occlusion Mapping Pom](applying-parallax-occlusion-mapping-pom.md) - Open when checking Applying Parallax Occlusion Mapping Pom.
+- [Applying Silhouette Parallax Occlusion Mapping Spom](applying-silhouette-parallax-occlusion-mapping-spom.md) - Open when checking Applying Silhouette Parallax Occlusion Mapping Spom.
+- [Clone](clone.md) - Open when checking Clone.
+- [Debugging Decal Mapping Issues](debugging-decal-mapping-issues.md) - Open when checking Debugging Decal Mapping Issues.
+- [Decal Component Request Bus](decal-component-request-bus.md) - Open when checking Decal Component Request Bus.
+- [Decal Projection Types](decal-projection-types.md) - Open when checking Decal Projection Types.
+- [Displacement Mapping Best Practices](displacement-mapping-best-practices.md) - Open when checking Displacement Mapping Best Practices.
+- [Displacement Maps And Tessellation](displacement-maps-and-tessellation.md) - Open when checking Displacement Maps And Tessellation.
+- [Find Sub Material](find-sub-material.md) - Open when checking Find Sub Material.
+- [Finding The Material Name](finding-the-material-name.md) - Open when checking Finding The Material Name.
+- [Finding The Material Parameter Name](finding-the-material-parameter-name.md) - Open when checking Finding The Material Parameter Name.
+- [Finding The Texture Name](finding-the-texture-name.md) - Open when checking Finding The Texture Name.
+- [Fixing Tessellation Seams](fixing-tessellation-seams.md) - Open when checking Fixing Tessellation Seams.
+- [Get Material](get-material.md) - Open when checking Get Material.
+- [Get Param Color](get-param-color.md) - Open when checking Get Param Color.
+- [Get Param Number](get-param-number.md) - Open when checking Get Param Number.
+- [Get Param Vector3](get-param-vector3.md) - Open when checking Get Param Vector3.
+- [Get Param Vector4](get-param-vector4.md) - Open when checking Get Param Vector4.
+- [Height Map Ambient Occlusion](height-map-ambient-occlusion.md) - Open when checking Height Map Ambient Occlusion.
+- [Is Ready](is-ready.md) - Open when checking Is Ready.
+- [Load By Name](load-by-name.md) - Open when checking Load By Name.
+- [Material Id Mapping In Autodesk 3ds Max](material-id-mapping-in-autodesk-3ds-max.md) - Open when checking Material Id Mapping In Autodesk 3ds Max.
+- [Material Nodes](material-nodes.md) - Open when checking Material Nodes.
+- [Material Owner Nodes](material-owner-nodes.md) - Open when checking Material Owner Nodes.
+- [Material Texture Shader Concepts](material-texture-shader-concepts.md) - Open when checking Material Texture Shader Concepts.
+- [Material Variables](material-variables.md) - Open when checking Material Variables.
+- [Normal Mapping Best Practices](normal-mapping-best-practices.md) - Open when checking Normal Mapping Best Practices.
+- [On Ready](on-ready.md) - Open when checking On Ready.
+- [Parallax Mapping Best Practices](parallax-mapping-best-practices.md) - Open when checking Parallax Mapping Best Practices.
+- [Parallax Mapping](parallax-mapping.md) - Open when checking Parallax Mapping.
+- [Placing A Decal](placing-a-decal.md) - Open when checking Placing A Decal.
+- [Procedural Material Nodes](procedural-material-nodes.md) - Open when checking Procedural Material Nodes.
+- [Materials And Textures Reference Scope](reference-scope.md) - Open when checking Materials And Textures Reference Scope.
+- [Selecting Material Surface Type](selecting-material-surface-type.md) - Open when checking Selecting Material Surface Type.
+- [Set Material](set-material.md) - Open when checking Set Material.
+- [Set Param Color](set-param-color.md) - Open when checking Set Param Color.
+- [Set Param Number](set-param-number.md) - Open when checking Set Param Number.
+- [Set Param Vector3](set-param-vector3.md) - Open when checking Set Param Vector3.
+- [Set Param Vector4](set-param-vector4.md) - Open when checking Set Param Vector4.
+- [Set Skybox Material](set-skybox-material.md) - Open when checking Set Skybox Material.
+- [Setting Decal Parameters](setting-decal-parameters.md) - Open when checking Setting Decal Parameters.
+- [Setting Displacement Mapping Parameters](setting-displacement-mapping-parameters.md) - Open when checking Setting Displacement Mapping Parameters.
+- [Setting Material Lighting And Color Settings](setting-material-lighting-and-color-settings.md) - Open when checking Setting Material Lighting And Color Settings.
+- [Setting Material Opacity](setting-material-opacity.md) - Open when checking Setting Material Opacity.
+- [Setting Tessellation Parameters](setting-tessellation-parameters.md) - Open when checking Setting Tessellation Parameters.
+- [Tessellation](tessellation.md) - Open when checking Tessellation.
+- [Texture Best Practices](texture-best-practices.md) - Open when checking Texture Best Practices.
+- [Texture Map Types](texture-map-types.md) - Open when checking Texture Map Types.
+- [Using Blend Layers For Parallax Mapping](using-blend-layers-for-parallax-mapping.md) - Open when checking Using Blend Layers For Parallax Mapping.
+- [Using Normals With Gloss Maps](using-normals-with-gloss-maps.md) - Open when checking Using Normals With Gloss Maps.
+- [Using Vertex Colors](using-vertex-colors.md) - Open when checking Using Vertex Colors.
+- [Working With Blend Layers](working-with-blend-layers.md) - Open when checking Working With Blend Layers.
+- [Working With Decals](working-with-decals.md) - Open when checking Working With Decals.
+- [Working With Detail Maps](working-with-detail-maps.md) - Open when checking Working With Detail Maps.
+- [Working With Diffuse Maps](working-with-diffuse-maps.md) - Open when checking Working With Diffuse Maps.
+- [Working With Gloss Maps](working-with-gloss-maps.md) - Open when checking Working With Gloss Maps.
+- [Working With Normal Maps](working-with-normal-maps.md) - Open when checking Working With Normal Maps.
+- [Working With Shaders And Materials](working-with-shaders-and-materials.md) - Open when checking Working With Shaders And Materials.
+- [Working With Textures](working-with-textures.md) - Open when checking Working With Textures.
+- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

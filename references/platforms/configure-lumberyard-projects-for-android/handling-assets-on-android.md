@@ -19,12 +19,12 @@ Covered here are the basics of readying your project to work with Android. For a
 Working with Android in Lumberyard can get fiddly thanks to the Android platform's restrictions, which shape how Android application packages (APKs) get built and deployed. Because the asset deployment configuration you choose can sway development-time performance a great deal, take care to settle on the one that suits your case. This section breaks down what options exist, when each fits best, and how to set your Lumberyard project up to support each.
 
 Available for deploying assets to devices are these asset modes:
-+ `configuration_default` — the build configuration dictates how assets get packed:
++ `configuration_default`: the build configuration dictates how assets get packed:
   + Under the **debug** and **profile** configurations, `loose_files` mode applies.
   + Under the **release** and **performance** configurations, `project_settings` mode governs how assets, the APK, and any OBB files get built.
 + `loose_files` and `loose_paks` — assets stay *loose*, meaning they're copied onto storage media. For more information about loose files, see [Loose modes](handling-assets-on-android.md).
 + `apk_files` and `apk_paks` — assets are *packed*, meaning they ride inside your APK. For more information about packed files, see [Packed modes](handling-assets-on-android.md).
-+ `project_settings` — the configuration drives how assets get packed.
++ `project_settings`: the configuration drives how assets get packed.
 
 To set which asset mode your deployments use, open `lumberyard_install_dir\dev\_WAF_\user_settings.options` in a text editor and edit the `[Android Options]` section.
 

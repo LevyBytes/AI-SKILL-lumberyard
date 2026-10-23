@@ -8,11 +8,8 @@ The rotation manipulator carries a camera space manipulator within it. This lets
 
 1. Within the viewport, pick an entity.
 
-1. Move the camera around your chosen entity inside the viewport. The camera shortcuts below help you reposition your view.
-**Adjusting the Camera View**
-`[[See the AWS documentation website for more details]](camera-space.html)`
-**Moving the Camera**
-`[[See the AWS documentation website for more details]](camera-space.html)`
+1. Move the camera around your chosen entity inside the viewport. The **Perspective Viewport** table in [Using Keyboard Shortcuts](../using-keyboard-shortcuts.md) lists the camera shortcuts that reposition your view, such as Z to focus the camera on the selected entity and Alt+middle mouse button to rotate around it.
+
 **Example**
 
 The example that follows lets you shift the camera space so your selected entity stays centered as the focus of the viewport.

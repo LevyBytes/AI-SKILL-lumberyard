@@ -14,8 +14,15 @@ With a valid AWS profile picked in Lumberyard Editor, the [Deployment Tool] lets
 Illustration: AWS Device Farm features in the Deployment Tool. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/ios-android-deployment-tool-device-farm-integration.md)).
 
 1. The options listed below pertain specifically to Device Farm.
-****
-[[See the AWS documentation website for more details]]
+
+   | Option | Description |
+   | --- | --- |
+   | **Load current level** | Unsupported, because the Deployment Tool cannot reach the physical devices Device Farm uses. Name the level to test in your project's `autoexec.cfg` file with a `map levelName` command instead. |
+   | **Shader compiler IP address** | The IP address of the shader compiler on your EC2 instance; see Running the Shader Compiler on Amazon EC2. |
+   | **Project name** | A Device Farm project; **Add** creates one. |
+   | **Device pool name** | A device pool; **Add** creates one, as the next step describes. |
+   | **Execution timeout** | Longest test run, in minutes, from 5 to 150. |
+   | **Test type** | **Built-in fuzz** is the only choice: it sets the event throttle to 1000, so the test pauses one second between random input events, with an event count of 600. |
 
 1. Adding a device pool brings up the **Device Farm Device Pool** dialog box, which pulls the current list of supported devices from Device Farm.
 Illustration: Configuring a Device Farm device pool. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/ios-android-deployment-tool-device-farm-integration.md)).

@@ -68,5 +68,5 @@ Checking these options causes several fresh **Shader Params** to show up.
 
 The example below relies on the `am_aspen_01_group.cfg` file from Starter Game.
 **Example**
-[[See the AWS documentation website for more details]]
-**Example**
+
+Illustration: the same vegetation rendered with Bending = 2.0 and with Bending = 6.0 ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/vegetation-bending-detail-intro.md)).

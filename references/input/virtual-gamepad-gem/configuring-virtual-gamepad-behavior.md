@@ -51,5 +51,11 @@ Illustration: Input Channel selection for the VirtualGamepadButton. ([source gui
 **VirtualGamepadThumbstick** carries these properties:
 
 Illustration: VirutalGamepadThumbStick component properties ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/gems-system-gem-virtualgamepad.md)).
-****
-[[See the AWS documentation website for more details]]
+
+| Property | Description |
+| --- | --- |
+| **Input Channel** | The input channel this control updates when the user touches it. |
+| **Thumb Stick Image Centre** | Child element placed at the center of the virtual thumbstick. |
+| **Thumb Stick Image Radial** | Child element placed under the user's finger while the thumbstick is active; its position is always clamped to the radial edge of the center image. |
+| **Centre When Pressed** | When selected, pressing recenters the virtual thumbstick. |
+| **Adjust Position While Pressed** | When selected, the active thumbstick follows the player's finger once it moves past the thumbstick radius. |

@@ -49,8 +49,15 @@ At present, only skeletons built with LOD groups are supported by Lumberyard.
 **To use the soft naming convention to create LODs**
 
 1. Build an actor that has several LOD meshes, tagging each LOD mesh's name with a suffix at its end. Examples appear in the table below.
-****
-[[See the AWS documentation website for more details]]
+
+   | Suffix | Example mesh name |
+   | --- | --- |
+   | `_lod0` | `Rin_lod0` |
+   | `_lod1` | `Rin_lod1` |
+   | `_lod2` | `Rin_lod2` |
+   | `_lod3` | `Rin_lod3` |
+   | `_lod4` | `Rin_lod4` |
+   | `_lod5` | `Rin_lod5` |
 
 For more information, see [FBX soft naming conventions](../../assets/fbx/fbx-soft-naming-conventions/viewing-soft-naming-conventions.md).
 

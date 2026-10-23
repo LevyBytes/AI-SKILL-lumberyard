@@ -2,54 +2,54 @@
 
 [Structured topic catalog](topics.json).
 
-- [Cloud Canvas Built In Roles And Policies](cloud-canvas-built-in-roles-and-policies/INDEX.md) — Open when working with Cloud Canvas Built In Roles And Policies.
-- [Cloud Canvas Overview](cloud-canvas-overview/INDEX.md) — Open when working with Cloud Canvas Overview.
-- [Cloud Gems](cloud-gems/INDEX.md) — Open when working with Cloud Gems.
-- [Command Line](command-line/INDEX.md) — Open when working with Command Line.
-- [Custom Resources](custom-resources/INDEX.md) — Open when working with Custom Resources.
-- [Framework](framework/INDEX.md) — Open when working with Framework.
-- [Freeing Up Aws Resources](freeing-up-aws-resources/INDEX.md) — Open when working with Freeing Up Aws Resources.
-- [Importing Resource Definitions Into Cloud Canvas](importing-resource-definitions-into-cloud-canvas/INDEX.md) — Open when working with Importing Resource Definitions Into Cloud Canvas.
-- [Improve Security With A Custom Domain Name](improve-security-with-a-custom-domain-name/INDEX.md) — Open when working with Improve Security With A Custom Domain Name.
-- [Resource Definitions](resource-definitions/INDEX.md) — Open when working with Resource Definitions.
-- [Resource Deployments](resource-deployments/INDEX.md) — Open when working with Resource Deployments.
-- [Tutorial Getting Started With Cloud Canvas](tutorial-getting-started-with-cloud-canvas/INDEX.md) — Open when working with Tutorial Getting Started With Cloud Canvas.
-- [Understanding Cloud Canvas Resource Manager](understanding-cloud-canvas-resource-manager/INDEX.md) — Open when working with Understanding Cloud Canvas Resource Manager.
-- [Using The Cloud Canvas Command Line To Manage Roles And Permissions](cli-roles-and-permissions/INDEX.md) — Open when working with Using The Cloud Canvas Command Line To Manage Roles And Permissions.
-- [Using The Cloud Gem Framework Command Line](using-the-cloud-gem-framework-command-line/INDEX.md) — Open when working with Using The Cloud Gem Framework Command Line.
-- [Working With Resource Groups](working-with-resource-groups/INDEX.md) — Open when working with Working With Resource Groups.
-- [Administering Cloud Canvas](administering-cloud-canvas.md) — Open when checking Administering Cloud Canvas.
-- [Alternate Web Services](alternate-web-services.md) — Open when checking Alternate Web Services.
-- [Cloud Canvas Cloud Gems](cloud-canvas-cloud-gems.md) — Open when checking Cloud Canvas Cloud Gems.
-- [Cloud Canvas Gameplay Design And Engineering Guide](cloud-canvas-gameplay-design-and-engineering-guide.md) — Open when checking Cloud Canvas Gameplay Design And Engineering Guide.
-- [Cloud Canvas Gem](cloud-canvas-gem.md) — Open when checking Cloud Canvas Gem.
-- [Cloud Canvas Software Engineering Guide](cloud-canvas-software-engineering-guide.md) — Open when checking Cloud Canvas Software Engineering Guide.
-- [Cloud Canvas Tools In Lumberyard Editor](cloud-canvas-tools-in-lumberyard-editor.md) — Open when checking Cloud Canvas Tools In Lumberyard Editor.
-- [Cloud Gems Overview](cloud-gems-overview.md) — Open when checking Cloud Gems Overview.
-- [Command Reorganization](command-reorganization.md) — Open when checking Command Reorganization.
-- [Controlling Access To Resources](controlling-access-to-resources.md) — Open when checking Controlling Access To Resources.
-- [Create Iam Users And Groups To Administer Cloud Canvas Teams](create-iam-users-and-groups-to-administer-cloud-canvas-teams.md) — Open when checking Create Iam Users And Groups To Administer Cloud Canvas Teams.
-- [Deleting Cloud Canvas Deployments And Their Resources](deleting-cloud-canvas-deployments-and-their-resources.md) — Open when checking Deleting Cloud Canvas Deployments And Their Resources.
-- [Editing Resource Manager Files](editing-resource-manager-files.md) — Open when checking Editing Resource Manager Files.
-- [Implementing Connected Features With Cloud Canvas](implementing-connected-features-with-cloud-canvas.md) — Open when checking Implementing Connected Features With Cloud Canvas.
-- [Initializing Cloud Canvas Resource Manager](initializing-cloud-canvas-resource-manager.md) — Open when checking Initializing Cloud Canvas Resource Manager.
-- [Inspect Your Resources In AWS](inspect-your-resources-in-aws.md) — Open when checking Inspect Your Resources In AWS.
-- [Making A Cloud Canvas Deployment Active](making-a-cloud-canvas-deployment-active.md) — Open when checking Making A Cloud Canvas Deployment Active.
-- [Managing Cloud Canvas Profiles](managing-cloud-canvas-profiles.md) — Open when checking Managing Cloud Canvas Profiles.
-- [Permissions Metadata For Resource Definitions](permissions-metadata-for-resource-definitions.md) — Open when checking Permissions Metadata For Resource Definitions.
-- [Player Identity](player-identity.md) — Open when checking Player Identity.
-- [Pricing](pricing.md) — Open when checking Pricing.
-- [Resource Manager In Depth](resource-manager-in-depth.md) — Open when checking Resource Manager In Depth.
-- [Resource Manager Resource Group Parameters](resource-manager-resource-group-parameters.md) — Open when checking Resource Manager Resource Group Parameters.
-- [Resource Mappings](resource-mappings.md) — Open when checking Resource Mappings.
-- [Setting Up A Project To Use Resource Manager](setting-up-a-project-to-use-resource-manager.md) — Open when checking Setting Up A Project To Use Resource Manager.
-- [Testing Different Mappings](testing-different-mappings.md) — Open when checking Testing Different Mappings.
-- [Understanding Resource Status Descriptions](understanding-resource-status-descriptions.md) — Open when checking Understanding Resource Status Descriptions.
-- [Understanding The Resource Manager Security System](understanding-the-resource-manager-security-system.md) — Open when checking Understanding The Resource Manager Security System.
-- [Using Protected Deployments](using-protected-deployments.md) — Open when checking Using Protected Deployments.
-- [Using Resource Manager In Game Design](using-resource-manager-in-game-design.md) — Open when checking Using Resource Manager In Game Design.
-- [Viewing The Cloud Canvas Progress Log](viewing-the-cloud-canvas-progress-log.md) — Open when checking Viewing The Cloud Canvas Progress Log.
-- [Working With Deployments](working-with-deployments.md) — Open when checking Working With Deployments.
-- [Working With JSON Files](working-with-json-files.md) — Open when checking Working With JSON Files.
-- [Working With Project Stacks](working-with-project-stacks.md) — Open when checking Working With Project Stacks.
-- [Reference Language Selection](../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Cloud Canvas Built In Roles And Policies](cloud-canvas-built-in-roles-and-policies/INDEX.md) - Open when working with Cloud Canvas Built In Roles And Policies.
+- [Cloud Canvas Overview](cloud-canvas-overview/INDEX.md) - Open when working with Cloud Canvas Overview.
+- [Cloud Gems](cloud-gems/INDEX.md) - Open when working with Cloud Gems.
+- [Command Line](command-line/INDEX.md) - Open when working with Command Line.
+- [Custom Resources](custom-resources/INDEX.md) - Open when working with Custom Resources.
+- [Framework](framework/INDEX.md) - Open when working with Framework.
+- [Freeing Up Aws Resources](freeing-up-aws-resources/INDEX.md) - Open when working with Freeing Up Aws Resources.
+- [Importing Resource Definitions Into Cloud Canvas](importing-resource-definitions-into-cloud-canvas/INDEX.md) - Open when working with Importing Resource Definitions Into Cloud Canvas.
+- [Improve Security With A Custom Domain Name](improve-security-with-a-custom-domain-name/INDEX.md) - Open when working with Improve Security With A Custom Domain Name.
+- [Resource Definitions](resource-definitions/INDEX.md) - Open when working with Resource Definitions.
+- [Resource Deployments](resource-deployments/INDEX.md) - Open when working with Resource Deployments.
+- [Tutorial Getting Started With Cloud Canvas](tutorial-getting-started-with-cloud-canvas/INDEX.md) - Open when working with Tutorial Getting Started With Cloud Canvas.
+- [Understanding Cloud Canvas Resource Manager](understanding-cloud-canvas-resource-manager/INDEX.md) - Open when working with Understanding Cloud Canvas Resource Manager.
+- [Using The Cloud Canvas Command Line To Manage Roles And Permissions](cli-roles-and-permissions/INDEX.md) - Open when working with Using The Cloud Canvas Command Line To Manage Roles And Permissions.
+- [Using The Cloud Gem Framework Command Line](using-the-cloud-gem-framework-command-line/INDEX.md) - Open when working with Using The Cloud Gem Framework Command Line.
+- [Working With Resource Groups](working-with-resource-groups/INDEX.md) - Open when working with Working With Resource Groups.
+- [Administering Cloud Canvas](administering-cloud-canvas.md) - Open when checking Administering Cloud Canvas.
+- [Alternate Web Services](alternate-web-services.md) - Open when checking Alternate Web Services.
+- [Cloud Canvas Cloud Gems](cloud-canvas-cloud-gems.md) - Open when checking Cloud Canvas Cloud Gems.
+- [Cloud Canvas Gameplay Design And Engineering Guide](cloud-canvas-gameplay-design-and-engineering-guide.md) - Open when checking Cloud Canvas Gameplay Design And Engineering Guide.
+- [Cloud Canvas Gem](cloud-canvas-gem.md) - Open when checking Cloud Canvas Gem.
+- [Cloud Canvas Software Engineering Guide](cloud-canvas-software-engineering-guide.md) - Open when checking Cloud Canvas Software Engineering Guide.
+- [Cloud Canvas Tools In Lumberyard Editor](cloud-canvas-tools-in-lumberyard-editor.md) - Open when checking Cloud Canvas Tools In Lumberyard Editor.
+- [Cloud Gems Overview](cloud-gems-overview.md) - Open when checking Cloud Gems Overview.
+- [Command Reorganization](command-reorganization.md) - Open when checking Command Reorganization.
+- [Controlling Access To Resources](controlling-access-to-resources.md) - Open when checking Controlling Access To Resources.
+- [Create Iam Users And Groups To Administer Cloud Canvas Teams](create-iam-users-and-groups-to-administer-cloud-canvas-teams.md) - Open when checking Create Iam Users And Groups To Administer Cloud Canvas Teams.
+- [Deleting Cloud Canvas Deployments And Their Resources](deleting-cloud-canvas-deployments-and-their-resources.md) - Open when checking Deleting Cloud Canvas Deployments And Their Resources.
+- [Editing Resource Manager Files](editing-resource-manager-files.md) - Open when checking Editing Resource Manager Files.
+- [Implementing Connected Features With Cloud Canvas](implementing-connected-features-with-cloud-canvas.md) - Open when checking Implementing Connected Features With Cloud Canvas.
+- [Initializing Cloud Canvas Resource Manager](initializing-cloud-canvas-resource-manager.md) - Open when checking Initializing Cloud Canvas Resource Manager.
+- [Inspect Your Resources In AWS](inspect-your-resources-in-aws.md) - Open when checking Inspect Your Resources In AWS.
+- [Making A Cloud Canvas Deployment Active](making-a-cloud-canvas-deployment-active.md) - Open when checking Making A Cloud Canvas Deployment Active.
+- [Managing Cloud Canvas Profiles](managing-cloud-canvas-profiles.md) - Open when checking Managing Cloud Canvas Profiles.
+- [Permissions Metadata For Resource Definitions](permissions-metadata-for-resource-definitions.md) - Open when checking Permissions Metadata For Resource Definitions.
+- [Player Identity](player-identity.md) - Open when checking Player Identity.
+- [Pricing](pricing.md) - Open when checking Pricing.
+- [Resource Manager In Depth](resource-manager-in-depth.md) - Open when checking Resource Manager In Depth.
+- [Resource Manager Resource Group Parameters](resource-manager-resource-group-parameters.md) - Open when checking Resource Manager Resource Group Parameters.
+- [Resource Mappings](resource-mappings.md) - Open when checking Resource Mappings.
+- [Setting Up A Project To Use Resource Manager](setting-up-a-project-to-use-resource-manager.md) - Open when checking Setting Up A Project To Use Resource Manager.
+- [Testing Different Mappings](testing-different-mappings.md) - Open when checking Testing Different Mappings.
+- [Understanding Resource Status Descriptions](understanding-resource-status-descriptions.md) - Open when checking Understanding Resource Status Descriptions.
+- [Understanding The Resource Manager Security System](understanding-the-resource-manager-security-system.md) - Open when checking Understanding The Resource Manager Security System.
+- [Using Protected Deployments](using-protected-deployments.md) - Open when checking Using Protected Deployments.
+- [Using Resource Manager In Game Design](using-resource-manager-in-game-design.md) - Open when checking Using Resource Manager In Game Design.
+- [Viewing The Cloud Canvas Progress Log](viewing-the-cloud-canvas-progress-log.md) - Open when checking Viewing The Cloud Canvas Progress Log.
+- [Working With Deployments](working-with-deployments.md) - Open when checking Working With Deployments.
+- [Working With JSON Files](working-with-json-files.md) - Open when checking Working With JSON Files.
+- [Working With Project Stacks](working-with-project-stacks.md) - Open when checking Working With Project Stacks.
+- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

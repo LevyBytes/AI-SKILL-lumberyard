@@ -27,8 +27,13 @@ The procedure below walks you through building a Script Canvas graph that sends 
 1. Select **AWSBehaviorS3Upload**. **Node Inspector** then shows **AWSBehaviorS3Upload** **Variable**, whose variable defaults to the name **Variable 1**.
 
 1. Inside **Node Inspector**, open **AWSBehaviorS3Upload** to reveal the input fields. Enter the values from the following table into their matching boxes. `KeyName` is the name the file will carry on Amazon S3.
-****
-[[See the AWS documentation website for more details]]
+
+   | Input field | Value | Description |
+   | --- | --- | --- |
+   | `BucketName` | `CloudGemAWSScriptBehaviors.s3nodeexamples` | The Amazon S3 bucket that receives the file. |
+   | `KeyName` | `uploadtest.txt` | The file's name inside the bucket. |
+   | `LocalFileName` | `levels\awsbehaviorexamples\testdata\s3example.txt` | The file to upload, given as its path from the project folder plus its name. File path aliases such as `@user@` work, and paths resolve against `@assets@` by default; see Asset IDs and File Paths. |
+   | `ContentType` | `text/html` | MIME type sent with the upload; `text/html` suits this text file. |
 
 1. Hold **Shift** in the **Variable Manager** and drag **Variable 1 AWSBehaviorS3Upload** onto the canvas, which creates the **Get Variable 1** node. (Alternatively, drag **AWSBehaviorS3Upload** to the canvas and pick **Get Variable** from the drop-down menu.)
 

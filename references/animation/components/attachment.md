@@ -18,7 +18,7 @@ The **Attachment** component has the following properties.
 | Rotation offset | The x, y, and z local rotation offset measured from the target bone. |
 | **Scale offset** | The x, y, and z local scale offset measured from the target bone. |
 | Attached initially | Whether to bind to the target entity automatically. |
-| **Scaling** | How the object's scaling is worked out. You can specify the following values: [[See the AWS documentation website for more details]] |
+| **Scaling** | How the object's scaling is worked out. You can specify the following values: **Use world scale** scales the attached object in world space; **Use target entity scale** gives it the target entity's scale; **Use target bone scale** gives it the scale of the target entity's joint. |
 
 ### EBus Request Bus Interface
 

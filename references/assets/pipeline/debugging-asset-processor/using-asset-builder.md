@@ -18,8 +18,15 @@ Asset Processor has to be running before you can issue a `-debug` command.
 ```
 
 1. You can use the following debug options.
-****
-[See the AWS documentation website for more details]
+
+   | Option | Description |
+   | --- | --- |
+   | `-debug` | Creates the jobs for the given file and runs them. |
+   | `-debug_create` | Creates jobs for the given file without running them. |
+   | `-debug_process` | Runs jobs for the given file without creating them. |
+   | `-output` | Folder that receives the result. Without it, output goes to `Debug\filename` inside the builder's binary folder. |
+   | `-input` | Required, with the given file, when debug mode is turned on through the `-task` option. |
+   | `-tags` | Extra tags appended to the platform tag list, so the run reproduces the platform tags the source asset carries in the normal Asset Processor workflow. |
 
 **Example**
 To debug a specified file, run the following command.

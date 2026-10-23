@@ -32,8 +32,15 @@ In the example below, the entity moves in world space because the car has no par
 Illustration: Switch between local and parent space in the viewport in Lumberyard. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/viewport-interaction-model-reference-space-model.md)).
 
 Below are the shortcuts for working with the reference space mode.
-****
-[[See the AWS documentation website for more details]]
+
+| Shortcut | Description |
+| --- | --- |
+| Select an entity or group of entities and hold **Shift**. | Puts the manipulator in world space. |
+| Select a group of entities and hold **Alt**. | Puts the manipulator in local space. |
+| Select an entity or group of entities and press **R**. | Returns the transform to parent space. |
+| Select a manipulator and press **Ctrl**+**R**. | Returns the manipulator to parent space. Works only after the manipulator transform was changed, and currently has no effect on the manipulator in scale mode. |
+| Select an entity or group of entities, hold **Ctrl** and **Alt**, and middle-click a target entity. | Copies the selection's **Transform** values for the current manipulator mode (translation, rotation or scale) onto the target entity; in rotation mode, for example, the target takes the selection's rotation so both match. |
+| Select an entity and press **P**. | Toggles pivot mode; see Using Pivot Mode. |
 
 ### Using Custom Reference Spaces
 
@@ -54,8 +61,11 @@ Illustration: Create a custom reference using another entity as a target in Lumb
 1. Adjust the entity with the manipulator.
 
 Below are the shortcuts for working with custom reference spaces.
-****
-[[See the AWS documentation website for more details]]
+
+| Shortcut | Description |
+| --- | --- |
+| Hold **Ctrl** and drag the manipulator in the viewport. | Shifts the manipulator to a different reference point. |
+| Hold **Ctrl** and **Alt** and click another entity. | Moves the manipulator onto that entity, which becomes the reference point for the selected entity. |
 
 **Note**
 Both the manipulator and the custom reference space are context-driven and come into play only while an entity is selected. With no entity selected, there's no manipulator and no way to create a reference space. The reference space doesn't carry over between selections, though if you move it, that move can be undone.

@@ -1,4 +1,4 @@
-# AZ::Event: AZ::Event, AZ::Event<...> — class ExampleEventComponent
+# AZ::Event: AZ::Event, AZ::Event<...> - class ExampleEventComponent
 
 
 

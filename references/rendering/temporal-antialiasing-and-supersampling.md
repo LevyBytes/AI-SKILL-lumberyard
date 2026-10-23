@@ -7,7 +7,7 @@ Supersampling is an antialiasing technique aimed at smoothing the jagged, stair-
 Supersampling eats memory, so Lumberyard leans on temporal antialiasing (TAA) as an approximation of it. Where supersampling looks at pixels across space, TAA looks at frames across time — even when the camera holds still. Each new frame is projected onto the one before it and the samples are mixed into an accumulation buffer. The approach cuts down ghosting during motion and gives you a dial for how much antialiasing your graphics need. You can aim for crisp images or for softer, blurrier ones, and you can still fall back on supersampling when you want extremely high quality.
 
 TAA helps tame aliasing coming from:
-+ Specular highlights and bright pixels — the effect is most pronounced once you stack convolution filters like **Depth of Field** or **Bloom** on top.
++ Specular highlights and bright pixels: the effect is most pronounced once you stack convolution filters like **Depth of Field** or **Bloom** on top.
 + Geometric and alpha-tested edges.
 
 You set up TAA through the `r_AntialiasingMode` console variable, by editing the platform configuration file, or by writing a level configuration file that carries this setting.

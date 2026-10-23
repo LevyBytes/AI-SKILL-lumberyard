@@ -18,4 +18,4 @@ The **Comment** node lets you attach comments to your track view sequence. It se
 | --- | --- |
 | Unit Pos X | position of the text horizontally |
 | Unit Pos Y | position of the text vertically |
-| Text | [[See the AWS documentation website for more details]] |
+| Text | Key properties: **Comment** (the text itself), **Duration** (how long the node stays active), **Size** (font size), **Color** (font color), **Align** (**Center**, **Left** or **Right**) and **Font** (**default**, **console** or **hud**). |

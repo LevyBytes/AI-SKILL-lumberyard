@@ -1,4 +1,4 @@
-# AZ::Event: AZ::Event, AZ::Event<...> — // Single-value message handler using EBus
+# AZ::Event: AZ::Event, AZ::Event<...> - // Single-value message handler using EBus
 
 
 

@@ -1,4 +1,4 @@
-# Reference for Android: Lumberyard project settings for Android — **`rc_pak_job`**
+# Reference for Android: Lumberyard project settings for Android - **`rc_pak_job`**
 
 
 

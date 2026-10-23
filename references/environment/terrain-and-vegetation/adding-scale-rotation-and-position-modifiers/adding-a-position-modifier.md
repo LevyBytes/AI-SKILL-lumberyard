@@ -35,7 +35,12 @@ Another way around the issue is to apply a gradient modifier to the gradient you
 1. Under **Position Y**, expand the **Advanced** header and check **Enable Transform**.
 
 1. For a swizzling result along the y-axis, plug in the values below or something close to them.
-[[See the AWS documentation website for more details]]
+
+   | Transform | X | Y | Z |
+   | --- | --- | --- | --- |
+   | **Translate** | 0.5 | 0.5 | 0.0 |
+   | **Scale** | -1.0 | -1.0 | 1.0 |
+   | **Rotate** | 0.0 | 0.0 | 45.0 |
 
 
 Prerequisites: [owning section or bus context](adding-a-scale-modifier.md).

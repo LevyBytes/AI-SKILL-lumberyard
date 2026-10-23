@@ -1,4 +1,4 @@
-# Creating Third\-Party Library Configuration Files for Waf: Abstraction — {, Supported Library Types, Header-only Libraries
+# Creating Third\-Party Library Configuration Files for Waf: Abstraction - {, Supported Library Types, Header-only Libraries
 
 <a id="source-supported-library-types"></a> <a id="source-header-only-libraries"></a>
 

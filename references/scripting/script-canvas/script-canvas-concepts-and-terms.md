@@ -35,7 +35,7 @@ The data types you'll work with most in **Script Canvas** are:
 Logic nodes cover comparisons and timing. Use them to test whether two values match, to steer when nodes run, to pause a node for a set duration, and more.
 
 *Math*
-Math nodes handle calculations — arithmetic, geometry, algebra, calculus, and so on.
+Math nodes handle calculations: arithmetic, geometry, algebra, calculus, and so on.
 
 *Debugging*
 Debugging nodes confirm a script behaves the way you expect. Use them to dump data to the console or viewport and to surface errors. They pass execution flow along but are skipped in release builds.

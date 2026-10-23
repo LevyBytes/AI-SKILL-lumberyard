@@ -11,7 +11,7 @@ For a full reference of all configurable Waf settings, see [Waf User Options and
 | Attribute (config file) | Parameter (command line) | Description | Default |
 | --- | --- | --- | --- |
 | android_maven_force_http | --android-maven-force-http-requests | Makes Android Maven library requests fall back to HTTP rather than HTTPS. | False |
-| android_asset_mode | --android-asset-mode | Pick one of these asset packaging modes: [[See the AWS documentation website for more details]] For more information on asset modes, see [Handling assets on Android](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/android-configure-project.md#android-configure-asset-loading). | configuration_default |
+| android_asset_mode | --android-asset-mode | Pick one of these asset packaging modes: **configuration_default** chooses packaging from the current build configuration (for example, `loose_files` for debug or profile and `project_settings` for release or performance); **loose_files** leaves the compiled assets unprocessed; **apk_files** packs the compiled assets inside the APK; **project_settings** takes the mode from the `project.json` settings. For more information on asset modes, see [Handling assets on Android](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/android-configure-project.md#android-configure-asset-loading). | configuration_default |
 
 **Android Deploy**
 

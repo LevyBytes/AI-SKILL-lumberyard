@@ -1,4 +1,4 @@
-# Using Memory Allocators in Lumberyard: Child Allocator Example — // Declaration of a child allocator for the ScriptCanvas module.
+# Using Memory Allocators in Lumberyard: Child Allocator Example - // Declaration of a child allocator for the ScriptCanvas module.
 
 
 

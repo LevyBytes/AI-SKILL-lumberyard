@@ -29,8 +29,8 @@ Illustration: Set the platform settings in the Texture Settings Editor. ([source
 
 | Setting | Description |
 | --- | --- |
-| **Platform** | Lumberyard supports the following platforms: [[See the AWS documentation website for more details]] |
-| **DownRes** | Specify the resolution for each platform.  You can specify the following values: [[See the AWS documentation website for more details]] |
+| **Platform** | Lumberyard supports the following platforms: PC, Android, iOS and macOS. |
+| **DownRes** | Specify the resolution for each platform.  You can specify the following values: **0** keeps full resolution; **1** halves the resolution and cuts memory use to ¼; **2** cuts the resolution to 1/4 and memory to 1/16; **3** to 1/8 and 1/64; **4** to 1/16 and 1/256; **5** to 1/32 and 1/1024. |
 | **Size** | Compiled texture resolution calculated according to the **DownRes** value. |
 | Format | Compiled texture format on the platform. |
 
@@ -47,8 +47,8 @@ Illustration: Set the Mipmap Settings in the Texture Settings Editor. ([source g
 | **Enable** | Enable or disables mipmap generation for the current texture. |
 | **Maintain Alpha Coverage** | Specifies if the manual adjustment of alpha channel mipmaps is allowed or not. |
 | **Alpha Test Bias** | Mipmap's alpha will be multiplied with a scale based on alpha coverage.This value will be applied to the final results as an offset.You can only set this setting if Maintain Alpha Coverage is set. Valid values: `0` to `100` |
-| **Pixel Sampling Type** | Specifies how the pixel is generated when sampling mipmaps. You can specify the following options: [[See the AWS documentation website for more details]] |
-| **Filter Method** | Specifies the filter method used to process the mipmap. You can specify the following options: [[See the AWS documentation website for more details]] |
+| **Pixel Sampling Type** | Specifies how the pixel is generated when sampling mipmaps. You can specify the following options: **Max**, **Min** or **Sum**. |
+| **Filter Method** | Specifies the filter method used to process the mipmap. You can specify the following options: **Point**, **Average**, **Linear**, **Bilinear**, **Gaussian**, **BlackmanHaris** or **KaiserSinc**. |
 
 
 Prerequisites: [owning command, object or section context](overview.md).

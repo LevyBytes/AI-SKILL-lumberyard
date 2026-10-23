@@ -14,7 +14,18 @@ The film curve parameters in the **Time of Day Editor** map onto equivalent para
 1. From Lumberyard Editor, follow **Tools**, **Other**, **Time Of Day**.
 
 1. Pick **HDR Settings**, and under **HDR**, tune the values of the settings below.
-****
-See the AWS documentation website for more details
+
+   | Setting | Description |
+   | --- | --- |
+   | **Film curve shoulder scale** | Slope at the top of the HDR curve, which shapes bright values. |
+   | **Film curve midtones scale** | How linear the middle of the HDR curve is, which shapes gray values. |
+   | **Film curve toe scale** | Slope at the bottom of the curve, which shapes dark values. |
+   | **Film curve whitepoint** | The value the tone-mapped image treats as pure or reference white. |
+   | **Saturation** | Color saturation applied before tone mapping. |
+   | **Color balance** | The scene's overall color. |
+   | **Auto Exposure Key** | Overall scene brightness for eye adaptation, which shifts exposure the way human eyes adjust between bright and dark surroundings. Lower values suit dark scenes and higher values bright ones; the default is `0.18`. |
+   | **Auto Exposure Min** | The darkest exposure eye adaptation may use. |
+   | **Auto Exposure Max** | The brightest exposure eye adaptation may use. |
+   | **Bloom amount** | How much bloom glowing or lit objects produce. |
 
 1. Shut the **Time of Day** editor.

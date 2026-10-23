@@ -1,4 +1,4 @@
-# Providing Your Own Interpolation Logic for the Transform Component: Implementing Interpolation Logic in C++ — namespace AzFramework
+# Providing Your Own Interpolation Logic for the Transform Component: Implementing Interpolation Logic in C++ - namespace AzFramework
 
 
 

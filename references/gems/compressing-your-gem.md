@@ -15,4 +15,4 @@ Illustration: Compressing your directory to create a gem. ([source guide](https:
 
 1. Once the `.zip` exists, strip off the `.zip` extension and give it a `.crate` one instead.
 
-That completes your gem crate — it's now ready to hand out.
+That completes your gem crate: it's now ready to hand out.

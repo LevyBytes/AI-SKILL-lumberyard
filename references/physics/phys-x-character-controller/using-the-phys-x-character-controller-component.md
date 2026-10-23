@@ -34,17 +34,17 @@ These are the component properties on the **PhysX Character Controller**.
 | Property | Description |
 | --- | --- |
 | **Collision Layer** | The collision layer given to the controller. Defaults to **Default**. |
-| **Collides With** | Which collision layers the character controller registers collisions against. The choices come from whatever you set up under the collision groups portion of the PhysX configuration.  You can specify the following values: [[See the AWS documentation website for more details]]  Collision filters decide whether dynamic objects bump into the controller. A different filter set governs which objects can block the character's motion. For now those movement filters are hard-coded so that static objects always block character movement. |
-| Material Library | The [PhysX material](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/physx-materials.md) given to this character controller. [[See the AWS documentation website for more details]] |
+| **Collides With** | Which collision layers the character controller registers collisions against. The choices come from whatever you set up under the collision groups portion of the PhysX configuration.  You can specify the following values: **All** or **None**.  Collision filters decide whether dynamic objects bump into the controller. A different filter set governs which objects can block the character's motion. For now those movement filters are hard-coded so that static objects always block character movement. |
+| Material Library | The [PhysX material](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/physx-materials.md) given to this character controller. The browse icon (**...**) opens the **Pick Physics Material** dialog box; the **Open in Asset Editor** icon opens the material in the **Asset Editor**; the **X** icon clears the asset. |
 | Material Slot | Picks a material out of the material library. Open the drop-down list to choose one. Defaults to the first configured value.  When the material library holds nothing, this option is hidden and the fallback material values (`0.5` plus average across all parameters) apply. |
 | **[Maximum Slope Angle](using-the-phys-x-character-controller-component.md)** | In degrees, the steepest slope the character controller is able to climb. |
 | **[Step Height](using-the-phys-x-character-controller-component.md)** | In meters, the tallest step the character controller can step over. |
 | **Minimum Movement Distance** | The meter threshold under which the controller won't bother moving. Helps prevent jittering. |
 | **Collider Tag** | A tag string that names the collider tied to the character controller. |
-| **Slope Behavior** | How the controller acts on surfaces steeper than the maximum slope.  You can specify the following values: [[See the AWS documentation website for more details]] Defaults to **Prevent Climbing**. |
+| **Slope Behavior** | How the controller acts on surfaces steeper than the maximum slope.  You can specify the following values: **Prevent Climbing** or **Force Sliding**. Defaults to **Prevent Climbing**. |
 | [Contact Offset](using-the-phys-x-character-controller-component.md) | Extra meters past the controller that get watched for upcoming contact. Helps resolve contact more smoothly. |
 | Scale | Sizes the PhysX collider against the dimensions you gave the controller. Going just under `1` is the suggested choice.  Defaults to `0.8`. |
-| [Shape](using-the-phys-x-character-controller-component.md#source-shape) | The character controller's shape.You can specify the following values:[[See the AWS documentation website for more details]]Defaults to Capsule. |
+| [Shape](using-the-phys-x-character-controller-component.md#source-shape) | The character controller's shape.You can specify the following values: **Box** or **Capsule**. Defaults to Capsule. |
 | Height (Capsule Only) | In meters, how tall the capsule is. |
 | Radius (Capsule Only) | In meters, the capsule's radius. |
 | Dimensions (Box Only) | In meters, the box's x, y, and z dimensions. |

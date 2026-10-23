@@ -1,4 +1,4 @@
-# Create jobs with Python Asset Builder: CreateJobsResponse — class azlmbr.asset.builder.JobDescriptor, Example: Create jobs
+# Create jobs with Python Asset Builder: CreateJobsResponse - class azlmbr.asset.builder.JobDescriptor, Example: Create jobs
 
 <a id="source-example-create-jobs"></a>
 

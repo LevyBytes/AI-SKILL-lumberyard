@@ -20,7 +20,7 @@ To set up the remote shader compiler, edit the parameters below.
 | PrintCommands | When set to `1` (enabled), the remote shader compiler prints the commands it runs to build shaders. |
 | PrintWarnings | When set to `1` (enabled), the remote shader compiler prints every compilation warning produced while generating shaders. |
 | white_list | When set to `0.0.0.0/0`, the remote shader compiler accepts any IP, so any device can connect. Because that's a security risk, handle this parameter carefully. |
-| DumpShaders | Set it to `1` (enabled) and the HLSL, GLSL, and metal shader output gets dumped. Those shaders land in the `Shaders/platform-compiler-shader_language` directory, where: [[See the AWS documentation website for more details]] |
+| DumpShaders | Set it to `1` (enabled) and the HLSL, GLSL, and metal shader output gets dumped. Those shaders land in the `Shaders/platform-compiler-shader_language` directory, where: `platform` is `PC`, `Mac`, `iOS` or `Android`; `compiler` is `D3D11_FXC`, `GLSL_HLSL`, `METAL_HLSLcc` or `METAL_LLVM_DXC`; `shader_language` is `D3D11`, `GL_4`, `GLES3_1`, `GLES3_0` or `METAL`. |
 
 **Example**
 Here's what a finished `config.ini` file might look like.

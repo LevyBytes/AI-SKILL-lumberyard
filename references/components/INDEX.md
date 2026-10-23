@@ -2,45 +2,45 @@
 
 [Structured topic catalog](topics.json).
 
-- [Adding C Code To A Lumberyard Game With Gems](adding-c-code-to-a-lumberyard-game-with-gems/INDEX.md) — Open when working with Adding C Code To A Lumberyard Game With Gems.
-- [Api](api/INDEX.md) — Open when working with Api.
-- [Component Reference](component-reference/INDEX.md) — Open when working with Component Reference.
-- [Converting Entities With The Legacy Converter](converting-entities-with-the-legacy-converter/INDEX.md) — Open when working with Converting Entities With The Legacy Converter.
-- [Creating A Component](creating-a-component/INDEX.md) — Open when working with Creating A Component.
-- [Creating System Components](creating-system-components/INDEX.md) — Open when working with Creating System Components.
-- [Ebus](ebus/INDEX.md) — Open when working with Ebus.
-- [Exposing Custom Components To Track View For Animation](exposing-custom-components-to-track-view-for-animation/INDEX.md) — Open when working with Exposing Custom Components To Track View For Animation.
-- [Random Timed Spawner](random-timed-spawner/INDEX.md) — Open when working with Random Timed Spawner.
-- [Shapes And Splines](shapes-and-splines/INDEX.md) — Open when working with Shapes And Splines.
-- [Simple State](simple-state/INDEX.md) — Open when working with Simple State.
-- [Slices](slices/INDEX.md) — Open when working with Slices.
-- [Spawner](spawner/INDEX.md) — Open when working with Spawner.
-- [Tick Bus And Components](tick-bus-and-components/INDEX.md) — Open when working with Tick Bus And Components.
-- [Transform](transform/INDEX.md) — Open when working with Transform.
-- [Trigger Area](trigger-area/INDEX.md) — Open when working with Trigger Area.
-- [Working With Entities](working-with-entities/INDEX.md) — Open when working with Working With Entities.
-- [Working With Layers](working-with-layers/INDEX.md) — Open when working with Working With Layers.
-- [Adding Components To An Entity](adding-components-to-an-entity.md) — Open when checking Adding Components To An Entity.
-- [Choose A Component](choose-a-component.md) — Open when checking Choose A Component.
-- [Comment](comment.md) — Open when checking Comment.
-- [Creating An Entity](creating-an-entity.md) — Open when checking Creating An Entity.
-- [Cry Entity Removal Gem](cry-entity-removal-gem.md) — Open when checking Cry Entity Removal Gem.
-- [Customizing The Entity Icon](customizing-the-entity-icon.md) — Open when checking Customizing The Entity Icon.
-- [Defining And Using Component Services](defining-and-using-component-services.md) — Open when checking Defining And Using Component Services.
-- [Disabling And Enabling Components On Entities](disabling-and-enabling-components-on-entities.md) — Open when checking Disabling And Enabling Components On Entities.
-- [Editing Component Properties](editing-component-properties.md) — Open when checking Editing Component Properties.
-- [Editing Components In The Viewport](editing-components-in-the-viewport.md) — Open when checking Editing Components In The Viewport.
-- [Entity Inspector](entity-inspector.md) — Open when checking Entity Inspector.
-- [Entity Outliner](entity-outliner.md) — Open when checking Entity Outliner.
-- [Lmbr Central Gem](lmbr-central-gem.md) — Open when checking Lmbr Central Gem.
-- [Managing Components](managing-components.md) — Open when checking Managing Components.
-- [Pinning An Entity S Inspector](pinning-an-entity-s-inspector.md) — Open when checking Pinning An Entity S Inspector.
-- [Programmer S Guide To Entities And Components](programmer-s-guide-to-entities-and-components.md) — Open when checking Programmer S Guide To Entities And Components.
-- [Entities And Components Reference Scope](reference-scope.md) — Open when checking Entities And Components Reference Scope.
-- [Registering Your Component](registering-your-component.md) — Open when checking Registering Your Component.
-- [Reverting And Forcing Overrides](reverting-and-forcing-overrides.md) — Open when checking Reverting And Forcing Overrides.
-- [Setting An Entity Status](setting-an-entity-status.md) — Open when checking Setting An Entity Status.
-- [Tag](tag.md) — Open when checking Tag.
-- [Working With Component Entities](working-with-component-entities.md) — Open when checking Working With Component Entities.
-- [Working With Components](working-with-components.md) — Open when checking Working With Components.
-- [Reference Language Selection](../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Adding C Code To A Lumberyard Game With Gems](adding-c-code-to-a-lumberyard-game-with-gems/INDEX.md) - Open when working with Adding C Code To A Lumberyard Game With Gems.
+- [Api](api/INDEX.md) - Open when working with Api.
+- [Component Reference](component-reference/INDEX.md) - Open when working with Component Reference.
+- [Converting Entities With The Legacy Converter](converting-entities-with-the-legacy-converter/INDEX.md) - Open when working with Converting Entities With The Legacy Converter.
+- [Creating A Component](creating-a-component/INDEX.md) - Open when working with Creating A Component.
+- [Creating System Components](creating-system-components/INDEX.md) - Open when working with Creating System Components.
+- [Ebus](ebus/INDEX.md) - Open when working with Ebus.
+- [Exposing Custom Components To Track View For Animation](exposing-custom-components-to-track-view-for-animation/INDEX.md) - Open when working with Exposing Custom Components To Track View For Animation.
+- [Random Timed Spawner](random-timed-spawner/INDEX.md) - Open when working with Random Timed Spawner.
+- [Shapes And Splines](shapes-and-splines/INDEX.md) - Open when working with Shapes And Splines.
+- [Simple State](simple-state/INDEX.md) - Open when working with Simple State.
+- [Slices](slices/INDEX.md) - Open when working with Slices.
+- [Spawner](spawner/INDEX.md) - Open when working with Spawner.
+- [Tick Bus And Components](tick-bus-and-components/INDEX.md) - Open when working with Tick Bus And Components.
+- [Transform](transform/INDEX.md) - Open when working with Transform.
+- [Trigger Area](trigger-area/INDEX.md) - Open when working with Trigger Area.
+- [Working With Entities](working-with-entities/INDEX.md) - Open when working with Working With Entities.
+- [Working With Layers](working-with-layers/INDEX.md) - Open when working with Working With Layers.
+- [Adding Components To An Entity](adding-components-to-an-entity.md) - Open when checking Adding Components To An Entity.
+- [Choose A Component](choose-a-component.md) - Open when checking Choose A Component.
+- [Comment](comment.md) - Open when checking Comment.
+- [Creating An Entity](creating-an-entity.md) - Open when checking Creating An Entity.
+- [Cry Entity Removal Gem](cry-entity-removal-gem.md) - Open when checking Cry Entity Removal Gem.
+- [Customizing The Entity Icon](customizing-the-entity-icon.md) - Open when checking Customizing The Entity Icon.
+- [Defining And Using Component Services](defining-and-using-component-services.md) - Open when checking Defining And Using Component Services.
+- [Disabling And Enabling Components On Entities](disabling-and-enabling-components-on-entities.md) - Open when checking Disabling And Enabling Components On Entities.
+- [Editing Component Properties](editing-component-properties.md) - Open when checking Editing Component Properties.
+- [Editing Components In The Viewport](editing-components-in-the-viewport.md) - Open when checking Editing Components In The Viewport.
+- [Entity Inspector](entity-inspector.md) - Open when checking Entity Inspector.
+- [Entity Outliner](entity-outliner.md) - Open when checking Entity Outliner.
+- [Lmbr Central Gem](lmbr-central-gem.md) - Open when checking Lmbr Central Gem.
+- [Managing Components](managing-components.md) - Open when checking Managing Components.
+- [Pinning An Entity S Inspector](pinning-an-entity-s-inspector.md) - Open when checking Pinning An Entity S Inspector.
+- [Programmer S Guide To Entities And Components](programmer-s-guide-to-entities-and-components.md) - Open when checking Programmer S Guide To Entities And Components.
+- [Entities And Components Reference Scope](reference-scope.md) - Open when checking Entities And Components Reference Scope.
+- [Registering Your Component](registering-your-component.md) - Open when checking Registering Your Component.
+- [Reverting And Forcing Overrides](reverting-and-forcing-overrides.md) - Open when checking Reverting And Forcing Overrides.
+- [Setting An Entity Status](setting-an-entity-status.md) - Open when checking Setting An Entity Status.
+- [Tag](tag.md) - Open when checking Tag.
+- [Working With Component Entities](working-with-component-entities.md) - Open when checking Working With Component Entities.
+- [Working With Components](working-with-components.md) - Open when checking Working With Components.
+- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

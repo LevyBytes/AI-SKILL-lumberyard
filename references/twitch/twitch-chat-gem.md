@@ -22,4 +22,4 @@ Guard this token and **do not share** it publicly! It's effectively your connect
 
 For more on **Twitch IRC** and authentication, see the [Twitch documentation].
 
-That's everything — the Gem is ready to use. For how to put Twitch ChatPlay to work in your game, see [Intro to ChatPlay](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/chatplay-intro.md) and [Using the Twitch Chat Gem](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/chatplay-using-twitch-chat-gem.md).
+That's everything: the Gem is ready to use. For how to put Twitch ChatPlay to work in your game, see [Intro to ChatPlay](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/chatplay-intro.md) and [Using the Twitch Chat Gem](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/chatplay-using-twitch-chat-gem.md).

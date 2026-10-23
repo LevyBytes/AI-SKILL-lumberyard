@@ -34,7 +34,16 @@ To make them easy to drop into your own projects, every reusable asset and scrip
 1. Kick off the game with **Ctrl+G**.
 
 1. Use the following keyboard keys and mouse controls:
-[[See the AWS documentation website for more details]]
+
+   | Input | Function |
+   | --- | --- |
+   | **W**, **A**, **S**, **D** | Moves Valena parallel or perpendicular to the camera. |
+   | **Shift** | Hold to walk instead of run. |
+   | **Spacebar** | Jumps. |
+   | Mouse | Orbits the camera. |
+   | Primary mouse button | Fires the weapon. |
+   | Secondary mouse button | Aims the weapon. |
+   | **Esc** | Leaves the game. |
 
 Should Valena die while you're testing Starter Game in the editor, hit **Esc** to leave the game.
 **Note**

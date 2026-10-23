@@ -58,7 +58,7 @@ With Houdini's geometry select mode on primitive, hit the **S** key to enter sel
 
 1. Switch on the **Display** flag for the **Exploded View** SOP.
 
-1. Fractures can nest — that is, a fracture chunk can itself be fractured further. To tack on another fracture level:
+1. Fractures can nest: that is, a fracture chunk can itself be fractured further. To tack on another fracture level:
 
 1. Add a **Fracture Single** SOP into the network.
 

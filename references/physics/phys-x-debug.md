@@ -11,7 +11,7 @@ Within editor mode it draws the PhysX shapes that fall inside a set distance of 
 Illustration: PhysX Debug gem in Lumberyard. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/gems-system-gem-physx-debug.md)).
 
 This gem includes the following features:
-+ Debug rendering of physics geometry — collision primitives, terrain, shapes, and forces among them.
++ Debug rendering of physics geometry: collision primitives, terrain, shapes, and forces among them.
 + Control by way of console variables, the PhysX settings menu, and the **ImGui** tool.
 + Frustum culling of the visualization.
 + Hooks into and control of the PhysX visual debugger through that third-party visual debugger tool.

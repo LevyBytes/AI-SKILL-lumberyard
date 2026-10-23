@@ -17,5 +17,9 @@ Out of the box, the editor ships with the Viewport Interaction Model turned off.
 1. Click an entity inside the viewport. A manipulator shows up on it, and the entity becomes locked for editing. Clicking a different entity in the viewport leaves the first one still selected.
 
 The shortcuts below apply to whichever entity is selected.
-****
-See the AWS documentation website for more details
+
+| Shortcut | Description |
+| --- | --- |
+| Press **Space** or **Esc**. | Deselects the entity. Double-clicking also deselects it. |
+| Hold **Ctrl**, then click and drag the manipulator in the viewport. | Grabs the manipulator so it moves on its own, independent of the entity. |
+| Hold **Alt** and click a target entity. | With an entity or group selected, moves the manipulator to the clicked entity, which becomes the reference space for the selection. See Using Custom Reference Spaces. |

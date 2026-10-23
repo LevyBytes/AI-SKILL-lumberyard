@@ -28,7 +28,7 @@ The **Actor** component has the following properties.
 | --- | --- |
 | **Actor asset** | Names the actor file you want added to your entity. |
 | **LOD Materials** | Names the material tied to your actor asset. |
-| **Attachment type** | The **Actor** component has the following attachment types: [[See the AWS documentation website for more details]] |
+| **Attachment type** | The **Actor** component has the following attachment types: **Actor Attachment** fastens this actor to the target entity; **Skin Attachment** fastens it to a target entity as a skin attachment. |
 | Draw skeleton | Controls whether the character's joints show. |
 | Draw character | Controls whether the character's mesh shows. |
-| Skinning method | Names which skinning method the actor uses. You can choose the following options: [[See the AWS documentation website for more details]] |
+| Skinning method | Names which skinning method the actor uses. You can choose the following options: **Dual quat skinning** blends vertex positions with dual quaternions, interpolating rotation instead of position, so deformation looks smoother, the mesh keeps its volume and twists hold up better than with linear skinning; **Linear skinning** moves each vertex with the skeleton's bones: a vertex in a flexing area such as an elbow or knee computes where every influencing bone would carry it and interpolates linearly between those positions. Linear skinning tends to collapse at joints with twists or wide blend angles. Geppetto can also turn it on (see Enabling Linear Skinning with Geppetto in the Amazon Lumberyard Legacy Reference). |

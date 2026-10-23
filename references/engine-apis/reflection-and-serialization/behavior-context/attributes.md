@@ -17,13 +17,24 @@ Attribute(AZ::Script::Attributes::Category, "Gameplay/Triggers")
 A flag that, if set, keeps this object hidden from particular kinds of exposure. Its main use is for internal objects that scripts are not meant to reach.
 Type: `AZ::Script::Attributes::ExcludeFlags`
 Possible values: `List`, `Documentation`, `Preview`, `All`
-[[See the AWS documentation website for more details]]
+
+| Value | Description |
+| --- | --- |
+| `List` | Keeps the object out of editor lists. |
+| `Documentation` | Leaves the object out of self-documentation. |
+| `Preview` | Leaves the object out of preview builds unless it is turned on by hand. |
+| `All` | Hides the object from every use. |
 
 **Storage**
 Names who owns the memory storage for the reflected object.
 Type: `AZ::Script::Attributes::StorageType`
 Possible values: `ScriptOwn`, `RuntimeOwn`, `Value`
-[[See the AWS documentation website for more details]]
+
+| Value | Description |
+| --- | --- |
+| `ScriptOwn` | The script system (Lua, for example) owns and maintains the memory. This is the default. |
+| `RuntimeOwn` | Native C++ code manages the memory. |
+| `Value` | The object is stored by value inside the script system's virtual machine (VM). |
 
 **ConstructibleFromNil**
 Says whether the class is constructed by default when nil comes in.

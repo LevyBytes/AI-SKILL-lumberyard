@@ -63,7 +63,17 @@ When unspecified, the module inherits the fields below from the parent module's 
 
 **Dependencies**  
 The UUIDs and versions of the other gems this gem relies on. Every acceptable version specifier pairs an operator with a version number. Consider these examples:
-[[See the AWS documentation website for more details]]
+
+| Specifier | Minimum | Maximum |
+| --- | --- | --- |
+| `== 1.2.3` | 1.2.3 | 1.2.3 |
+| `>= 1.2.3` | 1.2.3 | None |
+| `<= 1.2.3` | None | 1.2.3 |
+| `> 2.0.0` | 2.0.0 (exclusive) | None |
+| `< 2.0.0` | None | 2.0.0 (exclusive) |
+| `~> 1.2.3` | 1.2.3 | 1.3.0 (exclusive) |
+| `~> 1.2` | 1.2.0 | 2.0.0 (exclusive) |
+| `*` | Any version | Any version; avoid it, because it overrides every other constraint |
 
 The fields that follow pertain to `GemFormatVersion` 3 and earlier:
 

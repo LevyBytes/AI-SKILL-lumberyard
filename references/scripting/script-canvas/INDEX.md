@@ -1,54 +1,54 @@
 # Script Canvas references
 
-- [Creating Custom Script Canvas Nodes In A Gem](creating-custom-script-canvas-nodes-in-a-gem/INDEX.md) — Open when working with Creating Custom Script Canvas Nodes In A Gem.
-- [Grouping Nodes](grouping-nodes/INDEX.md) — Open when working with Grouping Nodes.
-- [Implementing Node Behavior](implementing-node-behavior/INDEX.md) — Open when working with Implementing Node Behavior.
-- [Managing Script Canvas Variables](managing-script-canvas-variables/INDEX.md) — Open when working with Managing Script Canvas Variables.
-- [Script Canvas And The Behavior Context](script-canvas-and-the-behavior-context/INDEX.md) — Open when working with Script Canvas And The Behavior Context.
-- [Script Canvas Debugging](script-canvas-debugging/INDEX.md) — Open when working with Script Canvas Debugging.
-- [Script Canvas Functions](script-canvas-functions/INDEX.md) — Open when working with Script Canvas Functions.
-- [Script Canvas Tags For Az Code Generator](script-canvas-tags-for-az-code-generator/INDEX.md) — Open when working with Script Canvas Tags For Az Code Generator.
-- [Script Canvas Tutorial Creating A Controllable Entity](script-canvas-tutorial-creating-a-controllable-entity/INDEX.md) — Open when working with Script Canvas Tutorial Creating A Controllable Entity.
-- [Script Canvas Tutorial Opening And Closing A Door With Trigger Areas And Variables](door-trigger-tutorial/INDEX.md) — Open when working with Script Canvas Tutorial Opening And Closing A Door With Trigger Areas And Variables.
-- [Script Canvas Tutorial Shooting A Target By Spawning Entities And Detecting Collisions](projectile-target-tutorial/INDEX.md) — Open when working with Script Canvas Tutorial Shooting A Target By Spawning Entities And Detecting Collisions.
-- [Understanding Script Canvas Nodes](understanding-script-canvas-nodes/INDEX.md) — Open when working with Understanding Script Canvas Nodes.
-- [Adding And Connecting Nodes](adding-and-connecting-nodes.md) — Open when checking Adding And Connecting Nodes.
-- [Adding Bookmarks For Script Canvas](adding-bookmarks-for-script-canvas.md) — Open when checking Adding Bookmarks For Script Canvas.
-- [Adding Variable References In Script Canvas Nodes](adding-variable-references-in-script-canvas-nodes.md) — Open when checking Adding Variable References In Script Canvas Nodes.
-- [Aligning Nodes](aligning-nodes.md) — Open when checking Aligning Nodes.
-- [Commenting Nodes](commenting-nodes.md) — Open when checking Commenting Nodes.
-- [Common Tasks](common-tasks.md) — Open when checking Common Tasks.
-- [Creating Comment And Group Presets](creating-comment-and-group-presets.md) — Open when checking Creating Comment And Group Presets.
-- [Creating Custom Nodes In Script Canvas](creating-custom-nodes-in-script-canvas.md) — Open when checking Creating Custom Nodes In Script Canvas.
-- [Creating Gameplay With Script Canvas](creating-gameplay-with-script-canvas.md) — Open when checking Creating Gameplay With Script Canvas.
-- [Deleting Nodes](deleting-nodes.md) — Open when checking Deleting Nodes.
-- [Disconnecting Nodes](disconnecting-nodes.md) — Open when checking Disconnecting Nodes.
-- [Dynamic Data Slots](dynamic-data-slots.md) — Open when checking Dynamic Data Slots.
-- [Editor Reference](editor-reference.md) — Open when checking Editor Reference.
-- [Environment Nodes](environment-nodes.md) — Open when checking Environment Nodes.
-- [Extendable Nodes](extendable-nodes.md) — Open when checking Extendable Nodes.
-- [Installing The Project N E M O Sample](installing-the-project-n-e-m-o-sample.md) — Open when checking Installing The Project N E M O Sample.
-- [Learning Guide](learning-guide.md) — Open when checking Learning Guide.
-- [More Learning Opportunities With Script Canvas](more-learning-opportunities-with-script-canvas.md) — Open when checking More Learning Opportunities With Script Canvas.
-- [Navigating Graphs](navigating-graphs.md) — Open when checking Navigating Graphs.
-- [Node Contracts](node-contracts.md) — Open when checking Node Contracts.
-- [Node Libraries](node-libraries.md) — Open when checking Node Libraries.
-- [Organizing Nodes](organizing-nodes.md) — Open when checking Organizing Nodes.
-- [Post Effects Nodes](post-effects-nodes.md) — Open when checking Post Effects Nodes.
-- [Programmer Guide](programmer-guide.md) — Open when checking Programmer Guide.
-- [Rendering Nodes](rendering-nodes.md) — Open when checking Rendering Nodes.
-- [Script Canvas Basic Sample](script-canvas-basic-sample.md) — Open when checking Script Canvas Basic Sample.
-- [Script Canvas Best Practices](script-canvas-best-practices.md) — Open when checking Script Canvas Best Practices.
-- [Script Canvas Concepts And Terms](script-canvas-concepts-and-terms.md) — Open when checking Script Canvas Concepts And Terms.
-- [Script Canvas Editor Interface](script-canvas-editor-interface.md) — Open when checking Script Canvas Editor Interface.
-- [Script Canvas Editor Shortcuts](script-canvas-editor-shortcuts.md) — Open when checking Script Canvas Editor Shortcuts.
-- [Script Canvas Errors And Troubleshooting](script-canvas-errors-and-troubleshooting.md) — Open when checking Script Canvas Errors And Troubleshooting.
-- [Script Canvas Gem](script-canvas-gem.md) — Open when checking Script Canvas Gem.
-- [Script Canvas Node Reference](script-canvas-node-reference.md) — Open when checking Script Canvas Node Reference.
-- [Script Canvas Tutorials](script-canvas-tutorials.md) — Open when checking Script Canvas Tutorials.
-- [Script Canvas](script-canvas.md) — Open when checking Script Canvas.
-- [Selecting Nodes Using Hot Keys](selecting-nodes-using-hot-keys.md) — Open when checking Selecting Nodes Using Hot Keys.
-- [Setting Entity Targets](setting-entity-targets.md) — Open when checking Setting Entity Targets.
-- [Time Of Day Nodes](time-of-day-nodes.md) — Open when checking Time Of Day Nodes.
-- [Working With Nodes](working-with-nodes.md) — Open when checking Working With Nodes.
-- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Creating Custom Script Canvas Nodes In A Gem](creating-custom-script-canvas-nodes-in-a-gem/INDEX.md) - Open when working with Creating Custom Script Canvas Nodes In A Gem.
+- [Grouping Nodes](grouping-nodes/INDEX.md) - Open when working with Grouping Nodes.
+- [Implementing Node Behavior](implementing-node-behavior/INDEX.md) - Open when working with Implementing Node Behavior.
+- [Managing Script Canvas Variables](managing-script-canvas-variables/INDEX.md) - Open when working with Managing Script Canvas Variables.
+- [Script Canvas And The Behavior Context](script-canvas-and-the-behavior-context/INDEX.md) - Open when working with Script Canvas And The Behavior Context.
+- [Script Canvas Debugging](script-canvas-debugging/INDEX.md) - Open when working with Script Canvas Debugging.
+- [Script Canvas Functions](script-canvas-functions/INDEX.md) - Open when working with Script Canvas Functions.
+- [Script Canvas Tags For Az Code Generator](script-canvas-tags-for-az-code-generator/INDEX.md) - Open when working with Script Canvas Tags For Az Code Generator.
+- [Script Canvas Tutorial Creating A Controllable Entity](script-canvas-tutorial-creating-a-controllable-entity/INDEX.md) - Open when working with Script Canvas Tutorial Creating A Controllable Entity.
+- [Script Canvas Tutorial Opening And Closing A Door With Trigger Areas And Variables](door-trigger-tutorial/INDEX.md) - Open when working with Script Canvas Tutorial Opening And Closing A Door With Trigger Areas And Variables.
+- [Script Canvas Tutorial Shooting A Target By Spawning Entities And Detecting Collisions](projectile-target-tutorial/INDEX.md) - Open when working with Script Canvas Tutorial Shooting A Target By Spawning Entities And Detecting Collisions.
+- [Understanding Script Canvas Nodes](understanding-script-canvas-nodes/INDEX.md) - Open when working with Understanding Script Canvas Nodes.
+- [Adding And Connecting Nodes](adding-and-connecting-nodes.md) - Open when checking Adding And Connecting Nodes.
+- [Adding Bookmarks For Script Canvas](adding-bookmarks-for-script-canvas.md) - Open when checking Adding Bookmarks For Script Canvas.
+- [Adding Variable References In Script Canvas Nodes](adding-variable-references-in-script-canvas-nodes.md) - Open when checking Adding Variable References In Script Canvas Nodes.
+- [Aligning Nodes](aligning-nodes.md) - Open when checking Aligning Nodes.
+- [Commenting Nodes](commenting-nodes.md) - Open when checking Commenting Nodes.
+- [Common Tasks](common-tasks.md) - Open when checking Common Tasks.
+- [Creating Comment And Group Presets](creating-comment-and-group-presets.md) - Open when checking Creating Comment And Group Presets.
+- [Creating Custom Nodes In Script Canvas](creating-custom-nodes-in-script-canvas.md) - Open when checking Creating Custom Nodes In Script Canvas.
+- [Creating Gameplay With Script Canvas](creating-gameplay-with-script-canvas.md) - Open when checking Creating Gameplay With Script Canvas.
+- [Deleting Nodes](deleting-nodes.md) - Open when checking Deleting Nodes.
+- [Disconnecting Nodes](disconnecting-nodes.md) - Open when checking Disconnecting Nodes.
+- [Dynamic Data Slots](dynamic-data-slots.md) - Open when checking Dynamic Data Slots.
+- [Editor Reference](editor-reference.md) - Open when checking Editor Reference.
+- [Environment Nodes](environment-nodes.md) - Open when checking Environment Nodes.
+- [Extendable Nodes](extendable-nodes.md) - Open when checking Extendable Nodes.
+- [Installing The Project N E M O Sample](installing-the-project-n-e-m-o-sample.md) - Open when checking Installing The Project N E M O Sample.
+- [Learning Guide](learning-guide.md) - Open when checking Learning Guide.
+- [More Learning Opportunities With Script Canvas](more-learning-opportunities-with-script-canvas.md) - Open when checking More Learning Opportunities With Script Canvas.
+- [Navigating Graphs](navigating-graphs.md) - Open when checking Navigating Graphs.
+- [Node Contracts](node-contracts.md) - Open when checking Node Contracts.
+- [Node Libraries](node-libraries.md) - Open when checking Node Libraries.
+- [Organizing Nodes](organizing-nodes.md) - Open when checking Organizing Nodes.
+- [Post Effects Nodes](post-effects-nodes.md) - Open when checking Post Effects Nodes.
+- [Programmer Guide](programmer-guide.md) - Open when checking Programmer Guide.
+- [Rendering Nodes](rendering-nodes.md) - Open when checking Rendering Nodes.
+- [Script Canvas Basic Sample](script-canvas-basic-sample.md) - Open when checking Script Canvas Basic Sample.
+- [Script Canvas Best Practices](script-canvas-best-practices.md) - Open when checking Script Canvas Best Practices.
+- [Script Canvas Concepts And Terms](script-canvas-concepts-and-terms.md) - Open when checking Script Canvas Concepts And Terms.
+- [Script Canvas Editor Interface](script-canvas-editor-interface.md) - Open when checking Script Canvas Editor Interface.
+- [Script Canvas Editor Shortcuts](script-canvas-editor-shortcuts.md) - Open when checking Script Canvas Editor Shortcuts.
+- [Script Canvas Errors And Troubleshooting](script-canvas-errors-and-troubleshooting.md) - Open when checking Script Canvas Errors And Troubleshooting.
+- [Script Canvas Gem](script-canvas-gem.md) - Open when checking Script Canvas Gem.
+- [Script Canvas Node Reference](script-canvas-node-reference.md) - Open when checking Script Canvas Node Reference.
+- [Script Canvas Tutorials](script-canvas-tutorials.md) - Open when checking Script Canvas Tutorials.
+- [Script Canvas](script-canvas.md) - Open when checking Script Canvas.
+- [Selecting Nodes Using Hot Keys](selecting-nodes-using-hot-keys.md) - Open when checking Selecting Nodes Using Hot Keys.
+- [Setting Entity Targets](setting-entity-targets.md) - Open when checking Setting Entity Targets.
+- [Time Of Day Nodes](time-of-day-nodes.md) - Open when checking Time Of Day Nodes.
+- [Working With Nodes](working-with-nodes.md) - Open when checking Working With Nodes.
+- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

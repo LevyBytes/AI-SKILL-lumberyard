@@ -14,8 +14,13 @@ The Multiplayer sample brings the following features to the table.
   + `GameManager` – Exposes a `SetupEncryption` function that handles setting up certificates for the game. For the details, look at the source files in the `\dev\Code\MultiplayerSample\Game\Game` directory.
   + `MultiplayerUtils` (in Multiplayer Gem) – Holds utility functions that handle configuring the [carrier description](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/network-carrier.md#network-carrier-carrierdesc) for hosting and joining. The code demonstrates configuring the [SecureSocketDriver](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/network-encryption-enabling.md#network-encryption-enabling-securesocketdesc) and firing an EBus event to flag its use for the connection. For the details, look at the source files in the `\dev\Gems\Multiplayer\Code\Include\Multiplayer` directory.
 + **RPC Traits** – In Lumberyard, RPCs let games push events or requests to remote nodes via GridMate [replicas](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/network-replicas.md), which keep the session's state in sync. Within the Multiplayer sample, RPC traits drive the ships, govern the HUD state, and govern audio controllers. To see how they get attached to RPCs, look at the source files in the locations below.
-****
-[[See the AWS documentation website for more details]]
+
+  | Component | Location |
+  | --- | --- |
+  | `ShipComponent` | `\dev\Code\MultiplayerSample\Modules\MultiplayerSampleModule\Source\Components\Ship` |
+  | `CoreGameHUDControllerComponent` | `\dev\Code\MultiplayerSample\Modules\MultiplayerSampleModule\Source\Components\GameLogic` |
+  | `ShipAudioControllerComponent` | `\dev\Code\MultiplayerSample\Modules\MultiplayerSampleModule\Source\Components\Audio` |
+
 + **Custom Component Net Binding** – For a Lumberyard component to share data across the network, it has to carry the [NetBindingComponent](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/network-replicas-binding.md). Several Multiplayer sample components illustrate custom component net binding.
   + `CoreGameHUDController` – A worked example carrying datasets, RPCs, RPC traits, and callbacks. For the details, look at the source files in the `\dev\Code\MultiplayerSample\Modules\MultiplayerSampleModule\Source\Components\GameLogic` directory.
 + **Custom Type Marshalling** – In GridMate, every bit of [data marshalling](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/network-marshalling.md) — whether for a dataset or an RPC — is written with a dedicated `Marshaler` type. When the type is something complex like a class or container, that marshaler marshals each field using nested marshalers, and you can write custom marshalers to handle custom types. One component puts custom type marshalling to use:

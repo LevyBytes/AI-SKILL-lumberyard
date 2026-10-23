@@ -6,7 +6,7 @@
 
 1. Open up the `lightningarceffects.xml` file.
 
-1. Copy an existing preset's text — everything from `<Arc name="Name">` through `</Arc>`, those tags included.
+1. Copy an existing preset's text: everything from `<Arc name="Name">` through `</Arc>`, those tags included.
 
 1. Drop the copy in at the file's end, just ahead of the `</LightningArc>` closing bracket.
 
@@ -21,7 +21,7 @@ The table that follows defines each parameter found in the `lightningarceffects.
 | **lightningDeviation** | How smooth the effect is, measured in meters. |
 | **lightningFuzzyness** | How noisy the effect is, measured in meters. |
 | **branchMaxLevel** | Set this to 2 or above to let child branches spring off the main beam and off other child beams. Keeping it at 0 or 1 is advised. |
-| **branchProbability** | How likely a child branch is to spring off another beam segment. Consider these examples: [[See the AWS documentation website for more details]] |
+| **branchProbability** | How likely a child branch is to spring off another beam segment. Consider these examples: `0` produces no branch; `0.5` produces one branch per beam half of the time; `1.0` produces one branch per beam; `2.0` produces two branches per beam. |
 | **lightningVelocity** | How fast a branch drifts upward from where it started once it's been set off. |
 | **strikeTimeMin** | Shortest span a branch stays on screen. |
 | **strikeTimeMax** | Longest span a branch stays on screen. |

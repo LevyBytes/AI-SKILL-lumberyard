@@ -44,7 +44,7 @@ These are the properties exposed by the **Render to Texture** component.
 | **Width** | The render texture's width, measured in pixels. |
 | **Height** | The render texture's height, measured in pixels. |
 | **Apply Gamma** | Turns on gamma correction for the texture. When the texture feeds a material shown in the main view, keep this off, since gamma already gets applied to the whole scene in post-processing.   As a best practice, when render targets are used in the UI, clear **Apply Gamma** and avoid selecting **Render Target sRGB** on the UI **[Image](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/ui-editor-components-image.md)** component. Should the texture look too dark, though, either property can be set. |
-| **Alpha Mode** | The following values are available: [[See the AWS documentation website for more details]] [[See the AWS documentation website for more details]] |
+| **Alpha Mode** | The following values are available: **Opaque** turns off alpha output in the render target; **Depth Based** fills the render target's alpha channel from scene depth. |
 | **Enable Ocean** | Turns on rendering of the ocean within the render target. |
 | **Enable Terrain** | Turns on rendering of terrain within the render target. |
 | **Enable Vegetation** | Turns on rendering of vegetation within the render target. |
@@ -52,7 +52,7 @@ These are the properties exposed by the **Render to Texture** component.
 | **GSM LODs** | How many global shadow map levels of detail ([LOD]) are applied to the render to texture scene. Set this to `-1` to fall back on whatever the `e_GsmLodsNum` console variable is currently set to. |
 | **GSM range** | The global shadow map range applied to the render to texture scene.  Set this to `-1` to fall back on the current `e_GsmRange` console variable value. |
 | **GSM range step** | The global shadow map range step applied to the render to texture scene.  Set this to `-1` to fall back on the current `e_GsmRangeStep` console variable value. |
-| **Antialiasing Mode** | The following values are available: [[See the AWS documentation website for more details]] |
+| **Antialiasing Mode** | The following values are available: **FXAA** applies fast approximate antialiasing (FXAA) while the scene renders to the render target; **None** turns antialiasing off. |
 | **Display Debug Image** | Shows debug overlay images, but only inside Lumberyard Editor. |
 | **Update in editor** | Lets the render target keep updating outside of game mode while you work in Lumberyard Editor. |
 

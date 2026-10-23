@@ -23,8 +23,9 @@ The console variables that now pair with Capture Frames are:
 + `r_CustomResWidth=M` - Sets the frame width you want, given as *M* pixels.
 + `r_CustomResMaxSize=P` - Caps the resolution the engine renders frames at, given as *P* pixels.
 + `r_CustomResPreview=R` - Controls whether, and how, the preview shows in the viewport. The values *R* accepts are:
-****
-[[See the AWS documentation website for more details]]
+  + `0` - No preview.
+  + `1` - The preview is scaled to fit the viewport. This is the default.
+  + `2` - The preview renders at the custom resolution, clipped to the viewport.
 
 ### Frames Per Second
 

@@ -1,26 +1,26 @@
 # Api references
 
-- [Game Entity Context Request Bus](game-entity-context-request-bus/INDEX.md) — Open when working with Game Entity Context Request Bus.
-- [Random Manager Bus](random-manager-bus/INDEX.md) — Open when working with Random Manager Bus.
-- [Simple State Component Request Bus](simple-state-component-request-bus/INDEX.md) — Open when working with Simple State Component Request Bus.
-- [Tag Component Request Bus](tag-component-request-bus/INDEX.md) — Open when working with Tag Component Request Bus.
-- [Entity Bus](entity-bus.md) — Open when checking Entity Bus.
-- [Entity Id Gameplay Notification Bus AZ Gameplay Notification Bus AZ Entity Id](entity-id-gameplay-notification-bus.md) — Open when checking Entity Id Gameplay Notification Bus AZ Gameplay Notification Bus AZ Entity Id.
-- [Float Gameplay Notification Bus AZ Gameplay Notification Bus Float](float-gameplay-notification-bus.md) — Open when checking Float Gameplay Notification Bus AZ Gameplay Notification Bus Float.
-- [Simple State Component Notification Bus](simple-state-component-notification-bus.md) — Open when checking Simple State Component Notification Bus.
-- [Spawner Component Notification Bus](spawner-component-notification-bus.md) — Open when checking Spawner Component Notification Bus.
-- [Spawner Component Request Bus](spawner-component-request-bus.md) — Open when checking Spawner Component Request Bus.
-- [String Gameplay Notification Bus AZ Gameplay Notification Bus Const Azstd Wq String](string-gameplay-notification-bus.md) — Open when checking String Gameplay Notification Bus AZ Gameplay Notification Bus Const Azstd Wq String.
-- [Tag Component Notifications Bus](tag-component-notifications-bus.md) — Open when checking Tag Component Notifications Bus.
-- [Tag Global Notification Bus](tag-global-notification-bus.md) — Open when checking Tag Global Notification Bus.
-- [Tag Global Request Bus](tag-global-request-bus.md) — Open when checking Tag Global Request Bus.
-- [Tick Bus](tick-bus.md) — Open when checking Tick Bus.
-- [Tick Request Bus](tick-request-bus.md) — Open when checking Tick Request Bus.
-- [Transform Notification Bus](transform-notification-bus.md) — Open when checking Transform Notification Bus.
-- [Trigger Area Entity Notification Bus C++](trigger-area-entity-notification-bus-cpp.md) — Open when checking Trigger Area Entity Notification Bus C++.
-- [Trigger Area Entity Notification Bus Scripting](trigger-area-entity-notification-bus-scripting.md) — Open when checking Trigger Area Entity Notification Bus Scripting.
-- [Trigger Area Notification Bus C++](trigger-area-notification-bus-cpp.md) — Open when checking Trigger Area Notification Bus C++.
-- [Trigger Area Notification Bus Scripting](trigger-area-notification-bus-scripting.md) — Open when checking Trigger Area Notification Bus Scripting.
-- [Trigger Area Requests Bus](trigger-area-requests-bus.md) — Open when checking Trigger Area Requests Bus.
-- [Vector3gameplay Notification Bus](vector3gameplay-notification-bus.md) — Open when checking Vector3gameplay Notification Bus.
-- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Game Entity Context Request Bus](game-entity-context-request-bus/INDEX.md) - Open when working with Game Entity Context Request Bus.
+- [Random Manager Bus](random-manager-bus/INDEX.md) - Open when working with Random Manager Bus.
+- [Simple State Component Request Bus](simple-state-component-request-bus/INDEX.md) - Open when working with Simple State Component Request Bus.
+- [Tag Component Request Bus](tag-component-request-bus/INDEX.md) - Open when working with Tag Component Request Bus.
+- [Entity Bus](entity-bus.md) - Open when checking Entity Bus.
+- [Entity Id Gameplay Notification Bus AZ Gameplay Notification Bus AZ Entity Id](entity-id-gameplay-notification-bus.md) - Open when checking Entity Id Gameplay Notification Bus AZ Gameplay Notification Bus AZ Entity Id.
+- [Float Gameplay Notification Bus AZ Gameplay Notification Bus Float](float-gameplay-notification-bus.md) - Open when checking Float Gameplay Notification Bus AZ Gameplay Notification Bus Float.
+- [Simple State Component Notification Bus](simple-state-component-notification-bus.md) - Open when checking Simple State Component Notification Bus.
+- [Spawner Component Notification Bus](spawner-component-notification-bus.md) - Open when checking Spawner Component Notification Bus.
+- [Spawner Component Request Bus](spawner-component-request-bus.md) - Open when checking Spawner Component Request Bus.
+- [String Gameplay Notification Bus AZ Gameplay Notification Bus Const Azstd Wq String](string-gameplay-notification-bus.md) - Open when checking String Gameplay Notification Bus AZ Gameplay Notification Bus Const Azstd Wq String.
+- [Tag Component Notifications Bus](tag-component-notifications-bus.md) - Open when checking Tag Component Notifications Bus.
+- [Tag Global Notification Bus](tag-global-notification-bus.md) - Open when checking Tag Global Notification Bus.
+- [Tag Global Request Bus](tag-global-request-bus.md) - Open when checking Tag Global Request Bus.
+- [Tick Bus](tick-bus.md) - Open when checking Tick Bus.
+- [Tick Request Bus](tick-request-bus.md) - Open when checking Tick Request Bus.
+- [Transform Notification Bus](transform-notification-bus.md) - Open when checking Transform Notification Bus.
+- [Trigger Area Entity Notification Bus C++](trigger-area-entity-notification-bus-cpp.md) - Open when checking Trigger Area Entity Notification Bus C++.
+- [Trigger Area Entity Notification Bus Scripting](trigger-area-entity-notification-bus-scripting.md) - Open when checking Trigger Area Entity Notification Bus Scripting.
+- [Trigger Area Notification Bus C++](trigger-area-notification-bus-cpp.md) - Open when checking Trigger Area Notification Bus C++.
+- [Trigger Area Notification Bus Scripting](trigger-area-notification-bus-scripting.md) - Open when checking Trigger Area Notification Bus Scripting.
+- [Trigger Area Requests Bus](trigger-area-requests-bus.md) - Open when checking Trigger Area Requests Bus.
+- [Vector3gameplay Notification Bus](vector3gameplay-notification-bus.md) - Open when checking Vector3gameplay Notification Bus.
+- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

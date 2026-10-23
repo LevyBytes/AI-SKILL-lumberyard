@@ -1,4 +1,4 @@
-# Writing Tests for AzTest: Configuring Your Module for Testing — // Main.cpp, Creating Tests, Creating a Simple Example Test
+# Writing Tests for AzTest: Configuring Your Module for Testing - // Main.cpp, Creating Tests, Creating a Simple Example Test
 
 <a id="source-creating-tests"></a> <a id="source-creating-a-simple-example-test"></a>
 

@@ -77,11 +77,11 @@ Lumberyard supports the following keyboard shortcuts.
 | Keyboard shortcut | Function |
 | --- | --- |
 | W | Move forward in the viewport |
-| A | Move backward in the viewport |
-| S | Move left in the viewport |
+| A | Move left in the viewport |
+| S | Move backward in the viewport |
 | D | Move right in the viewport |
-| Q | Move up in the viewport |
-| E | Move down in the viewport |
+| Q | Move down in the viewport |
+| E | Move up in the viewport |
 | Z | Focus the camera to the selected object in the viewport |
 | F3 | Toggle the wireframe view |
 | Alt+middle mouse button | Rotate around the selected object |

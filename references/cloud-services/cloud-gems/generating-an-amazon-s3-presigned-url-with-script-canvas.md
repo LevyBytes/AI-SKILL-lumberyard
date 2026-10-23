@@ -21,8 +21,13 @@ Sharing Amazon S3 objects with others is what [presigned URLs] are for. In Scrip
 1. Select **AWSBehaviorS3Presign**. **Node Inspector** then shows **AWSBehaviorS3Presign Variable**, whose variable defaults to the name **Variable 1**.
 
 1. Inside **Node Inspector**, open **AWSBehaviorS3Presign** to reveal the input fields. Enter or pick the values from the following table.
-****
-[[See the AWS documentation website for more details]]
+
+   | Input field | Value |
+   | --- | --- |
+   | `BucketName` | `CloudGemAWSBehavior.s3nodeexamples` |
+   | `KeyName` | `presigntest.txt` |
+   | `RequestMethod` | `GET` |
+   | `ContentType` | `text/html` |
 
 1. Hold **Shift** in the **Variable Manager** and drag **Variable 1 AWSBehaviorS3Presign** onto the canvas, which creates the **Get Variable 1** node. (Alternatively, drag **AWSBehaviorS3Presign** to the canvas and pick **Get Variable** from the drop-down menu.)
 

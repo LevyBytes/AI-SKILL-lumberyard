@@ -43,16 +43,24 @@ Determines whether the bot's debug drawing information gets drawn.
 
 **`mps_ControllerType number`**
 Sets which kind of `PlayerController` the client uses to drive the ship it's assigned. *number* can take the values shown in the following table:
-****
-[[See the AWS documentation website for more details]]
+
+| Value | Description |
+| --- | --- |
+| `0` | Manual control: the user steers one ship. |
+| `1` | A bot plays the game. |
 
 **`mps_DrawBucketSystem`**
 Determines whether the bucket system's debug information gets drawn.
 
 **`mps_SpawnTag`**
 Sets which ship spawns for a player when that player spawns a ship. The possible values appear in the table below.
-****
-[[See the AWS documentation website for more details]]
+
+| Value | Description |
+| --- | --- |
+| `Random` | Picks an available ship at random. This is the default. |
+| `Fighter` | Spawns a fighter. |
+| `Speeder` | Spawns a speeder. |
+| `Rammer` | Spawns a rammer. |
 
 **`mps_UserName`**
 Sets the name shown for the client in game elements like the scoreboard or action notifications.

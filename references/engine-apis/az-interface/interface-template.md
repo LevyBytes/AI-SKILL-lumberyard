@@ -30,9 +30,9 @@ Registering a singleton thread for a given system with `AZ::Interface` runs as f
 Tearing a system back out is done by invoking `Unregister()` against `AZ::Interface`.
 
 `AZ::Interface` defines the following static methods:
-+ `static void Register(T* type)` — Registers an instance of `type T` to `AZ::Interface`.
-+ `static void Unregister(T* type)` — Deregisters an instance of `type T` from `AZ::Interface`.
-+ `static T* Get() `— Gets a reference to an instance of `type T` that is registered with `AZ::Interface`.
++ `static void Register(T* type)`: Registers an instance of `type T` to `AZ::Interface`.
++ `static void Unregister(T* type)`: Deregisters an instance of `type T` from `AZ::Interface`.
++ `static T* Get() `: Gets a reference to an instance of `type T` that is registered with `AZ::Interface`.
 
 There's also a helper class, `Registrar`, that hooks registration into the `AZ::Interface` class constructor and deregistration into its destructor.
 

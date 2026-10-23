@@ -21,8 +21,13 @@ Operating-system- or device-specific files may only be dragged into a package of
 Illustration: Incompatible file alert ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/cloud-canvas-cloud-gem-dc-manager.md)).
 
 The icons shown in the **Packages** pane are explained below.
-****
-[[See the AWS documentation website for more details]]
+
+| Icon | Meaning |
+| --- | --- |
+| Orange warning triangle | A file in the package changed in the asset cache, so the package content is newer; consider uploading the package again. |
+| Red circle with a slash | The package is not in the cloud, usually because it has never been uploaded. |
+| Orange circular arrow | The package differs from its cloud copy because its content changed; consider uploading it again. |
+| Up-to-date icon | The local package matches the cloud copy; nothing to do. |
 
 **Notes**
    + Individual files can be removed from a package, but to guard against accidental removal you're held to one file at a time.

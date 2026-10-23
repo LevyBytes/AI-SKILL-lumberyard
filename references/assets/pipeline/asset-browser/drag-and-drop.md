@@ -38,7 +38,7 @@ Assets can be dragged out of the **Asset Browser** and dropped into either the v
 
 Dropping an asset from the **Asset Browser** onto the viewport prompts Lumberyard Editor to:
 + Spawn a fresh entity at wherever the cursor sits.
-+ Attach the matching component — the one whose icon sits beside the asset in the **Asset Browser**.
++ Attach the matching component: the one whose icon sits beside the asset in the **Asset Browser**.
 + Wire the asset into that component's property.
 
 **Example**

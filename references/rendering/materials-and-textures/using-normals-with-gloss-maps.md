@@ -8,4 +8,4 @@ The Gloss map's home is always the Normal map's Alpha channel, and that stays tr
 
 Choose the **NormalMapWithGlossInAlpha_highQ** preset, and the Resource Compiler automatically tunes that alpha-stored gloss against the normal variance, lowering gloss anywhere the normals turn very bumpy. That adjustment does a great deal to suppress shimmering and sparkling highlight artifacts.
 
-Lumberyard works with DDNA textures — plain DDN textures augmented by a Gloss map sitting in the normal map's alpha channel. For the Resource Compiler to read such a texture correctly, name its file with the `_ddna.dds` suffix rather than `_ddn.dds`.
+Lumberyard works with DDNA textures: plain DDN textures augmented by a Gloss map sitting in the normal map's alpha channel. For the Resource Compiler to read such a texture correctly, name its file with the `_ddna.dds` suffix rather than `_ddn.dds`.

@@ -19,7 +19,7 @@ The **Screen Fader** node lets you fade a scene's screen in and out.
 | Property | Description |
 | --- | --- |
 | Type | Picks either FadeIn or FadeOut values. |
-| ChangeType | For this transition type, one of the following can be specified:  [[See the AWS documentation website for more details]] |
+| ChangeType | For this transition type, one of the following can be specified:  **Cubic Square**, **Linear**, **Sinus Curve**, **Square** or **Square Root**. |
 | Color | Picks the RGB value the fade uses. |
 | Duration | Picks how long the screen takes to fade in or out. |
 | Texture | Picks a texture file to lay over the screen as an overlay. An alpha texture often serves effects such as dirt or blood. The texture multiplies against the color value, letting you animate the brightness across the fade. |

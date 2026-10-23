@@ -15,8 +15,10 @@ The example below uses the ditto feature to copy one entity's orientation onto a
 Illustration: Share the transform data from one entity to another using the ditto feature in Lumberyard. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/transform-matching.md)).
 
 A shortcut for the ditto feature follows.
-****
-[[See the AWS documentation website for more details]]
+
+| Shortcut | Description |
+| --- | --- |
+| Select an entity or group of entities, hold **Ctrl**, and middle-click a target entity. | Copies the target entity's transform onto the selection. |
 
 ### Ditto a Group Selection
 
@@ -33,8 +35,10 @@ In the example that follows, you pick a group of entities (a group selection of 
 Illustration: Share the transform data from multiple entities to another using the ditto feature in Lumberyard ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/transform-matching.md)).
 
 A shortcut for the ditto feature follows.
-****
-[[See the AWS documentation website for more details]]
+
+| Shortcut | Description |
+| --- | --- |
+| Select a group of entities, hold **Ctrl**, and middle-click a target entity. | Matches the group's translation, rotation or scale to the target entity. |
 
 ### Ditto a Group Selection to Local Space
 
@@ -51,5 +55,7 @@ In the following example, pick a group of entities and use the ditto feature to 
 Illustration: Use the ditto feature to set the local space for a selection of entities to a target entity in Lumberyard. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/transform-matching.md)).
 
 A shortcut for using the ditto feature on a group selection follows.
-****
-[[See the AWS documentation website for more details]]
+
+| Shortcut | Description |
+| --- | --- |
+| Select an entity or group of entities, hold **Ctrl** and **Alt**, and middle-click a target entity. | Makes the target entity the local space of every selected entity. |

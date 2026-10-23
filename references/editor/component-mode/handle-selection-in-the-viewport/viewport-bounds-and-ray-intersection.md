@@ -1,4 +1,4 @@
-# Step 5: Handle Selection in the Viewport: Step 5: Handle Selection in the Viewport, Step 5: Handle Selection in the Viewport — 1.
+# Step 5: Handle Selection in the Viewport: Step 5: Handle Selection in the Viewport, Step 5: Handle Selection in the Viewport - 1.
 
 
 

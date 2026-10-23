@@ -28,7 +28,20 @@ Illustration: Use the Time of Day Editor to manage a day and night cycle for you
 1. Click the red button to halt recording.
 
 1. In the **Time of Day Tasks** pane, carry out the tasks below as needed to export, import, and play a time-of-day (day–night) cycle.
-****
-[[See the AWS documentation website for more details]]
+
+   | Parameter | Description |
+   | --- | --- |
+   | **Import From File** | Loads cycle settings from an `.xml` file. |
+   | **Export To File** | Saves cycle settings to an `.xml` file. |
+   | **Reset Values** | Returns every parameter to its default. |
+   | **Expand All** | Expands every parameter. |
+   | **Collapse All** | Collapses every parameter. |
+   | **Current Time** | The time shown in the **Time of Day** editor. |
+   | **Start Time** | The time of day when the game starts, which is separate from the current time. |
+   | **End Time** | The time of day when the game ends. An end time of `23.59` wraps around and starts the next cycle once the day is over. |
+   | **Play Speed** | How fast time advances through the cycle. |
+   | **Play** | Starts or resumes cycle playback in the **Time of Day** editor; when the current time lies outside the start and end times, playback begins at the start time. |
+   | **Stop** | Stops cycle playback in the **Time of Day** editor. |
+   | **Force Sky Update** | Recalculates sky lighting every frame. When cleared, the work spreads over several frames, so changes can take a while to show. |
 
 1. Close the **Time of Day** editor.

@@ -27,7 +27,7 @@ These are the properties of the **Spline** component.
 | Name | Description |
 | --- | --- |
 | Visible | Keeps the component on screen in the viewport at all times, whether or not the entity is selected. |
-| Spline Type | Which interpolation method runs between vertices. These spline types are supported by the component: [[See the AWS documentation website for more details]] |
+| Spline Type | Which interpolation method runs between vertices. These spline types are supported by the component: Linear, Bézier and Catmull-Rom. |
 | Closed | Sets whether the spline runs as a closed loop or an open one. |
 | Granularity | Available only for the Bézier and Catmull-Rom spline types. The count of steps making up each segment of the spline. A step is one of the many short lines strung together to approximate the curve's shape. A segment is the stretch of spline lying between two vertices. |
 | Knot Parameterization | Available only for the Catmull-Rom spline type. Tunes the curvature and smoothness of the spline. Give a value to drive the parameterization.  A value of `0` yields a standard Catmull-Rom spline. A value of `1` yields a chordal Catmull-Rom spline.  For further detail, see [Knot Parameterization examples](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/component-spline.md#knot-paramterization-example). |

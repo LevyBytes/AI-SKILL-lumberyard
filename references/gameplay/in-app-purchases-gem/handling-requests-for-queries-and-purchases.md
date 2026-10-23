@@ -44,7 +44,7 @@ This brings back purchases a user already made — handy when those purchases ha
 Parameters: None
 
 **ConsumePurchase**
-Invoke this for every consumable purchase — virtual currency, health, ammo, and the like. It needs the purchase token that the Google Play Store hands back at purchase time. Required, and available on Android only.
+Invoke this for every consumable purchase: virtual currency, health, ammo, and the like. It needs the purchase token that the Google Play Store hands back at purchase time. Required, and available on Android only.
 Parameters: `AZStd::string& purchaseToken`
 
 **FinishTransaction**

@@ -39,8 +39,16 @@ Allowed in the group name are letters, digits, plus (+), equal (=), comma (,), p
 1. Locate the IAM customer managed policy Cloud Canvas generated on your behalf by clicking **Filter policies** and then choosing **Customer managed**.
 
 1. Check off whichever policies belong on the group. The table below is there to help you work out which ones to add.
-****
-[[See the AWS documentation website for more details]]
+
+   | Policy | Description |
+   | --- | --- |
+   | `DeploymentAccess` | Read-only access to one deployment stack's information, chiefly to describe the resources the stack uses. |
+   | `DeploymentAdminRestrictions` | Not for use. |
+   | `DeploymentOwnerAccess` | Full access to the deployment stack. |
+   | `ProjectAccess` | Read-only access to the project stack's configuration. |
+   | `ProjectAdminRestrictions` | Not for use. |
+   | `ProjectOwnerAccess` | Full access to the project stack and its deployments. |
+   | `ServiceLambdaExecution` | Not for use. |
 
 1. Click **Create group**.
 

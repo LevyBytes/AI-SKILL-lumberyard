@@ -55,8 +55,13 @@ With that done, build a Script Canvas script that fetches the file.
 1. Select **AWSBehaviorS3Download**. **Node Inspector** then shows **AWSBehaviorS3Download** **Variable**, whose variable defaults to the name **Variable 1**.
 
 1. Inside **Node Inspector**, open **AWSBehaviorS3Download** to reveal the input fields. Enter the values from the following table into their matching boxes.
-****
-[[See the AWS documentation website for more details]]
+
+   | Input field | Value |
+   | --- | --- |
+   | `BucketName` | `CloudGemAWSBehavior.s3nodeexamples` |
+   | `KeyName` | `downloadtest.txt` |
+   | `LocalFileName` | `s3downloadtest.txt` |
+   | `ContentType` | `text/html` |
 
 1. Hold **Shift** in the **Variable Manager** and drag **Variable 1 AWSBehaviorS3Download** onto the canvas, which creates the **Get Variable 1** node. (Alternatively, drag **AWSBehaviorS3Download** to the canvas and pick **Get Variable** from the drop-down menu.)
 

@@ -1,38 +1,38 @@
 # Cloud Gems references
 
-- [Communicating To Clients From A Cloud Gem](communicating-to-clients-from-a-cloud-gem/INDEX.md) — Open when working with Communicating To Clients From A Cloud Gem.
-- [Decoding A Url With Script Canvas](decoding-a-url-with-script-canvas/INDEX.md) — Open when working with Decoding A Url With Script Canvas.
-- [Downloading A File From Amazon S3 With Script Canvas](downloading-a-file-from-amazon-s3-with-script-canvas/INDEX.md) — Open when working with Downloading A File From Amazon S3 With Script Canvas.
-- [Dynamic Content Engineering Details](dynamic-content-engineering-details/INDEX.md) — Open when working with Dynamic Content Engineering Details.
-- [Invoking An Aws Lambda Function From Script Canvas](invoking-an-aws-lambda-function-from-script-canvas/INDEX.md) — Open when working with Invoking An Aws Lambda Function From Script Canvas.
-- [Performing Http Get With Script Canvas](performing-http-get-with-script-canvas/INDEX.md) — Open when working with Performing Http Get With Script Canvas.
-- [Player Account Cloud Gem Implementation Details](player-account-cloud-gem-implementation-details/INDEX.md) — Open when working with Player Account Cloud Gem Implementation Details.
-- [Player Account Cloud Gem Portal](player-account-cloud-gem-portal/INDEX.md) — Open when working with Player Account Cloud Gem Portal.
-- [Testing The Dynamic Content System](testing-the-dynamic-content-system/INDEX.md) — Open when working with Testing The Dynamic Content System.
-- [Testing The Web Communicator Cloud Gem](testing-the-web-communicator-cloud-gem/INDEX.md) — Open when working with Testing The Web Communicator Cloud Gem.
-- [Uploading A File To Amazon S3 With Script Canvas](uploading-a-file-to-amazon-s3-with-script-canvas/INDEX.md) — Open when working with Uploading A File To Amazon S3 With Script Canvas.
-- [Using Dynamic Content Manager](using-dynamic-content-manager/INDEX.md) — Open when working with Using Dynamic Content Manager.
-- [Using The Dynamic Content Command Line](using-the-dynamic-content-command-line/INDEX.md) — Open when working with Using The Dynamic Content Command Line.
-- [Web Communicator Cloud Gem Portal](web-communicator-cloud-gem-portal/INDEX.md) — Open when working with Web Communicator Cloud Gem Portal.
-- [Web Communicator Cloud Gem Service Api](web-communicator-cloud-gem-service-api/INDEX.md) — Open when working with Web Communicator Cloud Gem Service Api.
-- [Building The Menus For The Player Account Cloud Gem](building-the-menus-for-the-player-account-cloud-gem.md) — Open when checking Building The Menus For The Player Account Cloud Gem.
-- [Compute Farm Cloud Gem](compute-farm-cloud-gem.md) — Open when checking Compute Farm Cloud Gem.
-- [Defect Reporter Cloud Gem](defect-reporter-cloud-gem.md) — Open when checking Defect Reporter Cloud Gem.
-- [Game Metrics Cloud Gem](game-metrics-cloud-gem.md) — Open when checking Game Metrics Cloud Gem.
-- [Generating An Amazon S3 Presigned Url With Script Canvas](generating-an-amazon-s3-presigned-url-with-script-canvas.md) — Open when checking Generating An Amazon S3 Presigned Url With Script Canvas.
-- [In Game Survey Cloud Gem](in-game-survey-cloud-gem.md) — Open when checking In Game Survey Cloud Gem.
-- [Integrating The Player Account Cloud Gem Into An Existing Project](player-account-gem-project-integration.md) — Open when checking Integrating The Player Account Cloud Gem Into An Existing Project.
-- [Leaderboard Cloud Gem](leaderboard-cloud-gem.md) — Open when checking Leaderboard Cloud Gem.
-- [Making A Custom Lambda Function Available To Script Canvas](making-a-custom-lambda-function-available-to-script-canvas.md) — Open when checking Making A Custom Lambda Function Available To Script Canvas.
-- [Managing Dynamic Content Packages](managing-dynamic-content-packages.md) — Open when checking Managing Dynamic Content Packages.
-- [Message Of The Day Cloud Gem](message-of-the-day-cloud-gem.md) — Open when checking Message Of The Day Cloud Gem.
-- [Speech Recognition Cloud Gem](speech-recognition-cloud-gem.md) — Open when checking Speech Recognition Cloud Gem.
-- [Storing Data Associated With A Player Account](storing-data-associated-with-a-player-account.md) — Open when checking Storing Data Associated With A Player Account.
-- [Testing The Player Account Cloud Gem](testing-the-player-account-cloud-gem.md) — Open when checking Testing The Player Account Cloud Gem.
-- [Text To Speech Cloud Gem Using Amazon Polly](text-to-speech-cloud-gem-using-amazon-polly.md) — Open when checking Text To Speech Cloud Gem Using Amazon Polly.
-- [The Player Account Sample Level](the-player-account-sample-level.md) — Open when checking The Player Account Sample Level.
-- [Updating Dynamic Content](updating-dynamic-content.md) — Open when checking Updating Dynamic Content.
-- [Using The AWS Script Behaviors Cloud Gem](using-the-aws-script-behaviors-cloud-gem.md) — Open when checking Using The AWS Script Behaviors Cloud Gem.
-- [Web Communicator Cloud Gem Authentication And AWS Policies](web-communicator-cloud-gem-authentication-and-aws-policies.md) — Open when checking Web Communicator Cloud Gem Authentication And AWS Policies.
-- [Web Communicator Cloud Gem](web-communicator-cloud-gem.md) — Open when checking Web Communicator Cloud Gem.
-- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Communicating To Clients From A Cloud Gem](communicating-to-clients-from-a-cloud-gem/INDEX.md) - Open when working with Communicating To Clients From A Cloud Gem.
+- [Decoding A Url With Script Canvas](decoding-a-url-with-script-canvas/INDEX.md) - Open when working with Decoding A Url With Script Canvas.
+- [Downloading A File From Amazon S3 With Script Canvas](downloading-a-file-from-amazon-s3-with-script-canvas/INDEX.md) - Open when working with Downloading A File From Amazon S3 With Script Canvas.
+- [Dynamic Content Engineering Details](dynamic-content-engineering-details/INDEX.md) - Open when working with Dynamic Content Engineering Details.
+- [Invoking An Aws Lambda Function From Script Canvas](invoking-an-aws-lambda-function-from-script-canvas/INDEX.md) - Open when working with Invoking An Aws Lambda Function From Script Canvas.
+- [Performing Http Get With Script Canvas](performing-http-get-with-script-canvas/INDEX.md) - Open when working with Performing Http Get With Script Canvas.
+- [Player Account Cloud Gem Implementation Details](player-account-cloud-gem-implementation-details/INDEX.md) - Open when working with Player Account Cloud Gem Implementation Details.
+- [Player Account Cloud Gem Portal](player-account-cloud-gem-portal/INDEX.md) - Open when working with Player Account Cloud Gem Portal.
+- [Testing The Dynamic Content System](testing-the-dynamic-content-system/INDEX.md) - Open when working with Testing The Dynamic Content System.
+- [Testing The Web Communicator Cloud Gem](testing-the-web-communicator-cloud-gem/INDEX.md) - Open when working with Testing The Web Communicator Cloud Gem.
+- [Uploading A File To Amazon S3 With Script Canvas](uploading-a-file-to-amazon-s3-with-script-canvas/INDEX.md) - Open when working with Uploading A File To Amazon S3 With Script Canvas.
+- [Using Dynamic Content Manager](using-dynamic-content-manager/INDEX.md) - Open when working with Using Dynamic Content Manager.
+- [Using The Dynamic Content Command Line](using-the-dynamic-content-command-line/INDEX.md) - Open when working with Using The Dynamic Content Command Line.
+- [Web Communicator Cloud Gem Portal](web-communicator-cloud-gem-portal/INDEX.md) - Open when working with Web Communicator Cloud Gem Portal.
+- [Web Communicator Cloud Gem Service Api](web-communicator-cloud-gem-service-api/INDEX.md) - Open when working with Web Communicator Cloud Gem Service Api.
+- [Building The Menus For The Player Account Cloud Gem](building-the-menus-for-the-player-account-cloud-gem.md) - Open when checking Building The Menus For The Player Account Cloud Gem.
+- [Compute Farm Cloud Gem](compute-farm-cloud-gem.md) - Open when checking Compute Farm Cloud Gem.
+- [Defect Reporter Cloud Gem](defect-reporter-cloud-gem.md) - Open when checking Defect Reporter Cloud Gem.
+- [Game Metrics Cloud Gem](game-metrics-cloud-gem.md) - Open when checking Game Metrics Cloud Gem.
+- [Generating An Amazon S3 Presigned Url With Script Canvas](generating-an-amazon-s3-presigned-url-with-script-canvas.md) - Open when checking Generating An Amazon S3 Presigned Url With Script Canvas.
+- [In Game Survey Cloud Gem](in-game-survey-cloud-gem.md) - Open when checking In Game Survey Cloud Gem.
+- [Integrating The Player Account Cloud Gem Into An Existing Project](player-account-gem-project-integration.md) - Open when checking Integrating The Player Account Cloud Gem Into An Existing Project.
+- [Leaderboard Cloud Gem](leaderboard-cloud-gem.md) - Open when checking Leaderboard Cloud Gem.
+- [Making A Custom Lambda Function Available To Script Canvas](making-a-custom-lambda-function-available-to-script-canvas.md) - Open when checking Making A Custom Lambda Function Available To Script Canvas.
+- [Managing Dynamic Content Packages](managing-dynamic-content-packages.md) - Open when checking Managing Dynamic Content Packages.
+- [Message Of The Day Cloud Gem](message-of-the-day-cloud-gem.md) - Open when checking Message Of The Day Cloud Gem.
+- [Speech Recognition Cloud Gem](speech-recognition-cloud-gem.md) - Open when checking Speech Recognition Cloud Gem.
+- [Storing Data Associated With A Player Account](storing-data-associated-with-a-player-account.md) - Open when checking Storing Data Associated With A Player Account.
+- [Testing The Player Account Cloud Gem](testing-the-player-account-cloud-gem.md) - Open when checking Testing The Player Account Cloud Gem.
+- [Text To Speech Cloud Gem Using Amazon Polly](text-to-speech-cloud-gem-using-amazon-polly.md) - Open when checking Text To Speech Cloud Gem Using Amazon Polly.
+- [The Player Account Sample Level](the-player-account-sample-level.md) - Open when checking The Player Account Sample Level.
+- [Updating Dynamic Content](updating-dynamic-content.md) - Open when checking Updating Dynamic Content.
+- [Using The AWS Script Behaviors Cloud Gem](using-the-aws-script-behaviors-cloud-gem.md) - Open when checking Using The AWS Script Behaviors Cloud Gem.
+- [Web Communicator Cloud Gem Authentication And AWS Policies](web-communicator-cloud-gem-authentication-and-aws-policies.md) - Open when checking Web Communicator Cloud Gem Authentication And AWS Policies.
+- [Web Communicator Cloud Gem](web-communicator-cloud-gem.md) - Open when checking Web Communicator Cloud Gem.
+- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

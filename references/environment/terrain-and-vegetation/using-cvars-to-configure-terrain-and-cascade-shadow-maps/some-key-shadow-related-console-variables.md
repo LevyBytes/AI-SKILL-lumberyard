@@ -22,7 +22,7 @@ A selection of the console variables that configure shadows, gradient shadow map
 | e_GsmDepthBoundsDebug | int | Shows bounding volumes related to gradient shadow maps. |
 | e_GsmLodsNum | int | Specifies the number of gradient shadow map levels of detail (LOD).  Valid values: `0` to `7`. |
 | e_GsmRange | float | Size of the LOD 0 gradient shadow map area in meters.  Default value: `3` meters |
-| e_GsmRangeStep | float | Specifies a step value to multiply the previous range by to determine the range of the next GSM LOD. To determine the step size, use the following guidelines: If `e_GsmRange` is `3`, cascade 0 is 3m. If `e_GsmRangeStep` is `3`, the following values result. [[See the AWS documentation website for more details]] |
+| e_GsmRangeStep | float | Specifies a step value to multiply the previous range by to determine the range of the next GSM LOD. To determine the step size, use the following guidelines: If `e_GsmRange` is `3`, cascade 0 is 3m. If `e_GsmRangeStep` is `3`, the following values result. Cascade 1 is 3m x 3m = 9m; cascade 2 is 9m x 3m = 27m; cascade 3 is 27m x 3m = 81m; cascade 4 is 81m x 3m = 243m. |
 | e_GsmStats | int | When enabled, shows debug information about shadow cascades.  `0` = Off (default) `1` = On |
 | e_ObjShadowCastSpec | int | Specifies that objects that have a shadow cast spec less than or equal to the specified value cast shadows.  Default value: `4` |
 | e_ParticleShadowsNumGSMs | int | Specifies the number of shadow GSMs that are used for particle shadows.  Default value: `3` |

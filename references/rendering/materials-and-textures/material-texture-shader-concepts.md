@@ -15,7 +15,7 @@ Lumberyard can pull these images in from `.tif`, `.jpg`, `.png`, `.bmp`, or `.tg
 Textures are how Lumberyard describes the appearance of an object's surface. Stacking several textures lets you control separate facets of how the material looks. The texture-map types Lumberyard recognizes are listed below, and these are the ones you'll reach for most often alongside the default [Illum](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/shader-ref-illum.md) shader.
 
 [Diffuse](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/mat-maps-diffuse.md)
-Sets the material's base color — perhaps a close photo of marble or wood grain. A diffuse texture isn't required; when a flat color is all you want, supply a diffuse color or tint instead.
+Sets the material's base color: perhaps a close photo of marble or wood grain. A diffuse texture isn't required; when a flat color is all you want, supply a diffuse color or tint instead.
 
 [Normal](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/mat-maps-normal-intro.md)
 Fakes surface bumps on the material. A normal map can give a low-polygon mesh the illusion of high-resolution detail. It never alters the real geometry it's mapped onto — it only mimics differences in height. A rock wall wearing a normal map, for example, can seem pitted and raised, catching light and shadow when you look straight at it, yet from a side angle its outline reveals a flat surface.

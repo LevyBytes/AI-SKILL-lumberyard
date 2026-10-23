@@ -1,4 +1,4 @@
-# Calling a Game API: Using the Client Component to Call an API — // Sample API Caller
+# Calling a Game API: Using the Client Component to Call an API - // Sample API Caller
 
 
 

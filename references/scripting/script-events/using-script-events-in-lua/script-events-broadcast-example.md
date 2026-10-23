@@ -1,4 +1,4 @@
-# Using Script Events in Lua: Using Script Events in Lua, Using Script Events in Lua — **ScriptEvents_Broadcast.lua**
+# Using Script Events in Lua: Using Script Events in Lua, Using Script Events in Lua - **ScriptEvents_Broadcast.lua**
 
 
 

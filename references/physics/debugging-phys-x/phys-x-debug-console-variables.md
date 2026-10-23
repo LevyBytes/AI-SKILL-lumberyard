@@ -76,5 +76,16 @@ Reaching this tool requires the ImGui gem to be enabled. For details, see [Enabl
 Illustration: PhysX Debug menu in gameplay mode. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/debugging-physx.md)).
 
 1. The changes available to you are as follows.
-****
-[[See the AWS documentation website for more details]]
+
+   | Setting | Description |
+   | --- | --- |
+   | **Debug visualizations** | Turns on debug visualization mode, the same as the `physx_Debug 1` console variable. |
+   | **Visualize Colliders** | Shows colliders, the same as the `physx_Debug 3` console variable. |
+   | **Culling** | **Wireframe** draws wireframes in the viewport; the **Size** slider sets their size, best kept small to avoid performance problems. |
+   | **Collisions** | Debugs collision types: **Shapes**, **Edges**, **F Normals**, **Aabbs**, **Axis**, **Compounds**, **Static** and **Dynamic**. |
+   | **Body** | Debugs body types: **Axes**, **Mass Axes**, **Linear Velocity** and **Angular Velocity**. |
+   | **Contact** | Debugs contact types: **Point** and **Normal**. |
+   | **Character** | Debugs characters: **Joint Limits**, **Mbp Regions** and **Actor Axes**. |
+   | **PhysX Color Mappings** | Your preferred color mappings. |
+   | **Enable/Disable all settings** | Turns every debug setting on or off, the same as `physx_Debug` with `3` or `0`. |
+   | **PhysX Scale** | Slider that scales the debug display. |

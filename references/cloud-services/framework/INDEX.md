@@ -1,39 +1,39 @@
 # Framework references
 
-- [Calling A Game Api](calling-a-game-api/INDEX.md) — Open when working with Calling A Game Api.
-- [Cloud Gem Framework And Resource Manager Versioning](cloud-gem-framework-and-resource-manager-versioning/INDEX.md) — Open when working with Cloud Gem Framework And Resource Manager Versioning.
-- [Cloud Gem Framework Service Api](cloud-gem-framework-service-api/INDEX.md) — Open when working with Cloud Gem Framework Service Api.
-- [Cloud Gem Message Of The Day Client Component](cloud-gem-message-of-the-day-client-component/INDEX.md) — Open when working with Cloud Gem Message Of The Day Client Component.
-- [Cloud Gem Message Of The Day Service Api Generated Client](cloud-gem-message-of-the-day-service-api-generated-client/INDEX.md) — Open when working with Cloud Gem Message Of The Day Service Api Generated Client.
-- [Creating A Cloud Gem](creating-a-cloud-gem/INDEX.md) — Open when working with Creating A Cloud Gem.
-- [Cross Gem Communication](cross-gem-communication/INDEX.md) — Open when working with Cross Gem Communication.
-- [Getting Started With Game Development On The Cloud Gem Portal](getting-started-with-game-development-on-the-cloud-gem-portal/INDEX.md) — Open when working with Getting Started With Game Development On The Cloud Gem Portal.
-- [Lambda Language Support In The Cloud Gem Framework](lambda-language-support-in-the-cloud-gem-framework/INDEX.md) — Open when working with Lambda Language Support In The Cloud Gem Framework.
-- [Making Http Requests Using The Cloud Gem Framework](making-http-requests-using-the-cloud-gem-framework/INDEX.md) — Open when working with Making Http Requests Using The Cloud Gem Framework.
-- [Operations](operations/INDEX.md) — Open when working with Operations.
-- [Resource Manager](resource-manager/INDEX.md) — Open when working with Resource Manager.
-- [Resource Type Specification](resource-type-specification/INDEX.md) — Open when working with Resource Type Specification.
-- [Resources](resources/INDEX.md) — Open when working with Resources.
-- [Running Aws Api Jobs Using The Cloud Gem Framework](running-aws-api-jobs-using-the-cloud-gem-framework/INDEX.md) — Open when working with Running Aws Api Jobs Using The Cloud Gem Framework.
-- [Updating Projects And Cloud Gems To Version 1 0 0 Of The Cloud Gem Framework](cloud-gem-framework-v1-migration/INDEX.md) — Open when working with Updating Projects And Cloud Gems To Version 1 0 0 Of The Cloud Gem Framework.
-- [Versioning Of Custom Resources](versioning-of-custom-resources/INDEX.md) — Open when working with Versioning Of Custom Resources.
-- [Adding AWS Resources To A Cloud Gem](adding-aws-resources-to-a-cloud-gem.md) — Open when checking Adding AWS Resources To A Cloud Gem.
-- [Adding Support For New AWS And Custom Types](adding-support-for-new-aws-and-custom-types.md) — Open when checking Adding Support For New AWS And Custom Types.
-- [AWS Behavior Context Reflections](aws-behavior-context-reflections.md) — Open when checking AWS Behavior Context Reflections.
-- [Awsbehavior Apinotifications Bus](awsbehavior-apinotifications-bus.md) — Open when checking Awsbehavior Apinotifications Bus.
-- [Awsbehavior Httpnotifications Bus](awsbehavior-httpnotifications-bus.md) — Open when checking Awsbehavior Httpnotifications Bus.
-- [Awsbehavior S3download Notifications Bus](awsbehavior-s3download-notifications-bus.md) — Open when checking Awsbehavior S3download Notifications Bus.
-- [Awsbehavior S3presign Notifications Bus](awsbehavior-s3presign-notifications-bus.md) — Open when checking Awsbehavior S3presign Notifications Bus.
-- [Awsbehavior S3upload Notifications Bus](awsbehavior-s3upload-notifications-bus.md) — Open when checking Awsbehavior S3upload Notifications Bus.
-- [Awsbehavior Urlnotifications Bus](awsbehavior-urlnotifications-bus.md) — Open when checking Awsbehavior Urlnotifications Bus.
-- [Cloud Gem Framework Extension Object](cloud-gem-framework-extension-object.md) — Open when checking Cloud Gem Framework Extension Object.
-- [Cloud Gem Framework](cloud-gem-framework.md) — Open when checking Cloud Gem Framework.
-- [Cloud Gems](cloud-gems.md) — Open when checking Cloud Gems.
-- [Examining The Generated Game Client Code](examining-the-generated-game-client-code.md) — Open when checking Examining The Generated Game Client Code.
-- [Game Clients](game-clients.md) — Open when checking Game Clients.
-- [Getting Started With The Cloud Gem Framework](getting-started-with-the-cloud-gem-framework.md) — Open when checking Getting Started With The Cloud Gem Framework.
-- [Publishing Your API](publishing-your-api.md) — Open when checking Publishing Your API.
-- [Security](security.md) — Open when checking Security.
-- [Troubleshooting](troubleshooting.md) — Open when checking Troubleshooting.
-- [Using Shared Code](using-shared-code.md) — Open when checking Using Shared Code.
-- [Reference Language Selection](../../languages.md) — Open when you need a language version of this skill's references other than English.
+- [Calling A Game Api](calling-a-game-api/INDEX.md) - Open when working with Calling A Game Api.
+- [Cloud Gem Framework And Resource Manager Versioning](cloud-gem-framework-and-resource-manager-versioning/INDEX.md) - Open when working with Cloud Gem Framework And Resource Manager Versioning.
+- [Cloud Gem Framework Service Api](cloud-gem-framework-service-api/INDEX.md) - Open when working with Cloud Gem Framework Service Api.
+- [Cloud Gem Message Of The Day Client Component](cloud-gem-message-of-the-day-client-component/INDEX.md) - Open when working with Cloud Gem Message Of The Day Client Component.
+- [Cloud Gem Message Of The Day Service Api Generated Client](cloud-gem-message-of-the-day-service-api-generated-client/INDEX.md) - Open when working with Cloud Gem Message Of The Day Service Api Generated Client.
+- [Creating A Cloud Gem](creating-a-cloud-gem/INDEX.md) - Open when working with Creating A Cloud Gem.
+- [Cross Gem Communication](cross-gem-communication/INDEX.md) - Open when working with Cross Gem Communication.
+- [Getting Started With Game Development On The Cloud Gem Portal](getting-started-with-game-development-on-the-cloud-gem-portal/INDEX.md) - Open when working with Getting Started With Game Development On The Cloud Gem Portal.
+- [Lambda Language Support In The Cloud Gem Framework](lambda-language-support-in-the-cloud-gem-framework/INDEX.md) - Open when working with Lambda Language Support In The Cloud Gem Framework.
+- [Making Http Requests Using The Cloud Gem Framework](making-http-requests-using-the-cloud-gem-framework/INDEX.md) - Open when working with Making Http Requests Using The Cloud Gem Framework.
+- [Operations](operations/INDEX.md) - Open when working with Operations.
+- [Resource Manager](resource-manager/INDEX.md) - Open when working with Resource Manager.
+- [Resource Type Specification](resource-type-specification/INDEX.md) - Open when working with Resource Type Specification.
+- [Resources](resources/INDEX.md) - Open when working with Resources.
+- [Running Aws Api Jobs Using The Cloud Gem Framework](running-aws-api-jobs-using-the-cloud-gem-framework/INDEX.md) - Open when working with Running Aws Api Jobs Using The Cloud Gem Framework.
+- [Updating Projects And Cloud Gems To Version 1 0 0 Of The Cloud Gem Framework](cloud-gem-framework-v1-migration/INDEX.md) - Open when working with Updating Projects And Cloud Gems To Version 1 0 0 Of The Cloud Gem Framework.
+- [Versioning Of Custom Resources](versioning-of-custom-resources/INDEX.md) - Open when working with Versioning Of Custom Resources.
+- [Adding AWS Resources To A Cloud Gem](adding-aws-resources-to-a-cloud-gem.md) - Open when checking Adding AWS Resources To A Cloud Gem.
+- [Adding Support For New AWS And Custom Types](adding-support-for-new-aws-and-custom-types.md) - Open when checking Adding Support For New AWS And Custom Types.
+- [AWS Behavior Context Reflections](aws-behavior-context-reflections.md) - Open when checking AWS Behavior Context Reflections.
+- [Awsbehavior Apinotifications Bus](awsbehavior-apinotifications-bus.md) - Open when checking Awsbehavior Apinotifications Bus.
+- [Awsbehavior Httpnotifications Bus](awsbehavior-httpnotifications-bus.md) - Open when checking Awsbehavior Httpnotifications Bus.
+- [Awsbehavior S3download Notifications Bus](awsbehavior-s3download-notifications-bus.md) - Open when checking Awsbehavior S3download Notifications Bus.
+- [Awsbehavior S3presign Notifications Bus](awsbehavior-s3presign-notifications-bus.md) - Open when checking Awsbehavior S3presign Notifications Bus.
+- [Awsbehavior S3upload Notifications Bus](awsbehavior-s3upload-notifications-bus.md) - Open when checking Awsbehavior S3upload Notifications Bus.
+- [Awsbehavior Urlnotifications Bus](awsbehavior-urlnotifications-bus.md) - Open when checking Awsbehavior Urlnotifications Bus.
+- [Cloud Gem Framework Extension Object](cloud-gem-framework-extension-object.md) - Open when checking Cloud Gem Framework Extension Object.
+- [Cloud Gem Framework](cloud-gem-framework.md) - Open when checking Cloud Gem Framework.
+- [Cloud Gems](cloud-gems.md) - Open when checking Cloud Gems.
+- [Examining The Generated Game Client Code](examining-the-generated-game-client-code.md) - Open when checking Examining The Generated Game Client Code.
+- [Game Clients](game-clients.md) - Open when checking Game Clients.
+- [Getting Started With The Cloud Gem Framework](getting-started-with-the-cloud-gem-framework.md) - Open when checking Getting Started With The Cloud Gem Framework.
+- [Publishing Your API](publishing-your-api.md) - Open when checking Publishing Your API.
+- [Security](security.md) - Open when checking Security.
+- [Troubleshooting](troubleshooting.md) - Open when checking Troubleshooting.
+- [Using Shared Code](using-shared-code.md) - Open when checking Using Shared Code.
+- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

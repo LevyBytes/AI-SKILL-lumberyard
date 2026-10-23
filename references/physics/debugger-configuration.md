@@ -24,8 +24,15 @@ Downloading the PVD requires an NVIDIA account. Lacking one, walk through the ac
 
 1. The settings available to you are below.
 Illustration: PhysX Visual Debugger settings. ([source guide](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/physx-configuration-debugger.md)).
-****
-[[See the AWS documentation website for more details]]
+
+| Setting | Description |
+| --- | --- |
+| **PVD Host** | IP address of the PVD host; defaults to `127.0.0.1` (localhost). |
+| **PVD Port** | Port the PVD listens on; defaults to `5425`. |
+| **PVD Timeout** | Seconds allowed for connecting to the PVD; defaults to `10`. |
+| **PVD Transport Type** | Where scene data goes: **Network** streams all scene information to the debugger over TCP/IP, and **File** writes it to a file the debugger can load offline. Defaults to **Network**. |
+| **PVD Auto Connect** | Reconnects Lumberyard Editor to the PhysX Visual Debugger automatically: **Disabled**, **Editor** or **Game**. Requires the PhysX Debug gem. |
+| **PVD Reconnect** | Reconnects when you switch between editor and gameplay mode; on by default and best left on. When cleared, the PhysX Visual Debugger keeps recording, which can cost performance. Requires the PhysX Debug gem. |
 
 1. To confirm PVD is talking to Lumberyard, set **PVD Auto Connect** to either **Game** or **Editor**, then switch into gameplay or editor mode. Based on your choice, the console prints the message below.
 

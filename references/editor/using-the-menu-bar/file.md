@@ -42,7 +42,7 @@ Illustration: Lumberyard Editor File menu ([source guide](https://github.com/aws
 | Save Level Resources | Refresh every asset with the edits made in the open level. |
 | Save Level Statistics | Write the open level's statistics out to an .xml file. |
 | Save Modified External Layers | Write out only those external layers changed since the previous save. |
-| Project Settings | Open additional file management tools:[[See the AWS documentation website for more details]] |
+| Project Settings | Open additional file management tools: **Switch Projects** and **Configure Gems** both open the Project Configurator; **Deployment Tool** opens the editor and console for choosing a deployment platform. |
 | Show Log File | Display the log file holding all console text in a .log file within the project's directory. |
 | Upgrade Legacy Entities | Open the Legacy Converter tool to turn your legacy entities into components editable in Lumberyard Editor. For more information, see [Converting Entities with the Legacy Converter](https://github.com/awsdocs/amazon-lumberyard-user-guide/blob/77518ef0203ea6089d7f60af39b329637d226a5b/doc_source/component-entity-data-converter.md). |
 | Exit | Quit Lumberyard Editor. The prompt lets you save anything changed since the previous save. |

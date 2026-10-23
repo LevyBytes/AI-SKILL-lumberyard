@@ -70,6 +70,6 @@ Illustration: Lumberyard Editor View menu ([source guide](https://github.com/aws
 | Center on Selection | Pick an object to zoom in on its bounds. Then hold Alt and drag the mouse to orbit the object, which stays centered on screen. |
 | Show Quick Access Bar | Toggle the quick access bar on or off. |
 | Error report | Bring up the file detailing errors. |
-| Layouts | Pick or store the pane layout displayed in Lumberyard Editor: [[See the AWS documentation website for more details]] |
+| Layouts | Pick or store the pane layout displayed in Lumberyard Editor: **Component Entity Layout** shows the **Entity Outliner**, **Entity Inspector** and **Asset Browser** beside the viewport; **Legacy Layout** shows only the **Rollup Bar** and the viewport; **Save Layout** stores the current layout; **Restore Default Layout** goes back to the default **Component Entity Layout** (see Restoring the Default Layout for Lumberyard Editor). |
 | Viewport | Submenu for the Perspective panel. See the [Viewport](viewport.md) section. |
 | Refresh Style | Reapply the editor's stylesheet. |

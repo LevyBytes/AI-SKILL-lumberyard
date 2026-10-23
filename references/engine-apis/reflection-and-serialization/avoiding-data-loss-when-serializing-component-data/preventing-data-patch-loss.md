@@ -1,4 +1,4 @@
-# Avoiding Data Loss when Serializing Component Data: The Data Patching Issue — 1., How to Avoid Data Loss
+# Avoiding Data Loss when Serializing Component Data: The Data Patching Issue - 1., How to Avoid Data Loss
 
 <a id="source-how-to-avoid-data-loss"></a>
 

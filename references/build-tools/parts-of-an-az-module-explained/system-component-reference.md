@@ -1,4 +1,4 @@
-# Parts of an AZ Module, Explained: The System Component Class — For more on system components, see System Components.
+# Parts of an AZ Module, Explained: The System Component Class - For more on system components, see System Components.
 
 
 
