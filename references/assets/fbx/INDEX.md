@@ -14,4 +14,3 @@
 - [FBX Settings Phys X Export](fbx-settings-phys-x-export.md) - Open when checking FBX Settings Phys X Export.
 - [Multiple UV Sets For Meshes And Actors](multiple-uv-sets-for-meshes-and-actors.md) - Open when checking Multiple UV Sets For Meshes And Actors.
 - [Tutorials Importing FBX Files As Actors And Motions](tutorials-importing-fbx-files-as-actors-and-motions.md) - Open when checking Tutorials Importing FBX Files As Actors And Motions.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

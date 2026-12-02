@@ -43,4 +43,3 @@
 - [Volume Object Shader](volume-object-shader.md) - Open when checking Volume Object Shader.
 - [Waterfall Shader](waterfall-shader.md) - Open when checking Waterfall Shader.
 - [Wind Bending](wind-bending.md) - Open when checking Wind Bending.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

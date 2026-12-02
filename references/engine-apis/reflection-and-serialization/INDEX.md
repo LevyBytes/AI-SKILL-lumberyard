@@ -15,4 +15,3 @@
 - [Object Serialization](object-serialization.md) - Open when checking Object Serialization.
 - [Reflecting Lumberyard Classes Methods And EBus Interfaces](reflecting-lumberyard-classes-methods-and-ebus-interfaces.md) - Open when checking Reflecting Lumberyard Classes Methods And EBus Interfaces.
 - [Related Serialization](related-serialization.md) - Open when checking Related Serialization.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -5,4 +5,3 @@
 - [Dynamic Content Set Staging Status](dynamic-content-set-staging-status.md) - Open when checking Dynamic Content Set Staging Status.
 - [Dynamic Content Test Signature](dynamic-content-test-signature.md) - Open when checking Dynamic Content Test Signature.
 - [Lmbr AWS Extensions](lmbr-aws-extensions.md) - Open when checking Lmbr AWS Extensions.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

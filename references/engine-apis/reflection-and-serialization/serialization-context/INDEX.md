@@ -10,4 +10,3 @@
 - [Serializers](serializers.md) - Open when checking Serializers.
 - [Templates](templates.md) - Open when checking Templates.
 - [Using The Data Container To Serialize A Template Class](using-the-data-container-to-serialize-a-template-class.md) - Open when checking Using The Data Container To Serialize A Template Class.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

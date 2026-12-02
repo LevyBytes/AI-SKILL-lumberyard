@@ -19,4 +19,3 @@
 - [Using The Console Window](using-the-console-window.md) - Open when checking Using The Console Window.
 - [Using The Top Toolbar](using-the-top-toolbar.md) - Open when checking Using The Top Toolbar.
 - [Using The Viewport](using-the-viewport.md) - Open when checking Using The Viewport.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -30,4 +30,3 @@
 - [Update Hook Functions](update-hook-functions.md) - Open when checking Update Hook Functions.
 - [Uploader Object](uploader-object.md) - Open when checking Uploader Object.
 - [View Context Object](view-context-object.md) - Open when checking View Context Object.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -31,4 +31,3 @@
 - [Twitch integration](twitch/INDEX.md) - Open when using historical Twitch APIs or ChatPlay integration.
 - [User interface](ui/INDEX.md) - Open when building UI canvases, components, animation, fonts or UI scripts.
 - [Virtual reality](virtual-reality/INDEX.md) - Open when configuring VR devices, HMD APIs or VR sample levels.
-- [Reference Language Selection](languages.md) - Open when you need a language version of this skill's references other than English.

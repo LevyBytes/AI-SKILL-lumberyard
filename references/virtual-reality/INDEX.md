@@ -18,4 +18,3 @@
 - [Virtual Reality Gems](virtual-reality-gems.md) - Open when checking Virtual Reality Gems.
 - [Virtual Reality Samples Project](virtual-reality-samples-project.md) - Open when checking Virtual Reality Samples Project.
 - [VR Preview](vr-preview.md) - Open when checking VR Preview.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

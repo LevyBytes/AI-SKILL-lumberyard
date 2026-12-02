@@ -36,4 +36,3 @@
 - [Security](security.md) - Open when checking Security.
 - [Troubleshooting](troubleshooting.md) - Open when checking Troubleshooting.
 - [Using Shared Code](using-shared-code.md) - Open when checking Using Shared Code.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

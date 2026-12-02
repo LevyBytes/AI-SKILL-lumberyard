@@ -12,4 +12,3 @@
 - [Slice Favorites Panel](slice-favorites-panel.md) - Open when checking Slice Favorites Panel.
 - [Slice Reloading](slice-reloading.md) - Open when checking Slice Reloading.
 - [Working With Dynamic Slices](working-with-dynamic-slices.md) - Open when checking Working With Dynamic Slices.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

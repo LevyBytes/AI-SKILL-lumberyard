@@ -4,4 +4,3 @@
 - [Console Functors Cfuncs](console-functors-cfuncs.md) - Open when checking Console Functors Cfuncs.
 - [Console Variables Cvars](console-variables-cvars.md) - Open when checking Console Variables Cvars.
 - [AZ Console Overview](overview.md) - Open when checking AZ Console Overview.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

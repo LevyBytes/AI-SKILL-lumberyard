@@ -38,7 +38,7 @@
 - [Customizing Emotion Fx Objects](customizing-emotion-fx-objects.md) - Open when checking Customizing Emotion Fx Objects.
 - [Customizing State Machine Routing With Sparse Motion Sets](customizing-state-machine-routing-with-sparse-motion-sets.md) - Open when checking Customizing State Machine Routing With Sparse Motion Sets.
 - [Emotion Fx Animation Gem](emotion-fx-animation-gem.md) - Open when checking Emotion Fx Animation Gem.
-- [Emotion Fx Transition Guide Version 1 25](emotion-fx-transition-guide-version-1-25.md) - Open when checking Emotion Fx Transition Guide Version 1 25.
+- [Emotion Fx Transition Guide Version 1 25](emotion-fx-1-25-transition-guide.md) - Open when checking Emotion Fx Transition Guide Version 1 25.
 - [Graph Parameter Actions](graph-parameter-actions.md) - Open when checking Graph Parameter Actions.
 - [Motion Sets Interface](motion-sets-interface.md) - Open when checking Motion Sets Interface.
 - [Motions Interface](motions-interface.md) - Open when checking Motions Interface.
@@ -55,4 +55,3 @@
 - [Using Math Nodes](using-math-nodes.md) - Open when checking Using Math Nodes.
 - [Using Parameters To Adjust The Animation During Runtime](using-parameters-to-adjust-the-animation-during-runtime.md) - Open when checking Using Parameters To Adjust The Animation During Runtime.
 - [Using Tags With Animation Graphs](using-tags-with-animation-graphs.md) - Open when checking Using Tags With Animation Graphs.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

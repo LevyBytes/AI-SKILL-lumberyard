@@ -5,6 +5,5 @@
   {"topic": "Video Playback Bink Gem", "file": "references/media/video-playback-bink-gem.md", "summary": "Open when checking Video Playback Bink Gem.", "keywords": []},
   {"topic": "Video Playback Gem", "file": "references/media/video-playback-gem.md", "summary": "Open when checking Video Playback Gem.", "keywords": []},
   {"topic": "Video Playback Notification Bus", "file": "references/media/video-playback-notification-bus.md", "summary": "Open when checking Video Playback Notification Bus.", "keywords": []},
-  {"topic": "Video Playback Request Bus", "file": "references/media/video-playback-request-bus.md", "summary": "Open when checking Video Playback Request Bus.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Video Playback Request Bus", "file": "references/media/video-playback-request-bus.md", "summary": "Open when checking Video Playback Request Bus.", "keywords": []}
 ]}

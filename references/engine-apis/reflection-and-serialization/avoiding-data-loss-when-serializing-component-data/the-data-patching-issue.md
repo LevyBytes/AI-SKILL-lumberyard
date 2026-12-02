@@ -85,4 +85,4 @@ The sequence below traces the chain of events capable of producing that loss or 
 **An example sequence of events**
 
 
-Prerequisites: [owning section or bus context](serialization-data-safety-through-version-1-22.md).
+Prerequisites: [owning section or bus context](version-1-22-serialization-data-safety.md).

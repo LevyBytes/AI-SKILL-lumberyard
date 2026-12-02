@@ -17,5 +17,3 @@ Choose the task and its related reference below.
 ## Remove profiles
 
 - [Profile Remove](profile-remove.md) - Open when checking Profile Remove.
-
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

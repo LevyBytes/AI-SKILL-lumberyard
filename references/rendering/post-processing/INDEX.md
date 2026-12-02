@@ -42,4 +42,3 @@
 - [Specifying A Blend Curve For Smooth Effect Transitions](specifying-a-blend-curve-for-smooth-effect-transitions.md) - Open when checking Specifying A Blend Curve For Smooth Effect Transitions.
 - [Using The Screen Fader Effect](using-the-screen-fader-effect.md) - Open when checking Using The Screen Fader Effect.
 - [Working With Camera Screen Effects](working-with-camera-screen-effects.md) - Open when checking Working With Camera Screen Effects.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -2,6 +2,5 @@
   {"topic": "Lua", "file": "references/scripting/lua/INDEX.md", "summary": "Open when working with Lua.", "keywords": []},
   {"topic": "Script Canvas", "file": "references/scripting/script-canvas/INDEX.md", "summary": "Open when working with Script Canvas.", "keywords": []},
   {"topic": "Script Events", "file": "references/scripting/script-events/INDEX.md", "summary": "Open when working with Script Events.", "keywords": []},
-  {"topic": "Scripting In Amazon Lumberyard", "file": "references/scripting/scripting-in-amazon-lumberyard.md", "summary": "Open when checking Scripting In Amazon Lumberyard.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Scripting In Amazon Lumberyard", "file": "references/scripting/scripting-in-amazon-lumberyard.md", "summary": "Open when checking Scripting In Amazon Lumberyard.", "keywords": []}
 ]}

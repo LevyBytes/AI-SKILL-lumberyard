@@ -35,4 +35,3 @@
 - [Using A Different Wwise Version](using-a-different-wwise-version.md) - Open when checking Using A Different Wwise Version.
 - [Using The Audio Controls Editor](using-the-audio-controls-editor.md) - Open when checking Using The Audio Controls Editor.
 - [Wwise Controls Pane](wwise-controls-pane.md) - Open when checking Wwise Controls Pane.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

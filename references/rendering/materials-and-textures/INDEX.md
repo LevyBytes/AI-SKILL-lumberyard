@@ -66,4 +66,3 @@
 - [Working With Normal Maps](working-with-normal-maps.md) - Open when checking Working With Normal Maps.
 - [Working With Shaders And Materials](working-with-shaders-and-materials.md) - Open when checking Working With Shaders And Materials.
 - [Working With Textures](working-with-textures.md) - Open when checking Working With Textures.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -12,4 +12,3 @@
 - [Twitch Chat Play System](twitch-chat-play-system.md) - Open when checking Twitch Chat Play System.
 - [Twitch V5 Gem](twitch-v5-gem.md) - Open when checking Twitch V5 Gem.
 - [Using The Twitch Chat Gem](using-the-twitch-chat-gem.md) - Open when checking Using The Twitch Chat Gem.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

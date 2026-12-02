@@ -6,6 +6,5 @@
   {"topic": "Fonts", "file": "references/ui/fonts/INDEX.md", "summary": "Open when configuring UI typography and font assets.", "keywords": []},
   {"topic": "Textures", "file": "references/ui/textures/INDEX.md", "summary": "Open when preparing textures and sprites for interface elements.", "keywords": []},
   {"topic": "Animation", "file": "references/ui/animation/INDEX.md", "summary": "Open when animating interface elements and UI sequences.", "keywords": []},
-  {"topic": "UI APIs", "file": "references/ui/api/INDEX.md", "summary": "Open when scripting UI components, events and runtime control.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "UI APIs", "file": "references/ui/api/INDEX.md", "summary": "Open when scripting UI components, events and runtime control.", "keywords": []}
 ]}

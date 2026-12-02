@@ -5,4 +5,3 @@
 - [Writing Tests For AZ Test Overview](overview.md) - Open when checking Writing Tests For AZ Test Overview.
 - [Test Entrypoints And Simple Test](test-entrypoints-and-simple-test.md) - Open when checking Test Entrypoints And Simple Test.
 - [Using Global Environments](using-global-environments.md) - Open when checking Using Global Environments.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -86,4 +86,4 @@ private:
 ```
 
 
-Prerequisites: [owning section or bus context](serialization-data-safety-through-version-1-22.md), [complete section setup and conditions](the-data-patching-issue.md).
+Prerequisites: [owning section or bus context](version-1-22-serialization-data-safety.md), [complete section setup and conditions](the-data-patching-issue.md).

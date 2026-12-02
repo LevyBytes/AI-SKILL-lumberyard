@@ -16,4 +16,3 @@
 - [Third Party Sdks Commands](third-party-sdks-commands.md) - Open when checking Third Party Sdks Commands.
 - [Understanding The Project Configurator](understanding-the-project-configurator.md) - Open when checking Understanding The Project Configurator.
 - [Working With Lumberyard Projects](working-with-lumberyard-projects.md) - Open when checking Working With Lumberyard Projects.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

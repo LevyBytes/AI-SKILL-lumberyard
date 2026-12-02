@@ -59,6 +59,5 @@
   {"topic": "Using Encryption", "file": "references/networking/using-encryption.md", "summary": "Open when checking Using Encryption.", "keywords": []},
   {"topic": "Using Lumberyard Networking", "file": "references/networking/using-lumberyard-networking.md", "summary": "Open when checking Using Lumberyard Networking.", "keywords": []},
   {"topic": "Using Windows Registered I O With Grid Mate", "file": "references/networking/using-windows-registered-i-o-with-grid-mate.md", "summary": "Open when checking Using Windows Registered I O With Grid Mate.", "keywords": []},
-  {"topic": "Websockets Gem", "file": "references/networking/websockets-gem.md", "summary": "Open when checking Websockets Gem.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Websockets Gem", "file": "references/networking/websockets-gem.md", "summary": "Open when checking Websockets Gem.", "keywords": []}
 ]}

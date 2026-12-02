@@ -22,4 +22,3 @@
 - [Waf Projects File Project JSON](waf-projects-file-project-json.md) - Open when checking Waf Projects File Project JSON.
 - [Waf Spec Files JSON](waf-spec-files-json.md) - Open when checking Waf Spec Files JSON.
 - [Waf Supported Operating Systems And Compilers](waf-supported-operating-systems-and-compilers.md) - Open when checking Waf Supported Operating Systems And Compilers.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

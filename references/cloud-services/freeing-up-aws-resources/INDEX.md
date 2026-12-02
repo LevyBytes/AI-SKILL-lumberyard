@@ -7,4 +7,3 @@
 - [Freeing Up AWS Resources Prerequisites](prerequisites.md) - Open when checking Freeing Up AWS Resources Prerequisites.
 - [The Cloud Canvas Cleanup Tool](the-cloud-canvas-cleanup-tool.md) - Open when checking The Cloud Canvas Cleanup Tool.
 - [Using The Cloud Canvas Cleanup Tool](using-the-cloud-canvas-cleanup-tool.md) - Open when checking Using The Cloud Canvas Cleanup Tool.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -27,6 +27,5 @@
   {"topic": "Testing", "file": "references/testing/INDEX.md", "summary": "Open when writing or running engine unit and integration tests.", "keywords": []},
   {"topic": "Twitch integration", "file": "references/twitch/INDEX.md", "summary": "Open when using historical Twitch APIs or ChatPlay integration.", "keywords": []},
   {"topic": "User interface", "file": "references/ui/INDEX.md", "summary": "Open when building UI canvases, components, animation, fonts or UI scripts.", "keywords": []},
-  {"topic": "Virtual reality", "file": "references/virtual-reality/INDEX.md", "summary": "Open when configuring VR devices, HMD APIs or VR sample levels.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Virtual reality", "file": "references/virtual-reality/INDEX.md", "summary": "Open when configuring VR devices, HMD APIs or VR sample levels.", "keywords": []}
 ]}

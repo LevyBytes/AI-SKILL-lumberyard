@@ -24,5 +24,3 @@ Choose the task and its related reference below.
 - [Component Property Events](component-property-events.md) - Open when checking Component Property Events.
 - [Editing Properties](editing-properties.md) - Open when checking Editing Properties.
 - [Property Containers](property-containers.md) - Open when checking Property Containers.
-
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

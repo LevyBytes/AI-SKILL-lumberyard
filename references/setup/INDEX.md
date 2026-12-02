@@ -22,4 +22,3 @@
 - [Using Lumberyard Setup Assistant Batch](using-lumberyard-setup-assistant-batch.md) - Open when checking Using Lumberyard Setup Assistant Batch.
 - [Using Lumberyard Setup Assistant To Set Up Your Development Environment](setup-assistant-development-environment.md) - Open when checking Using Lumberyard Setup Assistant To Set Up Your Development Environment.
 - [Using The Perforce Plugin With Lumberyard](using-the-perforce-plugin-with-lumberyard.md) - Open when checking Using The Perforce Plugin With Lumberyard.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

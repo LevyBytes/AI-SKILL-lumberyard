@@ -13,4 +13,3 @@
 - [Tracing](tracing.md) - Open when checking Tracing.
 - [Using Profiler For Vram](using-profiler-for-vram.md) - Open when checking Using Profiler For Vram.
 - [Using The Sys Asserts Console Variable Cvar](using-the-sys-asserts-console-variable-cvar.md) - Open when checking Using The Sys Asserts Console Variable Cvar.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

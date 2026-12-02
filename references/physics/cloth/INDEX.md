@@ -10,4 +10,3 @@
 - [Nvidia Cloth Gem](nvidia-cloth-gem.md) - Open when checking Nvidia Cloth Gem.
 - [Per Vertex Properties For Cloth](per-vertex-properties-for-cloth.md) - Open when checking Per Vertex Properties For Cloth.
 - [Simulate Cloth With Nvidia Cloth](simulate-cloth-with-nvidia-cloth.md) - Open when checking Simulate Cloth With Nvidia Cloth.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

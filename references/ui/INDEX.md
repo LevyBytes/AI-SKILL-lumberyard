@@ -10,4 +10,3 @@
 - Open when preparing textures and sprites for interface elements. [Textures](textures/INDEX.md).
 - Open when animating interface elements and UI sequences. [Animation](animation/INDEX.md).
 - Open when scripting UI components, events and runtime control. [UI APIs](api/INDEX.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](../languages.md).

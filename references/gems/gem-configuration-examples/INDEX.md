@@ -7,4 +7,3 @@
 - [Gem With A Static Lib Only And Unit Testing](gem-with-a-static-lib-only-and-unit-testing.md) - Open when checking Gem With A Static Lib Only And Unit Testing.
 - [Gem With An Editor Module And Name](gem-with-an-editor-module-and-name.md) - Open when checking Gem With An Editor Module And Name.
 - [Gem With An Editor Module That Extends A Game Module](gem-with-an-editor-module-that-extends-a-game-module.md) - Open when checking Gem With An Editor Module That Extends A Game Module.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

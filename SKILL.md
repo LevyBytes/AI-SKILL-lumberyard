@@ -38,10 +38,6 @@ metadata:
 - [User interface](references/ui/INDEX.md) - Open when building UI canvases, components, animation, fonts or UI scripts.
 - [Virtual reality](references/virtual-reality/INDEX.md) - Open when configuring VR devices, HMD APIs or VR sample levels.
 
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
-
 # Context For Open Source
 
 Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://github.com/awsdocs/amazon-lumberyard-user-guide/) when dealing with defects or issues that may come up from interpreting this skill's references.

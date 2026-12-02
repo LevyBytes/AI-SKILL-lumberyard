@@ -35,4 +35,3 @@
 - [Sharing Assets Between Windows And Mac Os](sharing-assets-between-windows-and-mac-os.md) - Open when checking Sharing Assets Between Windows And Mac Os.
 - [Supported Platforms](supported-platforms.md) - Open when checking Supported Platforms.
 - [Updating Graphics Settings For Android And I Os](updating-graphics-settings-for-android-and-i-os.md) - Open when checking Updating Graphics Settings For Android And I Os.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

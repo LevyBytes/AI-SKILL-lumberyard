@@ -17,5 +17,3 @@ Choose the task and its related reference below.
 ## Delete project resources
 
 - [Project Delete](project-delete.md) - Open when checking Project Delete.
-
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

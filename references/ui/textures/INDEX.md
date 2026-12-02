@@ -8,4 +8,3 @@
 - [Sprite Sheets](sprite-sheets.md) - Open when checking Sprite Sheets.
 - [Using Texture Atlases To Reduce UI Draw Calls](using-texture-atlases-to-reduce-ui-draw-calls.md) - Open when checking Using Texture Atlases To Reduce UI Draw Calls.
 - [Using Texture Atlases](using-texture-atlases.md) - Open when checking Using Texture Atlases.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

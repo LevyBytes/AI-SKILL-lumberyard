@@ -63,4 +63,3 @@
 - [Using Lumberyard Networking](using-lumberyard-networking.md) - Open when checking Using Lumberyard Networking.
 - [Using Windows Registered I O With Grid Mate](using-windows-registered-i-o-with-grid-mate.md) - Open when checking Using Windows Registered I O With Grid Mate.
 - [Websockets Gem](websockets-gem.md) - Open when checking Websockets Gem.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

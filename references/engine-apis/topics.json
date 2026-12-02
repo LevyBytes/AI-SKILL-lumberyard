@@ -12,6 +12,5 @@
   {"topic": "Game Startup Sequence", "file": "references/engine-apis/game-startup-sequence.md", "summary": "Open when checking Game Startup Sequence.", "keywords": []},
   {"topic": "Programming In Lumberyard", "file": "references/engine-apis/programming-in-lumberyard.md", "summary": "Open when checking Programming In Lumberyard.", "keywords": []},
   {"topic": "Use AZ Core Standard Containers", "file": "references/engine-apis/use-az-core-standard-containers.md", "summary": "Open when checking Use AZ Core Standard Containers.", "keywords": []},
-  {"topic": "Working With Amazon Lumberyard Systems APIs", "file": "references/engine-apis/working-with-amazon-lumberyard-systems-apis.md", "summary": "Open when checking Working With Amazon Lumberyard Systems APIs.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Working With Amazon Lumberyard Systems APIs", "file": "references/engine-apis/working-with-amazon-lumberyard-systems-apis.md", "summary": "Open when checking Working With Amazon Lumberyard Systems APIs.", "keywords": []}
 ]}

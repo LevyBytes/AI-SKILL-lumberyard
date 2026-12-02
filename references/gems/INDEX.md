@@ -14,4 +14,3 @@
 - [Gems Available In Lumberyard](gems-available-in-lumberyard.md) - Open when checking Gems Available In Lumberyard.
 - [Programming With Gems](programming-with-gems.md) - Open when checking Programming With Gems.
 - [Testing Your Gem](testing-your-gem.md) - Open when checking Testing Your Gem.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

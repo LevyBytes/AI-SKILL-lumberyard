@@ -37,6 +37,5 @@
   {"topic": "Physics System Request Bus", "file": "references/physics/physics-system-request-bus.md", "summary": "Open when checking Physics System Request Bus.", "keywords": []},
   {"topic": "Ragdoll Physics Request Bus", "file": "references/physics/ragdoll-physics-request-bus.md", "summary": "Open when checking Ragdoll Physics Request Bus.", "keywords": []},
   {"topic": "Simulating Physics Behavior With The Phys X System", "file": "references/physics/simulating-physics-behavior-with-the-phys-x-system.md", "summary": "Open when checking Simulating Physics Behavior With The Phys X System.", "keywords": []},
-  {"topic": "White Box Collider Component", "file": "references/physics/white-box-collider-component.md", "summary": "Open when checking White Box Collider Component.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "White Box Collider Component", "file": "references/physics/white-box-collider-component.md", "summary": "Open when checking White Box Collider Component.", "keywords": []}
 ]}

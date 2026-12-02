@@ -36,4 +36,3 @@
 - [UI Components](ui-components.md) - Open when checking UI Components.
 - [UI World Components](ui-world-components.md) - Open when checking UI World Components.
 - [Visual Components](visual-components.md) - Open when checking Visual Components.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

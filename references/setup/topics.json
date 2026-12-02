@@ -18,6 +18,5 @@
   {"topic": "Uninstalling Amazon Lumberyard", "file": "references/setup/uninstalling-amazon-lumberyard.md", "summary": "Open when checking Uninstalling Amazon Lumberyard.", "keywords": []},
   {"topic": "Using Lumberyard Setup Assistant Batch", "file": "references/setup/using-lumberyard-setup-assistant-batch.md", "summary": "Open when checking Using Lumberyard Setup Assistant Batch.", "keywords": []},
   {"topic": "Using Lumberyard Setup Assistant To Set Up Your Development Environment", "file": "setup-assistant-development-environment.md", "summary": "Open when checking Using Lumberyard Setup Assistant To Set Up Your Development Environment.", "keywords": []},
-  {"topic": "Using The Perforce Plugin With Lumberyard", "file": "references/setup/using-the-perforce-plugin-with-lumberyard.md", "summary": "Open when checking Using The Perforce Plugin With Lumberyard.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Using The Perforce Plugin With Lumberyard", "file": "references/setup/using-the-perforce-plugin-with-lumberyard.md", "summary": "Open when checking Using The Perforce Plugin With Lumberyard.", "keywords": []}
 ]}

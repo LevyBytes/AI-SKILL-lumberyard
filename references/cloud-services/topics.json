@@ -48,6 +48,5 @@
   {"topic": "Viewing The Cloud Canvas Progress Log", "file": "references/cloud-services/viewing-the-cloud-canvas-progress-log.md", "summary": "Open when checking Viewing The Cloud Canvas Progress Log.", "keywords": []},
   {"topic": "Working With Deployments", "file": "references/cloud-services/working-with-deployments.md", "summary": "Open when checking Working With Deployments.", "keywords": []},
   {"topic": "Working With JSON Files", "file": "references/cloud-services/working-with-json-files.md", "summary": "Open when checking Working With JSON Files.", "keywords": []},
-  {"topic": "Working With Project Stacks", "file": "references/cloud-services/working-with-project-stacks.md", "summary": "Open when checking Working With Project Stacks.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Working With Project Stacks", "file": "references/cloud-services/working-with-project-stacks.md", "summary": "Open when checking Working With Project Stacks.", "keywords": []}
 ]}

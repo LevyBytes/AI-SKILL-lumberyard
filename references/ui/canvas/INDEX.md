@@ -13,4 +13,3 @@
 - [Uicanvas Component](uicanvas-component.md) - Open when checking Uicanvas Component.
 - [Uicanvas Manager](uicanvas-manager.md) - Open when checking Uicanvas Manager.
 - [Uielement Component](uielement-component.md) - Open when checking Uielement Component.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -6,4 +6,3 @@
 - [God Rays Enabled](god-rays-enabled.md) - Open when checking God Rays Enabled.
 - [Lua Scripting](lua-scripting.md) - Open when checking Lua Scripting.
 - [Reflection Anisotropic](reflection-anisotropic.md) - Open when checking Reflection Anisotropic.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

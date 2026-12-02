@@ -52,4 +52,3 @@
 - [Working With Deployments](working-with-deployments.md) - Open when checking Working With Deployments.
 - [Working With JSON Files](working-with-json-files.md) - Open when checking Working With JSON Files.
 - [Working With Project Stacks](working-with-project-stacks.md) - Open when checking Working With Project Stacks.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

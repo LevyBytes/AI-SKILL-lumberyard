@@ -23,4 +23,3 @@
 - [UI Elements](ui-elements.md) - Open when checking UI Elements.
 - [Working With UI Canvases](working-with-ui-canvases.md) - Open when checking Working With UI Canvases.
 - [Working With UI Slices](working-with-ui-slices.md) - Open when checking Working With UI Slices.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

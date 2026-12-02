@@ -10,6 +10,5 @@
   {"topic": "Enabling Gems", "file": "references/gems/enabling-gems.md", "summary": "Open when checking Enabling Gems.", "keywords": []},
   {"topic": "Gems Available In Lumberyard", "file": "references/gems/gems-available-in-lumberyard.md", "summary": "Open when checking Gems Available In Lumberyard.", "keywords": []},
   {"topic": "Programming With Gems", "file": "references/gems/programming-with-gems.md", "summary": "Open when checking Programming With Gems.", "keywords": []},
-  {"topic": "Testing Your Gem", "file": "references/gems/testing-your-gem.md", "summary": "Open when checking Testing Your Gem.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Testing Your Gem", "file": "references/gems/testing-your-gem.md", "summary": "Open when checking Testing Your Gem.", "keywords": []}
 ]}

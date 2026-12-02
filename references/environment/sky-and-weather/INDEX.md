@@ -65,4 +65,3 @@
 - [Switching Skyboxes With The Script Canvas Editor](switching-skyboxes-with-the-script-canvas-editor.md) - Open when checking Switching Skyboxes With The Script Canvas Editor.
 - [Using Fog Volumes](using-fog-volumes.md) - Open when checking Using Fog Volumes.
 - [Volumetric Fog](volumetric-fog.md) - Open when checking Volumetric Fog.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

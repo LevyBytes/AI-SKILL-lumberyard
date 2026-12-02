@@ -21,6 +21,5 @@
   {"topic": "Temporal Antialiasing And Supersampling", "file": "references/rendering/temporal-antialiasing-and-supersampling.md", "summary": "Open when checking Temporal Antialiasing And Supersampling.", "keywords": []},
   {"topic": "Toon Shading Experimental Feature", "file": "references/rendering/toon-shading-experimental-feature.md", "summary": "Open when checking Toon Shading Experimental Feature.", "keywords": []},
   {"topic": "Vis Area", "file": "references/rendering/vis-area.md", "summary": "Open when checking Vis Area.", "keywords": []},
-  {"topic": "Visibility", "file": "references/rendering/visibility.md", "summary": "Open when checking Visibility.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Visibility", "file": "references/rendering/visibility.md", "summary": "Open when checking Visibility.", "keywords": []}
 ]}

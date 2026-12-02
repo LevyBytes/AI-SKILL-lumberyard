@@ -29,4 +29,3 @@
 - [Using The Infinite Ocean Component With Script Canvas](using-the-infinite-ocean-component-with-script-canvas.md) - Open when checking Using The Infinite Ocean Component With Script Canvas.
 - [Water Shader Material For The Infinite Ocean Component](water-shader-material-for-the-infinite-ocean-component.md) - Open when checking Water Shader Material For The Infinite Ocean Component.
 - [Working With The River Component](working-with-the-river-component.md) - Open when checking Working With The River Component.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

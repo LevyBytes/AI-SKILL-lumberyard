@@ -18,4 +18,3 @@
 - [Using Pivot Mode](using-pivot-mode.md) - Open when checking Using Pivot Mode.
 - [Using The Camera Space](using-the-camera-space.md) - Open when checking Using The Camera Space.
 - [Working With The Viewport Interaction Model](working-with-the-viewport-interaction-model.md) - Open when checking Working With The Viewport Interaction Model.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

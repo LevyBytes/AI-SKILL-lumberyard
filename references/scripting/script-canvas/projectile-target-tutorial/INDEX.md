@@ -6,4 +6,3 @@
 - [Create A Target Entity](create-a-target-entity.md) - Open when checking Create A Target Entity.
 - [Script Canvas Tutorial Shooting A Target By Spawning Entities And Detecting Collisions Prerequisites](prerequisites.md) - Open when checking Script Canvas Tutorial Shooting A Target By Spawning Entities And Detecting Collisions Prerequisites.
 - [Set Up The Player Entity To Spawn The Slice](set-up-the-player-entity-to-spawn-the-slice.md) - Open when checking Set Up The Player Entity To Spawn The Slice.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -22,4 +22,3 @@
 - [Default Dependencies For Lumberyard Projects](default-dependencies-for-lumberyard-projects.md) - Open when checking Default Dependencies For Lumberyard Projects.
 - [Using The Asset Validation Gem To Verify Seeds](using-the-asset-validation-gem-to-verify-seeds.md) - Open when checking Using The Asset Validation Gem To Verify Seeds.
 - [Verifying That Bundles Contain Required Assets](verifying-that-bundles-contain-required-assets.md) - Open when checking Verifying That Bundles Contain Required Assets.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -10,4 +10,3 @@
 - [Intermediate JSON Data Format](intermediate-json-data-format.md) - Open when checking Intermediate JSON Data Format.
 - [Template Driver Debugging](template-driver-debugging.md) - Open when checking Template Driver Debugging.
 - [Waf Debugging With AZ Code Generator](waf-debugging-with-az-code-generator.md) - Open when checking Waf Debugging With AZ Code Generator.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

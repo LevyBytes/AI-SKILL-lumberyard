@@ -10,4 +10,3 @@
 - [Input Management Framework Gem](input-management-framework-gem.md) - Open when checking Input Management Framework Gem.
 - [Input](input.md) - Open when checking Input.
 - [Starting Point Input Gem](starting-point-input-gem.md) - Open when checking Starting Point Input Gem.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

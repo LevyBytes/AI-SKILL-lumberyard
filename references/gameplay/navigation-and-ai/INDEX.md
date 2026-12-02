@@ -8,4 +8,3 @@
 - [Navigation Component Request Bus](navigation-component-request-bus.md) - Open when checking Navigation Component Request Bus.
 - [Navigation Seed](navigation-seed.md) - Open when checking Navigation Seed.
 - [Navigation System Request Bus](navigation-system-request-bus.md) - Open when checking Navigation System Request Bus.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

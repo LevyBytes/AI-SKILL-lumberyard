@@ -8,4 +8,3 @@
 - [Get World Scale](get-world-scale.md) - Open when checking Get World Scale.
 - [Get World Z](get-world-z.md) - Open when checking Get World Z.
 - [Set Local Tm](set-local-tm.md) - Open when checking Set Local Tm.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

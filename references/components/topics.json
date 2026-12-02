@@ -39,6 +39,5 @@
   {"topic": "Setting An Entity Status", "file": "references/components/setting-an-entity-status.md", "summary": "Open when checking Setting An Entity Status.", "keywords": []},
   {"topic": "Tag", "file": "references/components/tag.md", "summary": "Open when checking Tag.", "keywords": []},
   {"topic": "Working With Component Entities", "file": "references/components/working-with-component-entities.md", "summary": "Open when checking Working With Component Entities.", "keywords": []},
-  {"topic": "Working With Components", "file": "references/components/working-with-components.md", "summary": "Open when checking Working With Components.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Working With Components", "file": "references/components/working-with-components.md", "summary": "Open when checking Working With Components.", "keywords": []}
 ]}

@@ -15,4 +15,3 @@
 - [Using Azstd Any](using-azstd-any.md) - Open when checking Using Azstd Any.
 - [Using Azstd Vector And Azstd Array](using-azstd-vector-and-azstd-array.md) - Open when checking Using Azstd Vector And Azstd Array.
 - [Writing Lua Scripts](writing-lua-scripts.md) - Open when checking Writing Lua Scripts.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

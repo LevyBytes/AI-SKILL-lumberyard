@@ -6,4 +6,3 @@
 - [Getting Input From The Player](getting-input-from-the-player.md) - Open when checking Getting Input From The Player.
 - [Using A Script On The Secondary Graph To Toggle Synchronization](secondary-graph-synchronization-script.md) - Open when checking Using A Script On The Secondary Graph To Toggle Synchronization.
 - [Using Script On The Primary Graph To Control Shooting](using-script-on-the-primary-graph-to-control-shooting.md) - Open when checking Using Script On The Primary Graph To Control Shooting.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

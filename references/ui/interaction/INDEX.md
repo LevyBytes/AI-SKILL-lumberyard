@@ -40,4 +40,3 @@
 - [Uitext Input Component](uitext-input-component.md) - Open when checking Uitext Input Component.
 - [Uitooltip Component](uitooltip-component.md) - Open when checking Uitooltip Component.
 - [Uitooltip Display Component](uitooltip-display-component.md) - Open when checking Uitooltip Display Component.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

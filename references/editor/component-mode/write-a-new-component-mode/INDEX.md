@@ -8,4 +8,3 @@
 - [Manipulator Callbacks](manipulator-callbacks.md) - Open when checking Manipulator Callbacks.
 - [Manipulator Views And Complete Setup Example](manipulator-views-and-complete-setup-example.md) - Open when checking Manipulator Views And Complete Setup Example.
 - [Write A New Component Mode Overview](overview.md) - Open when checking Write A New Component Mode Overview.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

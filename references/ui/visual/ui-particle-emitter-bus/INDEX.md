@@ -14,4 +14,3 @@
 - [Set Particle Initial Velocity](set-particle-initial-velocity.md) - Open when checking Set Particle Initial Velocity.
 - [Set Particle Size](set-particle-size.md) - Open when checking Set Particle Size.
 - [Set Sprite Sheet Cell End Index](set-sprite-sheet-cell-end-index.md) - Open when checking Set Sprite Sheet Cell End Index.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

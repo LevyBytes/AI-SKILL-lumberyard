@@ -10,4 +10,3 @@
 - [Put Result And Detailed Message Data Definitions And JSON Writers](put-result-and-message-data-json-writers.md) - Open when checking Put Result And Detailed Message Data Definitions And JSON Writers.
 - [Whole Get Admin Messages Request And Job Alias](whole-get-admin-messages-request-and-job-alias.md) - Open when checking Whole Get Admin Messages Request And Job Alias.
 - [Whole Put Admin Message Request And Job Alias](whole-put-admin-message-request-and-job-alias.md) - Open when checking Whole Put Admin Message Request And Job Alias.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

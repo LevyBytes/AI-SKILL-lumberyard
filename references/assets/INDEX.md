@@ -10,4 +10,3 @@
 - [Packaging Your Assets](packaging-your-assets.md) - Open when checking Packaging Your Assets.
 - [Primitive Assets Gem](primitive-assets-gem.md) - Open when checking Primitive Assets Gem.
 - [Scene Processing Gem](scene-processing-gem.md) - Open when checking Scene Processing Gem.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

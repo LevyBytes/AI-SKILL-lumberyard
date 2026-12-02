@@ -28,4 +28,3 @@
 - [Uiscroll Bar Component](uiscroll-bar-component.md) - Open when checking Uiscroll Bar Component.
 - [Uiscroll Box Component](uiscroll-box-component.md) - Open when checking Uiscroll Box Component.
 - [Uitransform2d Component](uitransform2d-component.md) - Open when checking Uitransform2d Component.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

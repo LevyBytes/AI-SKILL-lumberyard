@@ -13,4 +13,3 @@
 - [Simple Animation Component Notification Bus](simple-animation-component-notification-bus.md) - Open when checking Simple Animation Component Notification Bus.
 - [Simple Motion](simple-motion.md) - Open when checking Simple Motion.
 - [Using Multiple Skin Attachments For An Actor](using-multiple-skin-attachments-for-an-actor.md) - Open when checking Using Multiple Skin Attachments For An Actor.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

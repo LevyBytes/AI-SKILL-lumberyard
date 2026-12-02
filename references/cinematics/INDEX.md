@@ -41,4 +41,3 @@
 - [Using Record Mode](using-record-mode.md) - Open when checking Using Record Mode.
 - [Using The Track View Editor](using-the-track-view-editor.md) - Open when checking Using The Track View Editor.
 - [Working With Slices And Sequences](working-with-slices-and-sequences.md) - Open when checking Working With Slices And Sequences.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -17,4 +17,3 @@
 - [UI Animation Editor](ui-animation-editor.md) - Open when checking UI Animation Editor.
 - [Understanding Tweeners](understanding-tweeners.md) - Open when checking Understanding Tweeners.
 - [Using The Curve Editor In The UI Animation Editor](using-the-curve-editor-in-the-ui-animation-editor.md) - Open when checking Using The Curve Editor In The UI Animation Editor.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

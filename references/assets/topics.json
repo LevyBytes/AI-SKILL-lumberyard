@@ -6,6 +6,5 @@
   {"topic": "Image Processing", "file": "references/assets/image-processing.md", "summary": "Open when checking Image Processing.", "keywords": []},
   {"topic": "Packaging Your Assets", "file": "references/assets/packaging-your-assets.md", "summary": "Open when checking Packaging Your Assets.", "keywords": []},
   {"topic": "Primitive Assets Gem", "file": "references/assets/primitive-assets-gem.md", "summary": "Open when checking Primitive Assets Gem.", "keywords": []},
-  {"topic": "Scene Processing Gem", "file": "references/assets/scene-processing-gem.md", "summary": "Open when checking Scene Processing Gem.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Scene Processing Gem", "file": "references/assets/scene-processing-gem.md", "summary": "Open when checking Scene Processing Gem.", "keywords": []}
 ]}

@@ -12,4 +12,3 @@
 - [Set Wave Force](set-wave-force.md) - Open when checking Set Wave Force.
 - [Set Wave Sleep Threshold](set-wave-sleep-threshold.md) - Open when checking Set Wave Sleep Threshold.
 - [Set Wave Speed](set-wave-speed.md) - Open when checking Set Wave Speed.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

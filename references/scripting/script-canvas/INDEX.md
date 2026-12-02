@@ -51,4 +51,3 @@
 - [Setting Entity Targets](setting-entity-targets.md) - Open when checking Setting Entity Targets.
 - [Time Of Day Nodes](time-of-day-nodes.md) - Open when checking Time Of Day Nodes.
 - [Working With Nodes](working-with-nodes.md) - Open when checking Working With Nodes.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

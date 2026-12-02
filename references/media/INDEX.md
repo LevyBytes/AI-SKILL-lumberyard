@@ -9,4 +9,3 @@
 - [Video Playback Gem](video-playback-gem.md) - Open when checking Video Playback Gem.
 - [Video Playback Notification Bus](video-playback-notification-bus.md) - Open when checking Video Playback Notification Bus.
 - [Video Playback Request Bus](video-playback-request-bus.md) - Open when checking Video Playback Request Bus.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

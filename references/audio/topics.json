@@ -31,6 +31,5 @@
   {"topic": "Setting Up Wwise Ltx", "file": "references/audio/setting-up-wwise-ltx.md", "summary": "Open when checking Setting Up Wwise Ltx.", "keywords": []},
   {"topic": "Using A Different Wwise Version", "file": "references/audio/using-a-different-wwise-version.md", "summary": "Open when checking Using A Different Wwise Version.", "keywords": []},
   {"topic": "Using The Audio Controls Editor", "file": "references/audio/using-the-audio-controls-editor.md", "summary": "Open when checking Using The Audio Controls Editor.", "keywords": []},
-  {"topic": "Wwise Controls Pane", "file": "references/audio/wwise-controls-pane.md", "summary": "Open when checking Wwise Controls Pane.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Wwise Controls Pane", "file": "references/audio/wwise-controls-pane.md", "summary": "Open when checking Wwise Controls Pane.", "keywords": []}
 ]}

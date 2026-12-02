@@ -8,4 +8,3 @@
 - [Resource Group List](resource-group-list.md) - Open when checking Resource Group List.
 - [Resource Group Remove](resource-group-remove.md) - Open when checking Resource Group Remove.
 - [Resource Group Upload Resources Upload Update](resource-group-upload-resources-upload-update.md) - Open when checking Resource Group Upload Resources Upload Update.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

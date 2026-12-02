@@ -11,4 +11,3 @@
 - [Deployment Tags](deployment-tags.md) - Open when checking Deployment Tags.
 - [Deployment Update Access](deployment-update-access.md) - Open when checking Deployment Update Access.
 - [Deployment Update Deployment Upload Deployment Upload Resources](deployment-update-and-resource-upload.md) - Open when checking Deployment Update Deployment Upload Deployment Upload Resources.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

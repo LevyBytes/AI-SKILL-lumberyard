@@ -15,4 +15,3 @@
 - [The AZ Bootstrapping Process](the-az-bootstrapping-process.md) - Open when checking The AZ Bootstrapping Process.
 - [Using AZ Modules To Initialize Gems](using-az-modules-to-initialize-gems.md) - Open when checking Using AZ Modules To Initialize Gems.
 - [Using Uber Files](using-uber-files.md) - Open when checking Using Uber Files.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

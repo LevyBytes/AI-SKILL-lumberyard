@@ -41,4 +41,3 @@
 - [Ragdoll Physics Request Bus](ragdoll-physics-request-bus.md) - Open when checking Ragdoll Physics Request Bus.
 - [Simulating Physics Behavior With The Phys X System](simulating-physics-behavior-with-the-phys-x-system.md) - Open when checking Simulating Physics Behavior With The Phys X System.
 - [White Box Collider Component](white-box-collider-component.md) - Open when checking White Box Collider Component.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

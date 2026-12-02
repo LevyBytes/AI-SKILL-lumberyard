@@ -45,4 +45,3 @@
 - [Using The Preview Panel](using-the-preview-panel.md) - Open when checking Using The Preview Panel.
 - [Visibility Attribute](visibility-attribute.md) - Open when checking Visibility Attribute.
 - [Working With Emitter Shape Types](working-with-emitter-shape-types.md) - Open when checking Working With Emitter Shape Types.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

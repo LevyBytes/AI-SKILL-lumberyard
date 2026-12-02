@@ -6,4 +6,3 @@
 - [Versioning Your Component Serialization Overview](overview.md) - Open when checking Versioning Your Component Serialization Overview.
 - [Type Change Class Builder Examples](type-change-class-builder-examples.md) - Open when checking Type Change Class Builder Examples.
 - [Version Converters](version-converters.md) - Open when checking Version Converters.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

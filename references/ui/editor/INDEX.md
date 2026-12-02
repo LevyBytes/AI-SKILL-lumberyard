@@ -15,4 +15,3 @@
 - [Using And Creating UI Prefabs](using-and-creating-ui-prefabs.md) - Open when checking Using And Creating UI Prefabs.
 - [Using The Node Pane](using-the-node-pane.md) - Open when checking Using The Node Pane.
 - [Using The UI Editor](using-the-ui-editor.md) - Open when checking Using The UI Editor.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

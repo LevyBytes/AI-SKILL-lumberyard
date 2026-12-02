@@ -8,4 +8,3 @@
 - [Shared Libraries](shared-libraries.md) - Open when checking Shared Libraries.
 - [Static Libraries](static-libraries.md) - Open when checking Static Libraries.
 - [Third Party Library Configuration File Attributes](third-party-library-configuration-file-attributes.md) - Open when checking Third Party Library Configuration File Attributes.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -6,4 +6,3 @@
 - [Process Custom Assets With Python Asset Builder](process-custom-assets-with-python-asset-builder.md) - Open when checking Process Custom Assets With Python Asset Builder.
 - [Python Asset Builder Gem](python-asset-builder-gem.md) - Open when checking Python Asset Builder Gem.
 - [Register A Python Asset Builder](register-a-python-asset-builder.md) - Open when checking Register A Python Asset Builder.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

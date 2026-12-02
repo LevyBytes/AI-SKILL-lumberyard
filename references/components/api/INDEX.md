@@ -23,4 +23,3 @@
 - [Trigger Area Notification Bus Scripting](trigger-area-notification-bus-scripting.md) - Open when checking Trigger Area Notification Bus Scripting.
 - [Trigger Area Requests Bus](trigger-area-requests-bus.md) - Open when checking Trigger Area Requests Bus.
 - [Vector3gameplay Notification Bus](vector3gameplay-notification-bus.md) - Open when checking Vector3gameplay Notification Bus.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

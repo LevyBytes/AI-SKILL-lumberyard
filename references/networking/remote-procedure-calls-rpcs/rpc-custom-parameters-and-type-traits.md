@@ -1,4 +1,4 @@
-# Remote Procedure Calls \(RPCs\): Example 4, Example 5, RPC Type Traits
+# Remote Procedure Calls \(RPCs\): Custom Parameters, Invoking RPCs and RPC Type Traits
 
 <a id="source-example-4"></a> <a id="source-example-5"></a> <a id="source-rpc-type-traits"></a>
 

@@ -8,4 +8,3 @@
 - [Probe Selection Across Midnight](probe-selection-across-midnight.md) - Open when checking Probe Selection Across Midnight.
 - [Probe Validation And Time Parsing](probe-validation-and-time-parsing.md) - Open when checking Probe Validation And Time Parsing.
 - [Room Lights Lua Complete Example](room-lights-lua-complete-example.md) - Open when checking Room Lights Lua Complete Example.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

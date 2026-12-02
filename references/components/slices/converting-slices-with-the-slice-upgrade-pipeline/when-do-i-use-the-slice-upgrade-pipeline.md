@@ -26,7 +26,7 @@ Right now, this pipeline will not update your slices when you change your compon
 Upgrading your slice assets sooner rather than later matters, because:
 + In upgraded slice assets, you can read, edit, and merge data patches more efficiently.
 + Upgrading lets you take advantage of the new TypeChange and NameChange class builders while versioning your components. For more on the component versioning system, see [Versioning your Component Serialization](../../../engine-apis/reflection-and-serialization/versioning-your-component-serialization/overview.md).
-+ Putting off the upgrade raises your odds of losing data down the road when you change how your components serialize. For more about that hazard, see [Avoiding Data Loss when Serializing Component Data](../../../engine-apis/reflection-and-serialization/avoiding-data-loss-when-serializing-component-data/serialization-data-safety-through-version-1-22.md).
++ Putting off the upgrade raises your odds of losing data down the road when you change how your components serialize. For more about that hazard, see [Avoiding Data Loss when Serializing Component Data](../../../engine-apis/reflection-and-serialization/avoiding-data-loss-when-serializing-component-data/version-1-22-serialization-data-safety.md).
 
 **Note**
 From Lumberyard v1.23 onward, any slice whose data patches still use the old format gets updated automatically the moment changes are pushed to it — and that holds true no matter how the slice conversion setting is configured.

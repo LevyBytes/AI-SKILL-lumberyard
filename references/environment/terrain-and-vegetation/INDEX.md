@@ -65,4 +65,3 @@
 - [Vegetation Parameters](vegetation-parameters.md) - Open when checking Vegetation Parameters.
 - [Vegetation Texture Mapping](vegetation-texture-mapping.md) - Open when checking Vegetation Texture Mapping.
 - [White Box Gem](white-box-gem.md) - Open when checking White Box Gem.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

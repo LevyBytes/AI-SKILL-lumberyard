@@ -35,4 +35,3 @@
 - [Using The AWS Script Behaviors Cloud Gem](using-the-aws-script-behaviors-cloud-gem.md) - Open when checking Using The AWS Script Behaviors Cloud Gem.
 - [Web Communicator Cloud Gem Authentication And AWS Policies](web-communicator-cloud-gem-authentication-and-aws-policies.md) - Open when checking Web Communicator Cloud Gem Authentication And AWS Policies.
 - [Web Communicator Cloud Gem](web-communicator-cloud-gem.md) - Open when checking Web Communicator Cloud Gem.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

@@ -16,4 +16,3 @@
 - [Programming In Lumberyard](programming-in-lumberyard.md) - Open when checking Programming In Lumberyard.
 - [Use AZ Core Standard Containers](use-az-core-standard-containers.md) - Open when checking Use AZ Core Standard Containers.
 - [Working With Amazon Lumberyard Systems APIs](working-with-amazon-lumberyard-systems-apis.md) - Open when checking Working With Amazon Lumberyard Systems APIs.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

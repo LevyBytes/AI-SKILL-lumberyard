@@ -9,6 +9,5 @@
   {"topic": "Rad Telemetry Gem", "file": "references/debugging/rad-telemetry-gem.md", "summary": "Open when checking Rad Telemetry Gem.", "keywords": []},
   {"topic": "Tracing", "file": "references/debugging/tracing.md", "summary": "Open when checking Tracing.", "keywords": []},
   {"topic": "Using Profiler For Vram", "file": "references/debugging/using-profiler-for-vram.md", "summary": "Open when checking Using Profiler For Vram.", "keywords": []},
-  {"topic": "Using The Sys Asserts Console Variable Cvar", "file": "references/debugging/using-the-sys-asserts-console-variable-cvar.md", "summary": "Open when checking Using The Sys Asserts Console Variable Cvar.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Using The Sys Asserts Console Variable Cvar", "file": "references/debugging/using-the-sys-asserts-console-variable-cvar.md", "summary": "Open when checking Using The Sys Asserts Console Variable Cvar.", "keywords": []}
 ]}

@@ -11,6 +11,5 @@
   {"topic": "Gems And AZ Modules", "file": "references/build-tools/gems-and-az-modules.md", "summary": "Open when checking Gems And AZ Modules.", "keywords": []},
   {"topic": "The AZ Bootstrapping Process", "file": "references/build-tools/the-az-bootstrapping-process.md", "summary": "Open when checking The AZ Bootstrapping Process.", "keywords": []},
   {"topic": "Using AZ Modules To Initialize Gems", "file": "references/build-tools/using-az-modules-to-initialize-gems.md", "summary": "Open when checking Using AZ Modules To Initialize Gems.", "keywords": []},
-  {"topic": "Using Uber Files", "file": "references/build-tools/using-uber-files.md", "summary": "Open when checking Using Uber Files.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Using Uber Files", "file": "references/build-tools/using-uber-files.md", "summary": "Open when checking Using Uber Files.", "keywords": []}
 ]}

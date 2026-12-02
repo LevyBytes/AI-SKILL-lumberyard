@@ -26,4 +26,3 @@
 - [Using The Resource Compiler Image Tool](using-the-resource-compiler-image-tool.md) - Open when checking Using The Resource Compiler Image Tool.
 - [Working With Assets In Lumberyard](working-with-assets-in-lumberyard.md) - Open when checking Working With Assets In Lumberyard.
 - [Working With The Asset Pipeline And Asset Files](working-with-the-asset-pipeline-and-asset-files.md) - Open when checking Working With The Asset Pipeline And Asset Files.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

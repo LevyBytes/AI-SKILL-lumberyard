@@ -12,6 +12,5 @@
   {"topic": "Projects Commands", "file": "references/projects/projects-commands.md", "summary": "Open when checking Projects Commands.", "keywords": []},
   {"topic": "Third Party Sdks Commands", "file": "references/projects/third-party-sdks-commands.md", "summary": "Open when checking Third Party Sdks Commands.", "keywords": []},
   {"topic": "Understanding The Project Configurator", "file": "references/projects/understanding-the-project-configurator.md", "summary": "Open when checking Understanding The Project Configurator.", "keywords": []},
-  {"topic": "Working With Lumberyard Projects", "file": "references/projects/working-with-lumberyard-projects.md", "summary": "Open when checking Working With Lumberyard Projects.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Working With Lumberyard Projects", "file": "references/projects/working-with-lumberyard-projects.md", "summary": "Open when checking Working With Lumberyard Projects.", "keywords": []}
 ]}

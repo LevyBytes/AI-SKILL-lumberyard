@@ -17,4 +17,3 @@
 - [Set Input Vector2](set-input-vector2.md) - Open when checking Set Input Vector2.
 - [Set Input Vector3](set-input-vector3.md) - Open when checking Set Input Vector3.
 - [Set Input Vector4](set-input-vector4.md) - Open when checking Set Input Vector4.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

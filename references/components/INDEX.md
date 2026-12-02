@@ -43,4 +43,3 @@
 - [Tag](tag.md) - Open when checking Tag.
 - [Working With Component Entities](working-with-component-entities.md) - Open when checking Working With Component Entities.
 - [Working With Components](working-with-components.md) - Open when checking Working With Components.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

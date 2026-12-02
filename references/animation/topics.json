@@ -35,7 +35,7 @@
   {"topic": "Customizing Emotion Fx Objects", "file": "references/animation/customizing-emotion-fx-objects.md", "summary": "Open when checking Customizing Emotion Fx Objects.", "keywords": []},
   {"topic": "Customizing State Machine Routing With Sparse Motion Sets", "file": "references/animation/customizing-state-machine-routing-with-sparse-motion-sets.md", "summary": "Open when checking Customizing State Machine Routing With Sparse Motion Sets.", "keywords": []},
   {"topic": "Emotion Fx Animation Gem", "file": "references/animation/emotion-fx-animation-gem.md", "summary": "Open when checking Emotion Fx Animation Gem.", "keywords": []},
-  {"topic": "Emotion Fx Transition Guide Version 1 25", "file": "references/animation/emotion-fx-transition-guide-version-1-25.md", "summary": "Open when checking Emotion Fx Transition Guide Version 1 25.", "keywords": []},
+  {"topic": "Emotion Fx Transition Guide Version 1 25", "file": "references/animation/emotion-fx-1-25-transition-guide.md", "summary": "Open when checking Emotion Fx Transition Guide Version 1 25.", "keywords": []},
   {"topic": "Graph Parameter Actions", "file": "references/animation/graph-parameter-actions.md", "summary": "Open when checking Graph Parameter Actions.", "keywords": []},
   {"topic": "Motion Sets Interface", "file": "references/animation/motion-sets-interface.md", "summary": "Open when checking Motion Sets Interface.", "keywords": []},
   {"topic": "Motions Interface", "file": "references/animation/motions-interface.md", "summary": "Open when checking Motions Interface.", "keywords": []},
@@ -51,6 +51,5 @@
   {"topic": "Using Debug Mode To Refine The Simulation", "file": "references/animation/using-debug-mode-to-refine-the-simulation.md", "summary": "Open when checking Using Debug Mode To Refine The Simulation.", "keywords": []},
   {"topic": "Using Math Nodes", "file": "references/animation/using-math-nodes.md", "summary": "Open when checking Using Math Nodes.", "keywords": []},
   {"topic": "Using Parameters To Adjust The Animation During Runtime", "file": "references/animation/using-parameters-to-adjust-the-animation-during-runtime.md", "summary": "Open when checking Using Parameters To Adjust The Animation During Runtime.", "keywords": []},
-  {"topic": "Using Tags With Animation Graphs", "file": "references/animation/using-tags-with-animation-graphs.md", "summary": "Open when checking Using Tags With Animation Graphs.", "keywords": []},
-  {"topic": "Reference Language Selection", "file": "references/languages.md", "summary": "Open when you need a language version of this skill's references other than English.", "keywords": []}
+  {"topic": "Using Tags With Animation Graphs", "file": "references/animation/using-tags-with-animation-graphs.md", "summary": "Open when checking Using Tags With Animation Graphs.", "keywords": []}
 ]}

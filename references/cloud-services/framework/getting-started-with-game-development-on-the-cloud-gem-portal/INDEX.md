@@ -8,4 +8,3 @@
 - [Testing The Results](testing-the-results.md) - Open when checking Testing The Results.
 - [Using The Task Runner Explorer Optional](using-the-task-runner-explorer-optional.md) - Open when checking Using The Task Runner Explorer Optional.
 - [Whole Thumbnail Component And Export Barrel](whole-thumbnail-component-and-export-barrel.md) - Open when checking Whole Thumbnail Component And Export Barrel.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

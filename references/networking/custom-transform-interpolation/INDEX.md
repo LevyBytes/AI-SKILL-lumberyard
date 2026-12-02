@@ -6,4 +6,3 @@
 - [Linear Vector Interpolation](linear-vector-interpolation.md) - Open when checking Linear Vector Interpolation.
 - [Providing Your Own Interpolation Logic For The Transform Component Overview](overview.md) - Open when checking Providing Your Own Interpolation Logic For The Transform Component Overview.
 - [Translation Sample Factory And Rotation](translation-sample-factory-and-rotation.md) - Open when checking Translation Sample Factory And Rotation.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

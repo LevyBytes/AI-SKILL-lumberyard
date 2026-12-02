@@ -11,4 +11,3 @@
 - [Set Strike Fade Out](set-strike-fade-out.md) - Open when checking Set Strike Fade Out.
 - [Strike](strike.md) - Open when checking Strike.
 - [Toggle](toggle.md) - Open when checking Toggle.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

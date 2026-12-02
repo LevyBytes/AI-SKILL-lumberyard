@@ -8,4 +8,3 @@
 - [Service Status And Message Data Schemas](service-status-and-message-data-schemas.md) - Open when checking Service Status And Message Data Schemas.
 - [Swagger Document Metadata Dispatch And Service Status Path](swagger-document-metadata-dispatch-and-service-status-path.md) - Open when checking Swagger Document Metadata Dispatch And Service Status Path.
 - [Swagger Generated Components](swagger-generated-components.md) - Open when checking Swagger Generated Components.
-- [Reference Language Selection](../../../languages.md) - Open when you need a language version of this skill's references other than English.

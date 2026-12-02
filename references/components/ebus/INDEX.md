@@ -16,4 +16,3 @@
 - [Retrieving Return Values](retrieving-return-values.md) - Open when checking Retrieving Return Values.
 - [Return Values From Multiple Handlers](return-values-from-multiple-handlers.md) - Open when checking Return Values From Multiple Handlers.
 - [Working With The Event Bus EBus System](working-with-the-event-bus-ebus-system.md) - Open when checking Working With The Event Bus EBus System.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

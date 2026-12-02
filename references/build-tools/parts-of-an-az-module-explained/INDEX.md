@@ -6,4 +6,3 @@
 - [System Component Reference](system-component-reference.md) - Open when checking System Component Reference.
 - [The EBus](the-ebus.md) - Open when checking The EBus.
 - [The Module Class](the-module-class.md) - Open when checking The Module Class.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

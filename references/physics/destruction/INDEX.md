@@ -14,4 +14,3 @@
 - [Processing Assets For Nvidia Blast](processing-assets-for-nvidia-blast.md) - Open when checking Processing Assets For Nvidia Blast.
 - [Script Canvas Nodes For Nvidia Blast](script-canvas-nodes-for-nvidia-blast.md) - Open when checking Script Canvas Nodes For Nvidia Blast.
 - [Simulated Destruction With Nvidia Blast](simulated-destruction-with-nvidia-blast.md) - Open when checking Simulated Destruction With Nvidia Blast.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

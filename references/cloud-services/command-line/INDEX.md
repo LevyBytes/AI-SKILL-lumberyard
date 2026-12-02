@@ -19,4 +19,3 @@
 - [Environment Variables](environment-variables.md) - Open when checking Environment Variables.
 - [Syntax](syntax.md) - Open when checking Syntax.
 - [Using The Cloud Canvas Command Line](using-the-cloud-canvas-command-line.md) - Open when checking Using The Cloud Canvas Command Line.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.

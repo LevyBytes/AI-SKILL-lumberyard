@@ -25,4 +25,3 @@
 - [Toon Shading Experimental Feature](toon-shading-experimental-feature.md) - Open when checking Toon Shading Experimental Feature.
 - [Vis Area](vis-area.md) - Open when checking Vis Area.
 - [Visibility](visibility.md) - Open when checking Visibility.
-- [Reference Language Selection](../languages.md) - Open when you need a language version of this skill's references other than English.

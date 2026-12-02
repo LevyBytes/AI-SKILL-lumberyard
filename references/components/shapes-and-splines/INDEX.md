@@ -11,4 +11,3 @@
 - [Sphere Shape Component Requests Bus](sphere-shape-component-requests-bus.md) - Open when checking Sphere Shape Component Requests Bus.
 - [Tube Shape](tube-shape.md) - Open when checking Tube Shape.
 - [Vertex Containers](vertex-containers.md) - Open when checking Vertex Containers.
-- [Reference Language Selection](../../languages.md) - Open when you need a language version of this skill's references other than English.
