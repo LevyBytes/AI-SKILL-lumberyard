@@ -1,9 +1,9 @@
 ---
 name: lumberyard
 description: "Use when work depends on AWS Lumberyard or CryEngine-family facts: the editor, asset pipeline, Cloud Canvas and AWS gems, and Lua scripting; entities, components, EBus, slices and prefabs; CGA/CAF/CHRPARAMS/Geppetto animation; materials, MTL, shaders, decals and stencils; VFX, particles and rendering; and Wwise/ATL audio. Historical reference (Lumberyard is archived; succeeded by Open 3D Engine)."
-license: Apache-2.0
+license: MIT OR Apache-2.0
 metadata:
-  last-updated: "2026-10-22"
+  last-updated: "2026-12-28"
 ---
 
 # Context Router
